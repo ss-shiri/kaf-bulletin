@@ -1,0 +1,87 @@
+name: Telegram Publisher
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+
+  workflow_dispatch:
+
+  workflow_run:
+    workflows: ["update"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+# IMPORTANT:
+# Same concurrency group as update.yml.
+# Prevents simultaneous changes to repository state.
+concurrency:
+  group: kaf-bulletin
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Verify Telegram configuration
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          test -n "$TELEGRAM_BOT_TOKEN"
+          test -n "$TELEGRAM_CHAT_ID"
+          test -f telegram_publish.py
+          test -d data
+
+      - name: Initialize state if missing
+        run: |
+          mkdir -p state
+
+          if [ ! -f state/telegram_sent.json ]; then
+            echo '{}' > state/telegram_sent.json
+            echo "Empty Telegram state initialized."
+          else
+            echo "Existing Telegram history preserved."
+          fi
+
+      - name: Publish to Telegram
+        id: publish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python telegram_publish.py
+
+      # Save successful deliveries even if a later
+      # message encounters an error.
+      - name: Commit Telegram history
+        if: always() && steps.publish.outcome != 'cancelled'
+        run: |
+          git config user.name "kaf-bulletin-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add state/telegram_sent.json
+
+          if git diff --staged --quiet; then
+            echo "No Telegram history changes."
+          else
+            git commit -m "Update Telegram delivery history"
+            git push origin HEAD:main
+          fi
