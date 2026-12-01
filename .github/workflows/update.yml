@@ -17,6 +17,7 @@ permissions:
   pages: write
   id-token: write
 
+# MUST match telegram-publish.yml
 concurrency:
   group: kaf-bulletin
   cancel-in-progress: false
@@ -31,7 +32,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-
       - uses: actions/checkout@v5
 
       - uses: actions/setup-python@v6
@@ -54,14 +54,6 @@ jobs:
       - name: Test
         run: python selftest.py
 
-      - name: Initialize Telegram history
-        run: |
-          if [ ! -f state/telegram_sent.json ]; then
-            python telegram_publish.py --baseline
-          else
-            echo "Telegram history already exists."
-          fi
-
       - name: Crawl
         run: python ingest.py
 
@@ -72,19 +64,27 @@ jobs:
             python diagnose.py || true
           fi
 
-      - name: Commit archive and state
+      # Telegram history is deliberately NOT modified here.
+      # Only the crawler archive and seen index are committed.
+      - name: Commit archive
         run: |
           git config user.name "kaf-bulletin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data state
+          git add data
+
+          if [ -f state/seen.json ]; then
+            git add state/seen.json
+          fi
 
           if git diff --staged --quiet; then
             echo "Nothing new."
           else
             git commit -m "Update KAF Bulletin archive"
+
             git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-            git push
+
+            git push origin HEAD:main
           fi
 
       - name: Assemble site
