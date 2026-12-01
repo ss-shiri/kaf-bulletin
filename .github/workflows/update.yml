@@ -3,9 +3,14 @@ name: update
 on:
   schedule:
     - cron: "17 */6 * * *"
+
   workflow_dispatch:
+
   push:
     branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "state/**"
 
 permissions:
   contents: write
@@ -26,6 +31,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
+
       - uses: actions/checkout@v5
 
       - uses: actions/setup-python@v6
@@ -35,55 +41,48 @@ jobs:
       - name: Check layout
         run: |
           missing=0
+
           for f in index.html lexicon.json ingest.py selftest.py diagnose.py telegram_publish.py; do
             if [ ! -f "$f" ]; then
               echo "::error::missing $f"
               missing=1
             fi
           done
+
           [ "$missing" = "0" ] || exit 1
-          echo "layout ok"
 
       - name: Test
         run: python selftest.py
 
-      # Register existing stories so old news is not sent to Telegram.
       - name: Initialize Telegram history
         run: |
           if [ ! -f state/telegram_sent.json ]; then
-            echo "Creating initial Telegram history"
             python telegram_publish.py --baseline
           else
-            echo "Telegram history already exists"
+            echo "Telegram history already exists."
           fi
 
       - name: Crawl
         run: python ingest.py
 
-      - name: Diagnose (only if empty)
+      - name: Diagnose
         if: always()
         run: |
           if [ ! -f data/latest.json ]; then
-            echo "::warning::no data/latest.json after crawl"
             python diagnose.py || true
           fi
 
-      # Send newly discovered stories to the channel.
-      - name: Publish to Telegram
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python telegram_publish.py
-
-      - name: Commit archive and Telegram history
+      - name: Commit archive and state
         run: |
           git config user.name "kaf-bulletin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add data state
+
           if git diff --staged --quiet; then
-            echo "nothing new this run"
+            echo "Nothing new."
           else
-            git commit -m "Update news archive and Telegram history"
+            git commit -m "Update KAF Bulletin archive"
             git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
             git push
           fi
@@ -91,9 +90,10 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site/data
+
           cp index.html _site/
-          cp data/*.json _site/data/ 2>/dev/null || echo "no archive yet"
-          ls -la _site _site/data
+
+          cp data/*.json _site/data/ 2>/dev/null || true
 
       - uses: actions/configure-pages@v5
 
