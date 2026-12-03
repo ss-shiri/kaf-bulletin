@@ -7,17 +7,20 @@ on:
   workflow_dispatch:
 
   workflow_run:
-    workflows: ["update"]
-    types: [completed]
-    branches: [main]
+    workflows:
+      - update
+    types:
+      - completed
+    branches:
+      - main
 
 permissions:
   contents: write
 
-# Shared concurrency group with update.yml.
-# Prevents simultaneous repository modifications.
+# Independent from update.yml.
+# Telegram history is stored on a separate branch.
 concurrency:
-  group: telegram-publisher
+  group: kaf-bulletin-telegram
   cancel-in-progress: false
 
 jobs:
@@ -30,7 +33,7 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - name: Checkout repository
+      - name: Checkout main
         id: checkout
         uses: actions/checkout@v5
         with:
@@ -50,35 +53,82 @@ jobs:
           set -e
 
           test -n "$TELEGRAM_BOT_TOKEN" || {
-            echo "::error::TELEGRAM_BOT_TOKEN is missing."
+            echo "::error::Missing TELEGRAM_BOT_TOKEN"
             exit 1
           }
 
           test -n "$TELEGRAM_CHAT_ID" || {
-            echo "::error::TELEGRAM_CHAT_ID is missing."
+            echo "::error::Missing TELEGRAM_CHAT_ID"
             exit 1
           }
 
           test -f telegram_publish.py || {
-            echo "::error::telegram_publish.py is missing."
+            echo "::error::telegram_publish.py is missing"
             exit 1
           }
 
           test -d data || {
-            echo "::error::data directory is missing."
+            echo "::error::data directory is missing"
             exit 1
           }
 
+      # Telegram history has its own Git branch.
+      # This prevents conflicts with the main archive.
       - name: Initialize Telegram state
+        id: state_init
         run: |
-          mkdir -p state
+          set -e
 
-          if [ ! -f state/telegram_sent.json ]; then
-            echo '{}' > state/telegram_sent.json
-            echo "Telegram history initialized."
+          STATE_WORKDIR="${RUNNER_TEMP}/telegram-state"
+
+          git fetch origin main
+
+          if git ls-remote --exit-code --heads origin telegram-state >/dev/null 2>&1; then
+
+            echo "Existing Telegram state branch found."
+
+            git fetch origin refs/heads/telegram-state:refs/remotes/origin/telegram-state
+
+            git worktree add \
+              -b telegram-state \
+              "$STATE_WORKDIR" \
+              origin/telegram-state
+
           else
-            echo "Existing Telegram history preserved."
+
+            echo "Creating Telegram state branch."
+
+            git worktree add \
+              --detach \
+              "$STATE_WORKDIR" \
+              HEAD
+
+            git -C "$STATE_WORKDIR" checkout --orphan telegram-state
+
+            git -C "$STATE_WORKDIR" rm -rf . || true
+
           fi
+
+          mkdir -p state
+          mkdir -p "$STATE_WORKDIR/state"
+
+          if [ -f "$STATE_WORKDIR/state/telegram_sent.json" ]; then
+
+            cp \
+              "$STATE_WORKDIR/state/telegram_sent.json" \
+              state/telegram_sent.json
+
+            echo "Existing Telegram history restored."
+
+          else
+
+            echo '{}' > state/telegram_sent.json
+
+            echo "New Telegram history initialized."
+
+          fi
+
+          echo "STATE_WORKDIR=$STATE_WORKDIR" >> "$GITHUB_ENV"
 
       - name: Publish to Telegram
         id: publish
@@ -86,32 +136,49 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
+          set -e
+
           python telegram_publish.py
 
       # Save successful deliveries even if a later
-      # message encounters an error.
+      # message fails.
+      # Only telegram-state is modified.
       - name: Commit Telegram history
         if: >-
           always() &&
-          steps.checkout.outcome == 'success' &&
-          steps.publish.outcome != 'cancelled'
+          steps.state_init.outcome == 'success'
         run: |
           set -e
 
-          git config user.name "kaf-bulletin-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p "$STATE_WORKDIR/state"
 
-          git add state/telegram_sent.json
+          if [ ! -f state/telegram_sent.json ]; then
+            echo "::error::Telegram history file is missing."
+            exit 1
+          fi
 
-          if git diff --cached --quiet; then
+          cp \
+            state/telegram_sent.json \
+            "$STATE_WORKDIR/state/telegram_sent.json"
+
+          git -C "$STATE_WORKDIR" config \
+            user.name "kaf-bulletin-bot"
+
+          git -C "$STATE_WORKDIR" config \
+            user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git -C "$STATE_WORKDIR" add \
+            state/telegram_sent.json
+
+          if git -C "$STATE_WORKDIR" diff --cached --quiet; then
             echo "No Telegram history changes."
             exit 0
           fi
 
-          git commit -m "Update Telegram delivery history"
+          git -C "$STATE_WORKDIR" commit \
+            -m "Update Telegram delivery history"
 
-          git pull --rebase origin main
+          git -C "$STATE_WORKDIR" push \
+            origin HEAD:refs/heads/telegram-state
 
-          git push origin HEAD:main
-
-          echo "Telegram history successfully committed."
+          echo "Telegram history successfully saved."
