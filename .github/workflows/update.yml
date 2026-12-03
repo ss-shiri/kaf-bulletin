@@ -7,7 +7,8 @@ on:
   workflow_dispatch:
 
   push:
-    branches: [main]
+    branches:
+      - main
     paths-ignore:
       - "data/**"
       - "state/**"
@@ -32,42 +33,67 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - uses: actions/checkout@v5
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
 
-      - uses: actions/setup-python@v6
+      - name: Setup Python
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
-      - name: Check layout
+      - name: Check repository layout
         run: |
+          set -e
+
           missing=0
 
-          for f in index.html lexicon.json ingest.py selftest.py diagnose.py telegram_publish.py; do
+          for f in \
+            index.html \
+            lexicon.json \
+            ingest.py \
+            selftest.py \
+            diagnose.py \
+            telegram_publish.py
+          do
             if [ ! -f "$f" ]; then
-              echo "::error::missing $f"
+              echo "::error::Missing required file: $f"
               missing=1
             fi
           done
 
-          [ "$missing" = "0" ] || exit 1
+          if [ "$missing" -ne 0 ]; then
+            exit 1
+          fi
 
-      - name: Test
-        run: python selftest.py
+          mkdir -p data state
 
-      - name: Crawl
-        run: python ingest.py
+      - name: Run self tests
+        run: |
+          python selftest.py
+
+      - name: Crawl and update archive
+        run: |
+          python ingest.py
 
       - name: Diagnose
         if: always()
         run: |
           if [ ! -f data/latest.json ]; then
+            echo "Latest archive is missing."
+
             python diagnose.py || true
           fi
 
-      # Telegram history is deliberately NOT modified here.
-      # Only the crawler archive and seen index are committed.
+      # Telegram delivery history is NOT modified here.
+      # Only archive data and the crawler seen index
+      # are committed by this workflow.
       - name: Commit archive
         run: |
+          set -e
+
           git config user.name "kaf-bulletin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -77,29 +103,46 @@ jobs:
             git add state/seen.json
           fi
 
-          if git diff --staged --quiet; then
-            echo "Nothing new."
+          if git diff --cached --quiet; then
+            echo "No archive changes."
           else
             git commit -m "Update KAF Bulletin archive"
 
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git pull --rebase origin main
 
             git push origin HEAD:main
+
+            echo "Archive successfully updated."
           fi
 
-      - name: Assemble site
+      - name: Assemble GitHub Pages site
         run: |
+          set -e
+
           mkdir -p _site/data
 
-          cp index.html _site/
+          cp index.html _site/index.html
 
-          cp data/*.json _site/data/ 2>/dev/null || true
+          shopt -s nullglob
 
-      - uses: actions/configure-pages@v5
+          files=(data/*.json)
 
-      - uses: actions/upload-pages-artifact@v3
+          if [ ${#files[@]} -gt 0 ]; then
+            cp "${files[@]}" _site/data/
+          else
+            echo "No JSON archive files found."
+          fi
+
+          echo "Website assembled successfully."
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
-      - id: deployment
+      - name: Deploy GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
