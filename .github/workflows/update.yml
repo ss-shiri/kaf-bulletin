@@ -18,7 +18,8 @@ permissions:
   pages: write
   id-token: write
 
-# MUST match telegram-publish.yml
+# Independent from Telegram Publisher.
+# Only one archive update runs at a time.
 concurrency:
   group: kaf-bulletin-update
   cancel-in-progress: false
@@ -26,14 +27,14 @@ concurrency:
 jobs:
   print:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
 
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Checkout repository
+      - name: Checkout main
         uses: actions/checkout@v5
         with:
           ref: main
@@ -58,10 +59,12 @@ jobs:
             diagnose.py \
             telegram_publish.py
           do
+
             if [ ! -f "$f" ]; then
               echo "::error::Missing required file: $f"
               missing=1
             fi
+
           done
 
           if [ "$missing" -ne 0 ]; then
@@ -72,30 +75,74 @@ jobs:
 
       - name: Run self tests
         run: |
+          set -e
+
           python selftest.py
 
       - name: Crawl and update archive
         run: |
+          set -e
+
           python ingest.py
+
+      - name: Validate archive
+        run: |
+          set -e
+
+          python - <<'PY'
+          import json
+          import glob
+          import os
+
+          files = glob.glob("data/????-??-??.json")
+
+          if not files:
+              raise SystemExit("No dated archive files found.")
+
+          for filename in files:
+              with open(filename, encoding="utf-8") as f:
+                  data = json.load(f)
+
+              if not isinstance(data, list):
+                  raise SystemExit(
+                      f"Invalid archive format: {filename}"
+                  )
+
+              for row in data:
+                  if not isinstance(row, dict):
+                      raise SystemExit(
+                          f"Invalid record in {filename}"
+                      )
+
+                  if not row.get("id"):
+                      raise SystemExit(
+                          f"Missing story ID in {filename}"
+                      )
+
+          print(f"Validated {len(files)} archive files.")
+          PY
 
       - name: Diagnose
         if: always()
         run: |
           if [ ! -f data/latest.json ]; then
+
             echo "Latest archive is missing."
 
             python diagnose.py || true
+
           fi
 
-      # Telegram delivery history is NOT modified here.
-      # Only archive data and the crawler seen index
-      # are committed by this workflow.
+      # Only the update workflow writes to main.
+      # Telegram history is stored on another branch.
       - name: Commit archive
         run: |
           set -e
 
           git config user.name "kaf-bulletin-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add data
 
@@ -104,15 +151,32 @@ jobs:
           fi
 
           if git diff --cached --quiet; then
+
             echo "No archive changes."
+
           else
+
             git commit -m "Update KAF Bulletin archive"
 
-            git pull --rebase origin main
+            # Refresh main before pushing.
+            git fetch origin main
 
-            git push origin HEAD:main
+            # Never overwrite conflicting archive data.
+            if ! git rebase origin/main; then
+
+              git rebase --abort
+
+              echo "::error::Git rebase conflict detected."
+              echo "::error::Archive changes were not pushed."
+              exit 1
+
+            fi
+
+            # Push only after successful rebase.
+            git push origin HEAD:refs/heads/main
 
             echo "Archive successfully updated."
+
           fi
 
       - name: Assemble GitHub Pages site
@@ -128,12 +192,16 @@ jobs:
           files=(data/*.json)
 
           if [ ${#files[@]} -gt 0 ]; then
+
             cp "${files[@]}" _site/data/
+
           else
-            echo "No JSON archive files found."
+
+            echo "No JSON files found in data."
+
           fi
 
-          echo "Website assembled successfully."
+          echo "GitHub Pages site assembled."
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
