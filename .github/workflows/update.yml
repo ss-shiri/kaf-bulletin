@@ -20,7 +20,7 @@ permissions:
 
 # MUST match telegram-publish.yml
 concurrency:
-  group: kaf-bulletin
+  group: kaf-bulletin-update
   cancel-in-progress: false
 
 jobs:
