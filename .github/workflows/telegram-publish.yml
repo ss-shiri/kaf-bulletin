@@ -14,9 +14,8 @@ on:
 permissions:
   contents: write
 
-# IMPORTANT:
-# Same concurrency group as update.yml.
-# Prevents simultaneous changes to repository state.
+# Shared concurrency group with update.yml.
+# Prevents simultaneous repository modifications.
 concurrency:
   group: kaf-bulletin
   cancel-in-progress: false
@@ -32,32 +31,51 @@ jobs:
 
     steps:
       - name: Checkout repository
+        id: checkout
         uses: actions/checkout@v5
         with:
           ref: main
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
-      - name: Verify Telegram configuration
+      - name: Verify configuration
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          test -n "$TELEGRAM_BOT_TOKEN"
-          test -n "$TELEGRAM_CHAT_ID"
-          test -f telegram_publish.py
-          test -d data
+          set -e
 
-      - name: Initialize state if missing
+          test -n "$TELEGRAM_BOT_TOKEN" || {
+            echo "::error::TELEGRAM_BOT_TOKEN is missing."
+            exit 1
+          }
+
+          test -n "$TELEGRAM_CHAT_ID" || {
+            echo "::error::TELEGRAM_CHAT_ID is missing."
+            exit 1
+          }
+
+          test -f telegram_publish.py || {
+            echo "::error::telegram_publish.py is missing."
+            exit 1
+          }
+
+          test -d data || {
+            echo "::error::data directory is missing."
+            exit 1
+          }
+
+      - name: Initialize Telegram state
         run: |
           mkdir -p state
 
           if [ ! -f state/telegram_sent.json ]; then
             echo '{}' > state/telegram_sent.json
-            echo "Empty Telegram state initialized."
+            echo "Telegram history initialized."
           else
             echo "Existing Telegram history preserved."
           fi
@@ -67,21 +85,33 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python telegram_publish.py
+        run: |
+          python telegram_publish.py
 
       # Save successful deliveries even if a later
       # message encounters an error.
       - name: Commit Telegram history
-        if: always() && steps.publish.outcome != 'cancelled'
+        if: >-
+          always() &&
+          steps.checkout.outcome == 'success' &&
+          steps.publish.outcome != 'cancelled'
         run: |
+          set -e
+
           git config user.name "kaf-bulletin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add state/telegram_sent.json
 
-          if git diff --staged --quiet; then
+          if git diff --cached --quiet; then
             echo "No Telegram history changes."
-          else
-            git commit -m "Update Telegram delivery history"
-            git push origin HEAD:main
+            exit 0
           fi
+
+          git commit -m "Update Telegram delivery history"
+
+          git pull --rebase origin main
+
+          git push origin HEAD:main
+
+          echo "Telegram history successfully committed."
