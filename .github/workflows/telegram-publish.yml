@@ -17,7 +17,7 @@ permissions:
 # Shared concurrency group with update.yml.
 # Prevents simultaneous repository modifications.
 concurrency:
-  group: kaf-bulletin
+  group: telegram-publisher
   cancel-in-progress: false
 
 jobs:
