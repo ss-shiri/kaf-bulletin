@@ -1,27 +1,88 @@
 {
- "generated_utc": "2026-12-03T11:27:17Z",
+ "generated_utc": "2026-12-03T11:33:19Z",
  "window_days": 10,
  "total": 1200,
  "per_language_quota": 100,
  "by_language": {
-  "en": 163,
-  "fr": 135,
+  "en": 164,
+  "de": 100,
+  "fr": 134,
   "es": 123,
   "ar": 100,
   "zh": 100,
   "nl": 78,
   "ja": 100,
   "ru": 100,
-  "de": 100,
   "ko": 100,
   "he": 100,
   "fa": 1
  },
  "by_domain": {
-  "biological": 696,
-  "chemical": 506
+  "chemical": 506,
+  "biological": 696
  },
  "items": [
+  {
+   "id": "6f864844a363ee8f",
+   "title": "Germany provides EUR 1.4 million in voluntary funding to enhance OPCW’s work",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUk52NlZxVTRnejN4TEVrYTMyQndIaDdKTTFMRWdvSzgyVFdOR3lWMkg4Z3l1MUZ3STlHWmpSdUk2WGtFMlRrb1BLVUpvcUtaRHlmdWl6QTBiS3BOS0gxeXc1czZ2WmpoeS12bVlmUFh5cEJVNjZTcGVUUUJNSThObTZCT19uaFVyVFBXSDdkOVdqYmdTSkpqaURFVGEtR1VfVk5ETC1VZ19ZYW55OEkyZjFVbEpZZw?oc=5",
+   "source_name": "Organisation for the Prohibition of Chemical Weapons",
+   "source_url": "https://www.opcw.org",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "OPCW"
+   ],
+   "published_utc": "2026-11-20T14:34:42Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-03T11:33:19Z"
+  },
+  {
+   "id": "09f4521884b5f1b8",
+   "title": "AquaMar in Marburg nach Chlorgas-Alarm öffnet wieder",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1I2dEs5bEdULTBHSFhBNEQ2bk5uWmlXZUhTS1hUZVF6N0Zvc2NWQy1lc1ZfMllTcWhPa2xOTUNIQWxGWFI3MFNjVkE3YUVOS3o1MEVXbFJtMFlVVFZtYVBPbjFIV0EtQ3IyNjNKeHZpQXFIQWJFOGlxU3dtcEJZZEVnNGFKMUsyNFZnRmZLNmVlNmVKWDMtSGZFQzU3WDRweVhLcUZxU2YzcGlZcGZQYlBCWDZCcU1UbnRqcg?oc=5",
+   "source_name": "hessenschau.de",
+   "source_url": "https://www.hessenschau.de",
+   "lang": "de",
+   "lang_name": "German",
+   "lang_native": "Deutsch",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "Chlorgas"
+   ],
+   "published_utc": "2026-02-17T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-03T11:33:19Z"
+  },
+  {
+   "id": "713c5605fe16c4df",
+   "title": "Roche Holding-Aktie erhält FDA-Notfallzulassung für Vierfach-Test",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEplV1U3cVU3emZTZU1pRkxfRFRURlIxNmhkYXQ5T0dBOURoUUVvNmRhVjZfYnhfQkw4cTlnX205Y2M0T0VvVzRlb0g4N1pMLUN0c2RJMzhmeC1aaXphSFQzSUdSOGszNkI4bkpZdVZPNEQ0U2FkZXQ5eVdhTFE3VVdQT0E1Q0l0bEFmb3o1Wk45eGQxbEtLaExqek9IVjFzWFVzc2hjb2dLcUp5WExpbktMelFjSHY1Y0hwSm1UWkFfR2hfWmhJdVl3?oc=5",
+   "source_name": "ad-hoc-news.de",
+   "source_url": "https://www.ad-hoc-news.de",
+   "lang": "de",
+   "lang_name": "German",
+   "lang_native": "Deutsch",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T11:18:11Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-03T11:33:19Z"
+  },
   {
    "id": "f298fe4c743bae97",
    "title": "Bringing awareness to an epidemic",
@@ -8280,25 +8341,6 @@
    "first_seen_utc": "2026-12-01T19:34:48Z"
   },
   {
-   "id": "3c8793b1c216625c",
-   "title": "Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVQ4N3lKWVdtT0pJYWlhSmhKLTc0b2tQNGNjM0IxZG90MzY5eW41UWhfbl95LXRCZTI0elAwTkxkVURSNkJZRm9QYmJNSFpqeHZRdHFDZmdEVU5CRWhiZURrc2otLVlyQTZTRXFSZmtvRElxM1RMLV9kM1VHSVh3VF92WWgwd0VMdWQxNUJIZ1hxUWM1LVZaUV9QTHlEbVZwbzUzak5RMF9kMGtoU3ZveGRWdUhLcVZaWGhZUw?oc=5",
-   "source_name": "Organisation for the Prohibition of Chemical Weapons",
-   "source_url": "https://www.opcw.org",
-   "lang": "en",
-   "lang_name": "English",
-   "lang_native": "English",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-11-24T08:51:36Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
    "id": "76d1d0319fd399a7",
    "title": "Où en est l’épidémie du sida en France ?",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2U2SjBQVmh4ZGVLU3poVTJnalR5UVFYR3BFZmxVaTR0U01MWHpkZE01NFVDeks1cWY0RWQ3NnI0M3llcVdPV3ZIbzQ4MEkwVVYzWWdWRFJpRjY0b1lSTVh0YzAwWEJWNXlwZGRuLWdTaVN1akpQMHFTbjFvSVpTbUhzRTN5YVlEd29Cdm40OFl5OTdsQk9KWm9fZ2NqLUdaSjR0ck1aUmVQa0wxVmhXX093bjQ4dw?oc=5",
@@ -10475,6 +10517,25 @@
     "탄저균"
    ],
    "published_utc": "2015-06-23T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "3c8793b1c216625c",
+   "title": "Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVQ4N3lKWVdtT0pJYWlhSmhKLTc0b2tQNGNjM0IxZG90MzY5eW41UWhfbl95LXRCZTI0elAwTkxkVURSNkJZRm9QYmJNSFpqeHZRdHFDZmdEVU5CRWhiZURrc2otLVlyQTZTRXFSZmtvRElxM1RMLV9kM1VHSVh3VF92WWgwd0VMdWQxNUJIZ1hxUWM1LVZaUV9QTHlEbVZwbzUzak5RMF9kMGtoU3ZveGRWdUhLcVZaWGhZUw?oc=5",
+   "source_name": "Organisation for the Prohibition of Chemical Weapons",
+   "source_url": "https://www.opcw.org",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-24T08:51:36Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-01T19:34:48Z"
   },
@@ -16455,27 +16516,6 @@
     "épidémie"
    ],
    "published_utc": "2026-11-29T10:03:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-29T20:41:38Z"
-  },
-  {
-   "id": "dc1b4697426ded22",
-   "title": "Ebola : la résistance aux mesures barrières prolonge l’épidémie à Isiro (Croix-Rouge)",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0ZOX3VKSUh3RGlmb2dRRXNwWlVIaTZJWXlWLXlYQ1FqU3dNYWRpQ21vcWhtY2NEOUpNaEY2N3dRZHI2Qm1QaWtmVjFPRTJfR3Q2UEgyYjhZN1dVLWo1UVlrZHJjRkp1Z2VRMHZCRE03R3V0eVFWTUJVRGI4WlF0V05ZV0NnZmlTSHFwc3AtMmZULVhvaGxOcWZDbGpxMXdXc1lrVEhwQXY?oc=5",
-   "source_name": "ACP | Agence Congolaise de Presse",
-   "source_url": "https://acp.cd",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-11-29T16:32:57Z",
    "via": "gnews",
    "first_seen_utc": "2026-11-29T20:41:38Z"
   },
@@ -23125,48 +23165,6 @@
    "published_utc": "2017-02-24T08:00:00Z",
    "via": "gnews",
    "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "73cb869ba525eafd",
-   "title": "Ätzender Stoff: Feuerwehr-Großeinsatz nach Chemieunfall im Ilm-Kreis",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWlfbmpWcXJBbkp6dFNrTVlVVmN6U1dQbDBFazVqQThMbldGZFh6RzdSR0tzZ0hpUzRnQlE0aXRVV3U3Zjh1RVljVnRNU2tkTDRpUDZldkkwZWs1T0IzZkkxSnhIa3diTkNLekZJWFFaaUsxWktUeV92eWNNUWhqWC1YelNpZkRHZ0pMYmxNZHZyWjZWWVhubU9yS1hXNHM0cF9OWmxacU1xSF84OTFCMHV2MXdXTDhpTFA1YUpwWjVCdVJ6NnFxajg2VTZFS0E?oc=5",
-   "source_name": "inSüdthüringen",
-   "source_url": "https://www.insuedthueringen.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "Chemieunfall"
-   ],
-   "published_utc": "2026-11-24T08:31:55Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "e25189c080d1c608",
-   "title": "Chemieunfall in Breitengüssbach: \"Neun Quadratmeter Flüssigkeit ausgetreten\"",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVF9XQktCbW1vU25FNngtZUVVZmdER1oyTDJBVFh1Y2xiRWd5OGZnRHlONUhCTnBQcnJNc09nWDFyblAyNzFXUFhCdllFd1lxdDQtbUFzTjJpT2RXSUphNmZITjVPNTlaZzY0b2NSMWlkSlItMnRDMUpWYy15VGM0RzZ0cVZvN1Nab1NNRGR6WFhsbkF5SHd2RnRTWFlOOUEtclhDaDZyTlhBaE5URHhNMA?oc=5",
-   "source_name": "tvo.de",
-   "source_url": "https://www.tvo.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "Chemieunfall"
-   ],
-   "published_utc": "2026-07-02T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
   },
   {
    "id": "ecb369794fda7a27",
