@@ -1,27 +1,843 @@
 {
- "generated_utc": "2026-12-04T20:59:35Z",
+ "generated_utc": "2026-12-05T08:01:22Z",
  "window_days": 10,
  "total": 1200,
- "per_language_quota": 100,
+ "per_language_quota": 109,
  "by_language": {
-  "en": 181,
-  "fr": 113,
-  "es": 124,
-  "ar": 100,
-  "ru": 100,
-  "zh": 100,
-  "de": 100,
-  "he": 100,
-  "nl": 81,
-  "ja": 100,
-  "ko": 100,
-  "fa": 1
+  "en": 205,
+  "fr": 135,
+  "es": 139,
+  "ar": 109,
+  "ru": 109,
+  "zh": 109,
+  "nl": 45,
+  "ja": 109,
+  "ko": 109,
+  "de": 95,
+  "he": 36
  },
  "by_domain": {
-  "chemical": 536,
-  "biological": 665
+  "chemical": 505,
+  "biological": 697
  },
  "items": [
+  {
+   "id": "6f386c4c12705221",
+   "title": "December 3, toxic gas leak kills thousands in Bhopal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZE9jRkZ5c1B1Zi1VM0NXZ05lMmRUb2Nub1RPZTdQcGhsZkltNTFJSmg1UzF1WDVaVVlpREJMNXFCRVpUakQ5Y002MkxOR1QzQko1SnVacXJjSHl5LWRGcGFoWUpVOW5aX0JYNW96X2p6TzBZSTNKbEJJYjZBVGFxVXhBclJnc1FVQUtkbWhUcEx6TnJydnc?oc=5",
+   "source_name": "Sent-trib",
+   "source_url": "https://www.sent-trib.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "toxic gas"
+   ],
+   "published_utc": "2026-12-03T12:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "688e8bfd9318cb9f",
+   "title": "Samunenkov Ihor vs Nihal Sarin - XTX Markets London Chess Classic 2026 | Masters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFJzZ0xDYWxSNWJhVzNLeG9RMUw3V1ZmS284bWhORWJINVpDNDdabnlGM0Z2WXM1aVF2dzdFaUxzd1Y4U1hTYXl6RkJyRTFzcGd6MkkyQUFySlRsUVhmSkNneWN2TF9pYzMwLVhzaE5DZlp4dTBic1MwU3ktZGYwckl2dy1rZlRmWDhrYzgzdmhmeUxZS2VmYUNxaEdHZW82ZGV3VV9hWUU?oc=5",
+   "source_name": "Chess.com",
+   "source_url": "https://www.chess.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "sarin"
+   ],
+   "published_utc": "2026-12-04T19:44:31Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "db2c75e18a696cb8",
+   "title": "Today in History: December 3, toxic gas leak kills thousands in Bhopal",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObmlQRjRzS3d5a25LV1ZCU2ZPVTBKU2Y1bnlHdkk4OWdQQ2F2S3lpOTktYjlPQW9CSV92LWRObEk2WS1TNF9nMHdQd0d5NG01WjZZMlZPM0FIU1hxeWZHbDVhcXVqRjNqZi1mYmV1LVJqeXE0dGtDcURza24xMDR0S05FRTNKOFViV2hjQTllWVhoMWJQb0s4UHlUU1pyOHg0OHBDek51eHN6Nk5wMUl5WEVHX1d1RHFwTTlUYk52Vk00LVFVYVdpbnRyRFZhN0JQODR0eWU0eWtSdHhuNlo0UUs4STExMGZuV25HZ2lHY2VnUQ?oc=5",
+   "source_name": "Gloucester Daily Times",
+   "source_url": "https://www.gloucestertimes.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "toxic gas"
+   ],
+   "published_utc": "2026-12-03T09:10:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "53430c33c9c6a413",
+   "title": "Opinion | What’s a Neocloud? The A.I. Bet You Didn’t Know You Were Making.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWV3OTNPM0x5dzkxLUFibWdtZUdYMkZZSThDb2NSRmh5WE5TNENiN0UzNVZTekxWcnJYekNkOVZzZHpVazlKXzRVdXRER2h4cE9nQlZpNU5DY2M1eFRXeHFQZllqZkk4cXhzRlAydWJUaWV3WWMyanQ3ZjZ1ZFl0UU1EQWtUVU0?oc=5",
+   "source_name": "The New York Times",
+   "source_url": "https://www.nytimes.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-04T10:02:41Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "8e0e02a1dcc6cf04",
+   "title": "Why did phosgene cause so many chemical-weapon deaths in World War I?",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbDRFS1hFSmx2bHh6UkQtRWJaTXZvUldQX3cxU19BWUlWODlXTWZIUUgyWXgzY1RmTjJqa3R3X0kyNHdjYkJtdVJLaFh3eTNtS2V0dkxJZWdwNDc1eHpYZXB1LXJpdFJmbURIbzFpNFAyNzNCRTg0OHA0ZFFoV1UtUURmM3VMWmo0YVRETmg3SFF5WENXNFVNamFtX0VlQjNjdFBfa3lxN1JkQQ?oc=5",
+   "source_name": "Britannica",
+   "source_url": "https://www.britannica.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "phosgene"
+   ],
+   "published_utc": "2026-11-12T06:50:38Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "0f3ee36bb49b77bf",
+   "title": "Solidarity in stories: ASU graduate works to solve loneliness epidemic",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUjlHM1BWSmVsSlhPRWdpdUh4ZmF4SEh6X094NlBibE5WQlNWeldhSEFtb1JaZm0ydjVKNlVjNm1fSXZ6SVF4MXdVXzRsVzZlX2Ywd05CYmRNRXVKQUhxMVZUWDZpbjVZanNiRTZDR3ZyOGRMVWFrQzZ1amtFVGQtdUx2Q3FrT2lfUWpLQzdicHBjNEYxaVBTdkdoMVNTM1BuSkh2aDBDOWRSb0I5T25MLUhtYw?oc=5",
+   "source_name": "ASU News",
+   "source_url": "https://news.asu.edu",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-12-04T21:32:03Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "2d0655dc6cf89e4b",
+   "title": "Measles surge is canary in the epidemic coal mine",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1NXMFo4MXJfQ1gxX0RHLW9TWGpncGh0R25FQ2FUY3BweUswLThxU2lYX3p2R0Jhdmc4MHZqa3RfVlNoYkZLV215TW4zVnhrOHZhOGU1Ync2ZVcwaHBwemduWkRCNC1QeUNWSkF3N0hrYVZmNkFRd1ZQOFUwNExpSVp0ZllKSy1WY2ZKdnpBNA?oc=5",
+   "source_name": "Meridian Star",
+   "source_url": "https://meridianstar.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-12-05T02:57:16Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "2d1dd44c257729f8",
+   "title": "Biosecurity New Zealand Recognizes Island Cruising's Viki Moore for Work With Visiting Yachts",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTJqVThDQ29DMGlpWFB1TTR0LUZMMWJFcEJZbTViWDRoWjZQSGZReV9tX2JXWjhzUWlBRktmaldGUUFtVEc5UDNUYWViTEFJTDFxSTFLNXBRUmFFak00NjVlVUZuQzVyeWlseTh1R3lxczFlLXNxdzItcGh1bVRrbkt3QXhINkx1WkVV?oc=5",
+   "source_name": "Cruising World Magazine",
+   "source_url": "https://www.cruisingworld.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "biosecurity"
+   ],
+   "published_utc": "2026-12-03T19:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "da1a0e6f77ece03c",
+   "title": "Fire ant infestation puts thousands of residents under six-month biosecurity controls in Australia",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2JXOW5rbnUxZ3FfdFpuZVloSmI3TldLclNqSUxERno2ZFFaRVF5N0V1cmZpOVdmNWxIRjgxNWRHb1dOSUhHN29XbEpUdU0wWEVRZy1DY0FwaHFxWE1XLUJncmxsUzhLb3VnNkh0QXhweHRkNEtwMGN0eFJ6RjB3QkhEMzFYbDNsd0J6dWFqR2ZGOW55OFdr?oc=5",
+   "source_name": "Yahoo",
+   "source_url": "https://www.yahoo.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "biosecurity"
+   ],
+   "published_utc": "2026-12-03T19:07:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "5f6c0f0fa8a45821",
+   "title": "En Afrique, le nombre de cas d'Ebola a dépassé les 12 500, avec un taux de mortalité de 49,3 %, et les efforts de riposte ont donné des résultats mitigés.",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2hPbW9yS1R6dkQxdC01OVVWRkZ1UjIyenV4cmNDdHI4Y2VTdG5naFoxakdYaWRuRUFfYUQ2amc4NEtkamdmSlo1YUZVcE8tcjlXLVJrUGFlTENtRUpSemV3dVN5WGc4RkowbnhCY2VvNFkzRVhidnA2aTRtMEZXc1Ezd3hsZWlZNkNnSkI3MC1DQ25UYnJ3bnU4dmF2NGY0TTRSZGlrQ094RFN0amxETTZXa0c4SHdyS0RON3ZKZ1g3Mnpua1NnNGhCdw?oc=5",
+   "source_name": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-05T05:39:19Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "175a13e2f6641ce2",
+   "title": "Dos mineros quedaron atrapados en un socavón de La Libertad: maquinaria pesada permitió rescatarlos con vida tras más de 18 horas",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMDhrVEM1YlVKMXJLWWVUNnpiem5QU3ZnanpRZmt0V2V6SUstdk4zV1MzcFVhWHAydXJnQURJdlRHbXRTa1lZY0pPU2xObmE1VEFfbDY4cEtyRVJGc2Y2aURZMFN6NkpidEVFOVJHbkcwYk9nbF9URHlCakp2WWt6UmNLS1NGRFlFUnpIcnM0amFlcWpHV21ESEJiWFJFa3VOaGlueV9fc2VXQU16X19oU1cwLTlyNU5YaHBJSUdPTWE5VmJJQXU0YXp3YkJuOEpCcGhNaTdsMFVxUHJLV0tzd081ZGJNM2oxMFRBeUg5OGtmREhnQXgtTEhydDNKQdIBmAJBVV95cUxNN0ozTXpfMXhoalZoaDlyQjB5S1FxUmFGYUtMX3BCemNJWHU4MnZOckVXRUNyZHdMTXc3aUF1RThQaFY4Z25EVXNBQ0NvT28wSWRYUXVXZmVOd3B5YjAzdG45RG5FUmdrLVVjSE5OWE1PbTBjVktQN2Q1Vm9HUnFZdG4zdW50M1RLUl9GN1dnWlllU2llNE15Z2FnaUJpaVl2N3o2VFBNM3ZKWXNleWQxdE9vOUFETHpjWktVNng1U0J2U01lZlRKT0RieTZYbWJHU2M4REJnZ2JsUFZ2R1RoVWQ3WkZ5cjlUN2hWaWdNbTdjb2Q2ckNBSm9nQnN4bjlvZ2ZjU2VPY3cwUnB2TDJQTzZ6QU5hSjA2?oc=5",
+   "source_name": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-04T21:35:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "b13670d5bb459f01",
+   "title": "Estados Unidos detectó planes de Irán para atacar a altos funcionarios en Washington con una bomba radiactiva o un arma química",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZXdKU1Q1MG96andMT1MxMWozVGg2em5obFdxVVZVUnN6S0doVlJ3MlNnY1NCVFpzYmRsbXFESFBMTEMzNnpvRllNRGdBdmszdWo1b3I2NWF3eXZKNTNVa0x4ZzNXWWptWHlpU3J4Z211dlNXRHE2UXJkNEJKM05CaHBaNTdNWklGRXBsMGFWTk5vWXlITnVuQWlzZTg0SWZFMFZQbHRSSE53Y1VGMTMxYnlHX2h6cUFwU0hPR0xOVjRrSjBYbFVzcFEwajlmU2FvYkVNeGltcnFhcDRiSWlfbmRsakViWHZkSU5rdHJWRQ?oc=5",
+   "source_name": "Diario Neuquino",
+   "source_url": "https://diarioneuquino.com.ar",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "arma química"
+   ],
+   "published_utc": "2026-11-16T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "6eb078d204d210a7",
+   "title": "Una epidemia de ébola invisible para el mundo amenaza a las comunidades más vulnerables del Congo",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1JPZEdCdnNhcDluamRGSWs1eFZQc1NyOW9jQk81bm8tbTNtendBb3ROaW54T1AwX1RNLUZjdHRyM0R4aDQ2SWJFNk5tekVWNmpqWEhfRFA4a2sxYzVVM1JUb19SVGdnY2w0OTNTRTBBM0s1ZE9DZ1hUNmFxQlZTTEF4OF92NDAtelE4TUg0YklJaHJGVFdCd3ltei1VcV9DVWI2V1FYZlBuSUREQUlSUWtzNVgycll4NTRIajFobVA1dG9lN0JFWHFkQnUtUQ?oc=5",
+   "source_name": "Noticias de Navarra",
+   "source_url": "https://www.noticiasdenavarra.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-05T06:00:03Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "60ae90ea8f2720a7",
+   "title": "Los datos revelan la verdad sobre la epidemia de soledad masculina: quiénes son realmente las grandes víctimas del aislamiento social",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVhsc0QzMVRveFZLRjlMN3lUZWVzLUVmZ3RXbWk3ODVDN2otbEJROHVZVG9Udk0tUTNCdUNycG9McG9kZTRwTmwtXzZXdUhEMjZiSFdrUXhYYktFNERnMjBWUXZuRkJGaElNWG5Rd3M2dDVFaXZTRjdZX29RaE1PSWcxTzJ1Y2k3TW1GSGtBWkZmdk41T1JrR3hwMjBwZU1JSE5uMms5TUNweFkyNkF1TEpGcVdxR1VlMk9wemwxdGPSAcYBQVVfeXFMUHg0dmwzaTBVU1hNcWJzSkxodDdncV9JY1RlbjBHZ3VLZHJlR2gxRVZnMzRpS3A1ZExveERTX19BYXBoUlg0UXhuUlktZEVNZmVMODQ5aEotd0d0eEp6aTFaNTNOc2J2aG5xWUh1UkNDUjVZUEQtM1FIQkt5RzNtdjd0MnpHNkFrdkd1Znd1bzJRdHYzYnRjVGNfS25nUkdlbG1XSFpGd0Q5V1VraHFtSXlXdG53QlFfLTFrOTNsVXE5cXZpRXRR?oc=5",
+   "source_name": "Mujerhoy",
+   "source_url": "https://www.mujerhoy.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-05T06:57:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "e5892e1e858909af",
+   "title": "LO QUE NOS MUESTRA EL ARTE DE LAS EPIDEMIAS",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkpCTm5veGtaS3V0NFBGaEZkM0c2SU1BV3M0RDJmc1FkamN6QVJrM2JZQ29vZTVHQUdnTWFNR1FOOHlUeUM2cF9FR2E1dVo0T0s4OTBDUmZNaE9xT0hLQ2pKTDM2M1pxQTQwN1piZnlUQkdsZ1ItdFh2S1ZXLTVsNXN3?oc=5",
+   "source_name": "UNAM Global",
+   "source_url": "https://unamglobal.unam.mx",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-04T23:22:12Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "edbaeffd9410c487",
+   "title": "La epidemia silenciosa de la hipertensión entre las personas mayores",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2ZCN1J4RkdXSGplbWIwNXV3UHJTREdJbW1OTUs3SUN3SFQ4aDRSOXdlVFk1M0tseXZDeXY5N0VPVm9zbEdzdktUakFCYXN5OTkxU0pzMEgycEl6NTlaRHhpREp6Nzd3THU1YjJnSl9RMnNFWmlJTlhNdzBKTkhET3hSUU5QVHZqRU05T2U0YXhMR1AyR3JqTnlET09vZ3lwWEg1NHI0OF9QZE1TalB0OEw1T3RPTWs5VTAwYTIzZXgtNVJyQVQ3NGYwbw?oc=5",
+   "source_name": "The Portugal News",
+   "source_url": "https://www.theportugalnews.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-04T19:43:59Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "8f363b65bb31349d",
+   "title": "EL DENGUE AVANZA EN PERÚ: EPIDEMIA ALCANZARÍA LOS 250 MIL CASOS A FIN DE AÑO Y SU PICO LLEGARÍA EN MARZO 2027, ADVIERTE EXVICEMINISTRO DE SALUD PERCY MINAYA",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQnkwTmtHWXluRXBoWGpmN3FNMVphd2d3TFNLZko0VG9ZcGhQbDY2RlpDbDdxUlFKeG5lVlpMeHY2QUwtcnJYcDdyQ1QyZW9peWtvZHVDaGZiSkttOC1QMUJmWm50MUZFVk41TUFFeVFCNjMzTmlYTEdWRlY5aEh0eGc3WUtTZkw1aE5QczhtcjJtdlJpU2lCM2lRUXhiaTRYcG5SeHVSOWxuSVdPeWhldEhSRjlWLTlBeTh5cVdWeHhUbWFWYVJBZThUZUN2N05PTkJseFMzYmlNR0ttMGQ4QUV0dmtMWkVrU3FaSlhhVnhOZmpjWDEtMFhzY3ZvYXE1UDRyc1dyM05Jbnc?oc=5",
+   "source_name": "RCR Peru",
+   "source_url": "https://www.rcrperu.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-04T21:13:31Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "953d80f8e6a727d4",
+   "title": "منظمة الصحة العالمية: تفشي وباء الإيبولا السريع أودی بحياة أكثر من 1700 شخص",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOVUN3Zi1LbE9TQ0RhUVNmcWVKTjJCdTlMZVM5dEI4eWVQcTNoOXE3UHI4c0ZmUE1IRXZJSk1QVVlvNWh0YjN5bkJHM2tCcVlTbEdnMHNBem9EUlRyOGh4N1BPOU1CbWlkaHZuZ2I3N05NU3pqN3JPTlB2cE9FcF9pQWE1WENZOFBhSVNrOTlGeDluR0RGaG9HWkNYaHowZ0JHcjBEZUt2eVVtaDRUbTRQMjZhdmVjN1R2eUF5VWduR2JJS1V4aUpiRGJUeTI2SW9GSWRHdzJJUWFOYTd6OFNlQ24yRUswWXdGZXF6dmtnWHBwMlBjVlVabWdndjcwUVRycEhYaXg2N3lLRDFtUnduTi0zVzF4UHZqYmdPM21UT0t5bjVwQlFvZGNmRnNydlhRd2Nxb3JMdEtOUG4xWVd1cjRvbmpMaHM5S0lhLURn?oc=5",
+   "source_name": "تلویزیون سفیر",
+   "source_url": "https://safir.af",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "تفشي",
+    "وباء"
+   ],
+   "published_utc": "2026-08-06T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "2a1a56819dfcfebe",
+   "title": "«يُمكن استخدامه في هجوم إرهابي بيولوجي».. ما هو «الجمرة الخبيثة» التي حذرت «الصحة العالمية» من انتشاره بدول أفريقية؟",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hdmVaNlBqYnloYjU2bDdvUTFRVE9fLVcxaFBKWU5Gd0lTZUtXZGZDQ2VyTU81cE9LU2FVclZDNUZBMWhFbk15X3psS0lBc0FYYTlRcjRVR3Z0VDlsWlJJ?oc=5",
+   "source_name": "المصري اليوم",
+   "source_url": "https://www.almasryalyoum.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الجمرة الخبيثة"
+   ],
+   "published_utc": "2023-12-12T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "34745006689bf229",
+   "title": "Пять стран Европы обвинили РФ в нарушении Конвенции о химическом оружии в связи с убийством Навального",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcFByWkdROVVEYnVyWVZIN0xERkd2VURxN1RkalQyNXp1UnpPOHNWRzdpU3FFRzBvNU9HRU5HMURsYV9xYVNQVlJobzFIUGIzLUZSUFVKZzRJWFFLR1lsdVR5cVFHTzc3S0dYUjMxLVczRkVRZ3IxcnJ0SU5rdVZLdFNSZ1lsOEpJYUNDUnhrWkVnZEc3Q0FMZG9LN3J4VXNUSVRxempqWWJmSlJvNDJDVkRwVDcwcGZFN1BMblgzdFVId2I4bk5ua0FtMXFLczRpV2x4ZjZ2UdIB3AFBVV95cUxQb0FmWmx0LVdPNzR0b1E3ZEljQjE3c1pCY0hhYzFXOFhENFF6VVNxVER0NjMzM1R3UE9HZkJCRlE4R3pLekdENzJPNHh1R2h6eVpENzByYWtuRDQwYmR1YkRoVU5vdDhWZFJ1WG02V01RbXZLaDI1NlNTUHp1cGFJTWRCNkdtZUpLQ1B5bVN4aVFBeWVWaldQTkVMbVluOFlUOFJUU0ZKVDJETlpaZ0lhNHNsVk8yNDMza0lpbTI2UFhaVkV1UC13MGJ5TUZrRTZLZWhpbnhGbFkxV2pp?oc=5",
+   "source_name": "Meduza",
+   "source_url": "https://meduza.io",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-02-14T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "68d33797f5f3e4b9",
+   "title": "Оперштаб Кубани опроверг информацию о химической атаке в Туапсинском округе 05.06.2026",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VbVh2TGFZOUY0eDJrQ2JrS2Z3cF9HOXJkVlhVTzZLbU9iVzE0VTJjM2NNN0xYVDgtUWUtbWlfWjZkNzRGckpfaQ?oc=5",
+   "source_name": "Юг Times",
+   "source_url": "https://yugtimes.com",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-06-05T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "bcef3a76c7f75575",
+   "title": "Постпред РФ при ОЗХО зафиксировал ввоз химического оружия на Украину 8 апреля: подробности",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jOFNQb3BBbjJFSDBfYTZmTW5Fb3d4WVJRTG5kNlZJSXYzNzNYMmlmR3phVlZKcmtsUVhkdGlyZi1KU2RNeVJz?oc=5",
+   "source_name": "URA.RU",
+   "source_url": "https://ura.news",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "ОЗХО"
+   ],
+   "published_utc": "2026-04-08T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "1e79ba3dca2b95cd",
+   "title": "ВСУ: Россия регулярно применяет химвещества на фронте",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVViMmI5ZEVkaENmenNBODR3UkF1UEczQVMyWk1OSDRTcnVYLTljc25IUlIyeTlpVW4yd0ZHYkxPM3Ric1dSVE5nNVdHdk5GLVZVV1BUSlNLSERJOE0ySGNmOFVkMlpHZnZscmZyOVdrd2g3bDZJSWE0b205TXU4ZmZaLWZxNzE4LWVTWHZ3VHQwNEo0cktJUkZBOHZBYmvSAZ8BQVVfeXFMUE90dlJiSU4yVm9rLVdoa1ZZQkZoQkxLdTFSZTRfRGdNdHpLOFBXOWNBLXJlbmlGd1Z1aEY3aWw3a09wYXZZbUJTYm5DSmFrQXFuR0wwYkRfQndSSjFoc3pZYW9DVkw3YWhCZDNjdkNsazl4ODc5ZTRtMFVpMUo2NS00dnhCTzBUWXRsVVVnRi1YTUIwbGVCYXgwTm5RcE5V?oc=5",
+   "source_name": "DW.com",
+   "source_url": "https://www.dw.com",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-04-05T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "00b9c715b2c92cff",
+   "title": "Доклад о химоружии Северной Кореи: чем располагает Пхеньян?",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdU9yUkhxdWZTOEs3RWEwMnBNTzZjRnktak5sRFk5TnJYNFRLWXFnNWFHT1pKOHFJaU52QzFaUC1FMkVFai0zRU8tbGR6WnUtUUpUUzdTUzB0ZUw1a3BDeFJnLVkteWxzaFozckxxeGhTU1RxOWdBVmJDZVJBb0NVLWN2Zk5ibzRkMEhPb1cxelZqWEVsanBTU1ZlX1PSAZwBQVVfeXFMT3lIR2w0Z21QanlQUmFSWTh4ZjRPUlVmMUstaTAwWC0wc1hoWTlDZXd3T3FKWXhkS3RoTzVfTnZHeGljQUozZGV5eFV4RHVNMWRVQUlxV2MxQnhtczlocWNzbHVDVWx0Z1kyWWp5bl9fTEJLb0hrSUpPb3NreXBqTEliQzVWUTRsTHRwazJUQWc2MEdZWjRYNFpIMFYz?oc=5",
+   "source_name": "DW.com",
+   "source_url": "https://www.dw.com",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-05-28T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "3c0cca590cfc9086",
+   "title": "Уроженка Дербента Зарина Рахманова одержала победу в престижном Международном конкурсе",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNklEU0VQb0ZEMUZGeVZrTkt1eGU4anlyUmpJNUtGU1FsSDNvQk5TTVNicmY1V1hibzZEWEdkS1V2QUhaRzZrZnprQ05MUUtfNlhUNGMycHFMazJ4UF9CdkwxVExPQjJRdUpTSExFRC1iTGFVNUpfYzlfNmJQd0Z1a2VNV1dFazlRSjJSdkJ3YS11ZGJmWXlQbzZJMnVTUGgwd25WSWh5UU14OXJCSzhGbEw1aDJCTVJZb3JicV9UMzZHZVFaR1Zyd01kWUx1Wm0wRlE?oc=5",
+   "source_name": "derbent-news.ru",
+   "source_url": "https://derbent-news.ru",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "зарин"
+   ],
+   "published_utc": "2026-05-20T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "07ff2ea620252551",
+   "title": "Как осетинский дизайнер Зарина Ватаева продвигает кавказский этно-авангард на мировой арене",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkJ0amtyT2prdTlvMkVLMFdZZ2lZekRwRGgwLUhSaEp3U21rZk1JZzNQRUZhVFpJMWJnNk9aN3dLcGhIelpneU94WnFkWjgxT0U2bTNUUC10MkUtRXB4c2NYeWNmd3M4cW1uNzZnem5VSzZOM3BkdnNDalVpUWlFTzlaczd3UnpkYWM3SnRXQjVTQnhUMWQ0SHFfQTI3WFRPTWEzMnh0d2JNcUE1SEJ3Tm1zSlA0QzljN0d6dTBOazF3ZFUzZ28w?oc=5",
+   "source_name": "Эксперт ЮГ",
+   "source_url": "https://www.expertsouth.ru",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "зарин"
+   ],
+   "published_utc": "2026-02-04T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "cda1891b20544723",
+   "title": "Зарина Лягуфова стала лучшим врачом 2026 года в Адыгее по итогам профконкурса",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPck84eTVSQlJKRG9DbXpNZXVld193aW5DNEhKb0p1bjNxVFE3cHM3UUltdEd0eFR0REUwcXFuS1dURklfTUVDNWg4eXI5M1UzWXRKdDR1NHQtc1VJbkxZZ3ozOVdPWVJpN3RGakVUbHVrc2ZmN1Q0NXFUdXFCdGlGcFVxQVYxMHppLW1uSWFISWNYclNQUkhaaFJqbEdGM3hrMTI5Z0E4bmRMN3k4dkgwQlBsTWZYdVk0TGFtY1BnblM?oc=5",
+   "source_name": "Советская Адыгея",
+   "source_url": "https://sovetskaya-adygeya.ru",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "зарин"
+   ],
+   "published_utc": "2026-06-16T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "ef67d3de3e901cd9",
+   "title": "«Чертаново» — «Зенит»: разгромная победа сине-бело-голубых в Москве",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakVJZjhlQ2h0V2U2ck1YS2hCdTZuWkp0SnRxSk9DaXFJMUwtYVhfcEtGdE0xWkxpZFhPRlY2dGxQd3NONlp5OG5PanUtNmc0SldxbXExLTk3T1N3ZHh3NW5pNzN2WFI0UzJodU1COTFLZlBTSGFoLXR0V2pBR2RvU3FCSVhiVTduTVphbU5jTTlnZVh0NDQzcDZybTRWM3BtV3hvbGJVSWU?oc=5",
+   "source_name": "w.fc-zenit.ru",
+   "source_url": "https://w.fc-zenit.ru",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-05-23T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "8d417ca8687b0903",
+   "title": "Зарина Исламова из Сибая - чемпионка мира по муай-тай",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXJBYjQ0WG55VnFwU3VyTVpmNlhJRy1DR211YXJ1NkxQYURfTDh2ZjRjMTF0dlhvNTM1aVVJYVZpTF9vTm9HejVfUmZDQmY0dU9zcGM1b1J2TDZRMTlNU20ydDZKWkZGT3JXSVVnOHNXV1hoc09HTzlIQTBvWXlFeklkdHdhTHVIbF82VldvTXZsNDFOVEhTdURTckhJRDFyUGRZcXlRVVFjRzh0MWc?oc=5",
+   "source_name": "Газета «Сибайский рабочий",
+   "source_url": "https://sib-worker.ru",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "зарин"
+   ],
+   "published_utc": "2026-06-25T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "1392544167b13353",
+   "title": "Кыргызстан укрепляет систему биобезопасности и наращивает усилия по реализации Картахенского протокола",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkZsZ2lhYm5PTmRzTXBrclFoS244SW5EN2NuTXBuNnJGREhKS0tSYkFxbnVsdE41Nk5DZGNfSTBkQ1BiTFVpcmhUc1Bnd0FGUlRwTUNsXy1FdmJnOHp0RmFINXRJOTZ3RWRsdFVvall4RS10Z3NfMDRjWkZxVk9YREVSWHZzV0xMbWFPNXVlbXBtcmV0OVpFRkZEbC1oZDkwRjVTMmplc0tMRmoyNGtDMWJhS3YxVExZX25oMndRMngtc0tiN3ZwcnlMSQ?oc=5",
+   "source_name": "Food and Agriculture Organization",
+   "source_url": "https://www.fao.org",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-06-01T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "2e90877a48f09784",
+   "title": "外交部：日方应还中国人民以净土",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmY3BVVnp5YUwtb0lLMGdBZUNnVWVmX1ZRdTFwaUJ5OHFhSE9IRzByQ1VubkFpZkx0NFpKQXR3RTl0OEFXQVlwc0dHYUEzMU00bURPenNVanJVM1oyWGxzeXlLQ1Q?oc=5",
+   "source_name": "新京报",
+   "source_url": "https://www.bjnews.com.cn",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-26T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "32510c183247765e",
+   "title": "洗衣粉事件重演，以防长称伊朗研发化学武器 ，背后包藏怎样的祸心？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIOVdibXplcnNLb3VrZVp0eVBqaUhGRUpNOVpjRjVqb0J0QjZ2eVEyWlpLTVNnTk1zQVhuVmkyVXVxaEpVOEZVX082dEhtZGloTzRNbmRB?oc=5",
+   "source_name": "news.qq.com",
+   "source_url": "https://news.qq.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学武器"
+   ],
+   "published_utc": "2026-11-27T10:32:15Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "c93fb8749aa131c7",
+   "title": "中华人民共和国驻菲律宾共和国大使馆",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LblVnN2tVeTJfeHp5aFpQRFAwZnJEYjFBeXJmRnU1aXN2T3ZJVm94dndYOG13Zk5Ybk42c253dklJYWxHRGs5blhhSEljWjhJMU5jcHVRZUpkTlB4UGNncXU1OUF1czVmZlRlX1k2dzlYUUtMeGc?oc=5",
+   "source_name": "驻菲律宾使馆",
+   "source_url": "https://ph.china-embassy.gov.cn",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-09-07T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "e41facb7f92f1abe",
+   "title": "唐中东大使出席援毛里塔尼亚国家公共卫生研究院生物安全实验室海外研修班结业仪式",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44Y0JHN3ZqWXNXNzFpZXRhb3RMZnNvdzB0a0pJLVVvek90YzJfRmtuN19FOE9jcnhyWjJ0NUI5Mk9JT0lfN1hXTEcxTlJveW5jM29ZUE9LQUdXMjZwY2NHNHpGc0U4WVNyRlVfaHczLTVqeDlFZ0FR?oc=5",
+   "source_name": "驻毛里塔尼亚大使馆",
+   "source_url": "https://mr.china-embassy.gov.cn",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "生物安全"
+   ],
+   "published_utc": "2026-11-24T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "a6e85af93e4602a3",
+   "title": "VN beschuldigt Assad van gebruik chloorgas",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54NFVVbGppSEVYM0RMUmJ3TnU3QS00ZmRmTVZtdTctaWRndnZTRkZnOTZubC0xR1NLZ2wtN3pxd1dTZktVYVRyQlpkVlNMbXVJRjFyWWFmWS1Lb2JtajVrQkRKMjc0bGJ2ZjVYV1lETkhQeXlibkhqMnYzMVMwQQ?oc=5",
+   "source_name": "NOS",
+   "source_url": "https://nos.nl",
+   "lang": "nl",
+   "lang_name": "Dutch",
+   "lang_native": "Nederlands",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "chloorgas"
+   ],
+   "published_utc": "2016-09-17T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "39172884493ece20",
+   "title": "Miltvuur aangetroffen bij nevengeul Lent",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTk5xZmtHMWUwVTFJN3k0YWpJb2FRdHdoWWZad2JMNjZOZGdmcWRTaTFtYzZMdkNDanVMbW9wRkZCTjZyeEx5MVVMWnhybVpVWEUtOFRmOXJSbjJsekJxeWRzYUFkZTFyWlZRWHhXaGFUMTdlcE93bDN0MXNqNGFhLXNpNHNLM193N0loaHB4Zmt1ekE?oc=5",
+   "source_name": "Nieuws uit Nijmegen",
+   "source_url": "https://www.nieuwsuitnijmegen.nl",
+   "lang": "nl",
+   "lang_name": "Dutch",
+   "lang_native": "Nederlands",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "miltvuur"
+   ],
+   "published_utc": "2013-12-02T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "0f6e479809f1cd0b",
+   "title": "松本サリンの「誤報」を高校時代に検証 テレビ報道現場で葛藤する今",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ldzlaSXhGSVpUcHNJaU41dksyTzhINm9VelNtRDdPWlNjQWh2U3hsTTdoYTdmdXZUS2ZYM3BUT2Z5alBHaFdRRHMxeTRwMFVieU1vcjBVWktIWXk5OXVKbF9PZTJvbEE?oc=5",
+   "source_name": "朝日新聞",
+   "source_url": "https://www.asahi.com",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "サリン"
+   ],
+   "published_utc": "2026-08-06T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "cc7ee6d63937a0cb",
+   "title": "松本サリン事件から32年「バス車内で乗客が化学物質をまき、刺激臭発生した…」想定…化学テロで出動する特殊災害対応隊による【訓練】「当時の教訓を伝えていきたい…」 | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZeTNvSVU3cXVFTF9KNUJIX3NhU2JpR3JyVDNfM3NHeEEwQjNKT0JzZmYxRGNCeWpGOHFpZzFnWkwwVERYZURsZXBWcjBRdkFYaE91RWFsMkcwNDQ0SVRhZllLOVFUMjg?oc=5",
+   "source_name": "TBS NEWS DIG",
+   "source_url": "https://newsdig.tbs.co.jp",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "サリン"
+   ],
+   "published_utc": "2026-06-18T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "55fb03109165faec",
+   "title": "레바논, '1천400명 사망 화학무기 공격' 알아사드 측근 佛에 인도",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WZUhxc1Vla3VXZ3Z4Q19Ya01XNjh5ZkRXMDBkdmRTVFQ5a0NKX1pPZzk3ODh3MkVWZnJXelFVbXh0THVlMUZqNWNiXzF0YVA5U2xOWkFhZjZ5V1pXVGZxSlc4QWwtaE5KX1NvVkswX0JYZ2xO?oc=5",
+   "source_name": "연합뉴스 한민족센터",
+   "source_url": "https://www.koreancenter.or.kr",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "화학무기"
+   ],
+   "published_utc": "2026-12-01T14:31:02Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
+  {
+   "id": "81ec359a62ae4eaa",
+   "title": "전남보환연, 비브리오균 감시사업 우수기관",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ndlFhSTJiRHNySFFzRkRfYWE4WHdQQVF4VmhlVWpjM0ZYOUVjVG92Q2xuQmduaE1SeHdYaTcxaGprM2l3MTloTnBMckwxRlNILWViektHSTJFM3FCNzdz?oc=5",
+   "source_name": "세계환경신문",
+   "source_url": "https://www.e-newsp.com",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-05T06:57:04Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-05T08:01:21Z"
+  },
   {
    "id": "81e16df942209968",
    "title": "Cook Islands reaffirms commitment to chemical weapons disarmament at OPCW meeting",
@@ -11708,6 +12524,48 @@
    "first_seen_utc": "2026-12-01T20:17:26Z"
   },
   {
+   "id": "debb994bdd6e32a3",
+   "title": "Chile participa en la 31ª Conferencia de los Estados Partes de la OPAQ",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeEFSSWQ3OFcweWpTVEUzcWNCSlV2NHIzYjNsN2JKeXhsMDg4THlYSWhycm1aX2dGLWlEZnA5ZG5iY1JKWXN3akY5b28wc3RZV2VpbWYzRnB6ekJOMXRqVmJtVmFSXzJYWEJ3M2QxNFpyNzlYaUw4Y3VSb3RvOGpKNkItTUNrM0RvSmdrZHUtSTRFWnVvV2RJWGxReWhSNG5nZUVCYnBUeE5JazlJaUQtZk04LWhUZw?oc=5",
+   "source_name": "Chile en el Exterior",
+   "source_url": "http://www.chile.gob.cl",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "OPAQ"
+   ],
+   "published_utc": "2026-11-30T19:35:34Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T20:17:26Z"
+  },
+  {
+   "id": "07ab78cec18bc29a",
+   "title": "Comienza la investigación sobre el presunto ataque químico en Siria",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzh0d0p6d0NscnhCT3R2MUh0VWhkVFlMLUhlQ3NjWlNkOUx4czNENDdFT3RBT3ZUMXZ4bFVBem5Sbm9uRmRUVVF0MHl3SUZjMHNQcjBkOWw2MVZLOEluYWhJcUt3dmdHbXlqeGV2MEJxYWpYdGR1VGZTcDduaVlkbjBseXFnRWZ0cVlQSzUyenhPb3FJSUhsTm05czE3TkhwU3dScGJPNW5udmp0SXhlWWZoSdIBswFBVV95cUxNQzh0d0p6d0NscnhCT3R2MUh0VWhkVFlMLUhlQ3NjWlNkOUx4czNENDdFT3RBT3ZUMXZ4bFVBem5Sbm9uRmRUVVF0MHl3SUZjMHNQcjBkOWw2MVZLOEluYWhJcUt3dmdHbXlqeGV2MEJxYWpYdGR1VGZTcDduaVlkbjBseXFnRWZ0cVlQSzUyenhPb3FJSUhsTm05czE3TkhwU3dScGJPNW5udmp0SXhlWWZoSQ?oc=5",
+   "source_name": "CDN",
+   "source_url": "https://cdn.com.do",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "ataque químico"
+   ],
+   "published_utc": "2026-11-30T02:11:33Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T20:17:26Z"
+  },
+  {
    "id": "6c245c3b07401b2b",
    "title": "بريطانيا تشيد بجهود الحكومة السورية للتخلص من الأسلحة الكيميائية",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mYjdHaTJRNWZQbk5qczdsMGNJS2t3U3FpQUlya2NZZUpDN3ZLdm9MdVYxT0libTB0M1ZKbzRUUTBnWmUydFRkTGY3WDByb29RdTZV?oc=5",
@@ -12091,48 +12949,6 @@
     "epidemic"
    ],
    "published_utc": "2026-07-01T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T20:17:26Z"
-  },
-  {
-   "id": "debb994bdd6e32a3",
-   "title": "Chile participa en la 31ª Conferencia de los Estados Partes de la OPAQ",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeEFSSWQ3OFcweWpTVEUzcWNCSlV2NHIzYjNsN2JKeXhsMDg4THlYSWhycm1aX2dGLWlEZnA5ZG5iY1JKWXN3akY5b28wc3RZV2VpbWYzRnB6ekJOMXRqVmJtVmFSXzJYWEJ3M2QxNFpyNzlYaUw4Y3VSb3RvOGpKNkItTUNrM0RvSmdrZHUtSTRFWnVvV2RJWGxReWhSNG5nZUVCYnBUeE5JazlJaUQtZk04LWhUZw?oc=5",
-   "source_name": "Chile en el Exterior",
-   "source_url": "http://www.chile.gob.cl",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "OPAQ"
-   ],
-   "published_utc": "2026-11-30T19:35:34Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T20:17:26Z"
-  },
-  {
-   "id": "07ab78cec18bc29a",
-   "title": "Comienza la investigación sobre el presunto ataque químico en Siria",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzh0d0p6d0NscnhCT3R2MUh0VWhkVFlMLUhlQ3NjWlNkOUx4czNENDdFT3RBT3ZUMXZ4bFVBem5Sbm9uRmRUVVF0MHl3SUZjMHNQcjBkOWw2MVZLOEluYWhJcUt3dmdHbXlqeGV2MEJxYWpYdGR1VGZTcDduaVlkbjBseXFnRWZ0cVlQSzUyenhPb3FJSUhsTm05czE3TkhwU3dScGJPNW5udmp0SXhlWWZoSdIBswFBVV95cUxNQzh0d0p6d0NscnhCT3R2MUh0VWhkVFlMLUhlQ3NjWlNkOUx4czNENDdFT3RBT3ZUMXZ4bFVBem5Sbm9uRmRUVVF0MHl3SUZjMHNQcjBkOWw2MVZLOEluYWhJcUt3dmdHbXlqeGV2MEJxYWpYdGR1VGZTcDduaVlkbjBseXFnRWZ0cVlQSzUyenhPb3FJSUhsTm05czE3TkhwU3dScGJPNW5udmp0SXhlWWZoSQ?oc=5",
-   "source_name": "CDN",
-   "source_url": "https://cdn.com.do",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ataque químico"
-   ],
-   "published_utc": "2026-11-30T02:11:33Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-01T20:17:26Z"
   },
@@ -12674,6 +13490,170 @@
    "label_confirmed": false,
    "matched": [],
    "published_utc": "2026-12-01T06:25:49Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "12d6ad1d541c5182",
+   "title": "Lénacapavir : la nouvelle arme contre l’épidémie de VIH en Afrique du Sud",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYnh4TDEwMElzSGpOUF82ZUZhNDBWRTZoXzdIaGdGZGFnMWRmUFozX1YyLURsRlllLUlsNGMxeE1yS0tUeGtNX3JEd3E3ZTNUYnhXcXJXMlFZazlFLWFMcHhjTUw4SXBfZGU3bXZ0bWM3bGk3bWNyODJKdU42RmFqc3ExRHRTRURsNVlyM1QzVVRMTHFDOXlZMzNGVEpVaENueFJtajd5V0JETlJIckVZNEFONWFadw?oc=5",
+   "source_name": "Arte.tv",
+   "source_url": "https://www.arte.tv",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "15b0eb6c3570a4a8",
+   "title": "Epidémie d’Ebola en RDC : lancement d’un premier essai contre la souche Bundibugyo",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRElNaW9oTDlhWUFvVGlaUDdWWWN5MmdRdkk5bDNKcHhweEJnZHU3V2l0eUpzaW1ZZi1INkxkbjlFTzk1aTVuUW9FQVFLTVZwdnhOcDA4eHE5b0dZaE5MYUxwaDdUSUdMRkQ3N0swc200eHBLc3RSU3VpYS02bjNlZWJ6TVZNOUlzaUlGYUJMYmZpdnBtQ2RwQWFydVpsUFJ2NGU1MTNBZlp5ek1fRWJlMkR3?oc=5",
+   "source_name": "Egora",
+   "source_url": "https://www.egora.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-01T15:15:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "05ea8a4e76c6c2fb",
+   "title": "Santé sexuelle : 1199 personnes séropositives en 2025, l'épidémie continue sa progression sur l'île",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbzZfUlpaaUR3Sl9VRnNmQ1ZwdWtONzlna2JzcW82Z29DV0RtLUJsa1gwRHA2TnlaSDRxZXVFb2Q3aVFXYXAtVzlaSjVQbWsxcFdyVzJqOTBrcmEwVjdXamd5R2cwbGJHSWdocXRTbXMxek1DVlI5N3VtUnpzbG54VnVCQWNKOGlKZXJoT1gyTnpnN3VMT2N6cW5RLTFaeW1NUXgwZ2lyaFBHT3pqODg4RThxeGRzc0RacWlET3RBaEh2NmJYUG53?oc=5",
+   "source_name": "Linfo.re",
+   "source_url": "https://www.linfo.re",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-01T10:03:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "dbf8e1e42d473ed0",
+   "title": "'La fenêtre est relativement limitée pour pouvoir contrôler Ebola' en RDC, alerte Anna Halford de Médecins Sans Frontières",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcTlnMF9Dck9iWkVBdDZITXc3S0ZPRHE3WGpaWmRnVlZPV2NoWk45RldEY0k3SGIySWlKenJBajNrQ013Wi1BcWo1c3ZnM1QwSU1fSXJYZ1cwNjRmcWpOMTFXTVRhZDA2eXpMSkY1YURjNDhwWklzM2lKZ3BOR1Jod0F0eWo3cWVZaGJUQkt2RlhoR2RsMm9Xc0xrZjdfeW9kQXR0QW9VR0FBSEctcDFqSnZ4aXFIMTI4bnlzTGZILVZEMEk2SU1feFhGUVozTmh4ckI5dkIwUmpza0VLSEo2Y0h6bGR1U2FHOU5FZA?oc=5",
+   "source_name": "RTBF",
+   "source_url": "https://www.rtbf.be",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-01T13:24:43Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "29c2e7ac4e6d8a5c",
+   "title": "« VIH : +41 % de jeunes testés positifs en 10 ans. C’est le bilan du macronisme ! » – Le député LFI Andy Kerbrat dénonce la responsabilité du gouvernement face à l’épidémie du SIDA",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rRDZzOE10NmdvX3RTbTZfS29mb2xOWUhlUDZEM1NSd0ZsbWRUa09xSG5rMWE3QVVScmJMby1Wdkd6ZXp6UExhdHRidnNtRW92dXdueWtPQ0ZGamswaWtWb2JOS3FvNjNRM1NJSjltbzZRZw?oc=5",
+   "source_name": "L'insoumission",
+   "source_url": "https://linsoumission.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-01T15:16:50Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "03a1bfd8c00b9426",
+   "title": "Grippe : les virus circulent de façon précoce tandis que la campagne de vaccination « démarre mal » en Pays de la Loire",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWkVBYWZCSjYxbGd3emhlVmsxY3BTR0RhQzBGUjVBYko4YVNhNFh1OVVoMnN0bUV5TThxSW1fbUdsTG5BRzVBUm9BV2M5X25iY2lybmpESi1GYzkxV05HX1Y4V0p0dks1Sm5mdUlZY0lsV19wbWxISzBhX254Y0VURE9qZTFnWGZyWV83dnRhZ2ppREtkT2pMNUpDcDk3cHZkR0s0T2dlczZpeWl6OGY3eVBXY01vSVRXX0VWdkVlb3hJQWFWWlFSX080ek1wdE9kVkNJUTZiQ2x3ZXAtX0xBS3FIb044d0FsUTVyUTdWUDZPcmV6UVhneFBvaHdXU2FNRnVXUXdITEh0c19SN1hLbDVNVm5qaENDTTZn?oc=5",
+   "source_name": "Ouest-France",
+   "source_url": "https://www.ouest-france.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "virus"
+   ],
+   "published_utc": "2026-11-30T06:01:03Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "916caa92c7dc12d6",
+   "title": "RDC : Plus de 6 000 morts dans la nouvelle épidémie d'Ebola",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTldwXzEtcmVLMFpmcXZiczJDNXR5d2hrVVFONjJfNGdpX1ZKUEVQcXoxeVB1UHRDQ3JWWV94dUpPZGpOZU1QZE5pa01UWVdlS3NST2dRZ3RYQ0c2Rmd3blU0X3VILXlGQnl5bGJqT1EwWHpMcHFZSjNvMTR5djEzcGt1WENjdnVOaU5nU0p3OWpyaU9vNTk3U2dhbW1IUHJ5UmFHekNfNVg3S3RlaHduTzBfWFJGN200a0dScFdrTHA3cTg?oc=5",
+   "source_name": "koaci",
+   "source_url": "https://www.koaci.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-01T10:19:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T19:34:48Z"
+  },
+  {
+   "id": "93817ccf1c27c230",
+   "title": "En RDC, l’épidémie d’Ebola la plus rapide dépasse 12 000 cas confirmés",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVVyaWdaTEJERjllOThpZ1Y1c1RMbHJYZndwX3I0ekIzNlFtMVE1ZjFpOWVwbFR0Nzc3Q2tZbHdoZmxlbnZPT01RU0xTZ3RYanJjb1NqQXMtZ2RVa3BVbHJMQ01lLWxvNURORVd6WjRuaHRySVQ4cnhXY3Z0ZWpIcnFTY240ZjVGOTJGTFFCNE1fMHYzaHdtR1hMTGFTS3ViSjRmNQ?oc=5",
+   "source_name": "Euronews.com",
+   "source_url": "https://fr.euronews.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-26T09:55:35Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-01T19:34:48Z"
   },
@@ -14508,170 +15488,6 @@
    "first_seen_utc": "2026-12-01T19:34:48Z"
   },
   {
-   "id": "12d6ad1d541c5182",
-   "title": "Lénacapavir : la nouvelle arme contre l’épidémie de VIH en Afrique du Sud",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYnh4TDEwMElzSGpOUF82ZUZhNDBWRTZoXzdIaGdGZGFnMWRmUFozX1YyLURsRlllLUlsNGMxeE1yS0tUeGtNX3JEd3E3ZTNUYnhXcXJXMlFZazlFLWFMcHhjTUw4SXBfZGU3bXZ0bWM3bGk3bWNyODJKdU42RmFqc3ExRHRTRURsNVlyM1QzVVRMTHFDOXlZMzNGVEpVaENueFJtajd5V0JETlJIckVZNEFONWFadw?oc=5",
-   "source_name": "Arte.tv",
-   "source_url": "https://www.arte.tv",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-11-30T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
-   "id": "15b0eb6c3570a4a8",
-   "title": "Epidémie d’Ebola en RDC : lancement d’un premier essai contre la souche Bundibugyo",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRElNaW9oTDlhWUFvVGlaUDdWWWN5MmdRdkk5bDNKcHhweEJnZHU3V2l0eUpzaW1ZZi1INkxkbjlFTzk1aTVuUW9FQVFLTVZwdnhOcDA4eHE5b0dZaE5MYUxwaDdUSUdMRkQ3N0swc200eHBLc3RSU3VpYS02bjNlZWJ6TVZNOUlzaUlGYUJMYmZpdnBtQ2RwQWFydVpsUFJ2NGU1MTNBZlp5ek1fRWJlMkR3?oc=5",
-   "source_name": "Egora",
-   "source_url": "https://www.egora.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-01T15:15:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
-   "id": "05ea8a4e76c6c2fb",
-   "title": "Santé sexuelle : 1199 personnes séropositives en 2025, l'épidémie continue sa progression sur l'île",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbzZfUlpaaUR3Sl9VRnNmQ1ZwdWtONzlna2JzcW82Z29DV0RtLUJsa1gwRHA2TnlaSDRxZXVFb2Q3aVFXYXAtVzlaSjVQbWsxcFdyVzJqOTBrcmEwVjdXamd5R2cwbGJHSWdocXRTbXMxek1DVlI5N3VtUnpzbG54VnVCQWNKOGlKZXJoT1gyTnpnN3VMT2N6cW5RLTFaeW1NUXgwZ2lyaFBHT3pqODg4RThxeGRzc0RacWlET3RBaEh2NmJYUG53?oc=5",
-   "source_name": "Linfo.re",
-   "source_url": "https://www.linfo.re",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-01T10:03:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
-   "id": "dbf8e1e42d473ed0",
-   "title": "'La fenêtre est relativement limitée pour pouvoir contrôler Ebola' en RDC, alerte Anna Halford de Médecins Sans Frontières",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcTlnMF9Dck9iWkVBdDZITXc3S0ZPRHE3WGpaWmRnVlZPV2NoWk45RldEY0k3SGIySWlKenJBajNrQ013Wi1BcWo1c3ZnM1QwSU1fSXJYZ1cwNjRmcWpOMTFXTVRhZDA2eXpMSkY1YURjNDhwWklzM2lKZ3BOR1Jod0F0eWo3cWVZaGJUQkt2RlhoR2RsMm9Xc0xrZjdfeW9kQXR0QW9VR0FBSEctcDFqSnZ4aXFIMTI4bnlzTGZILVZEMEk2SU1feFhGUVozTmh4ckI5dkIwUmpza0VLSEo2Y0h6bGR1U2FHOU5FZA?oc=5",
-   "source_name": "RTBF",
-   "source_url": "https://www.rtbf.be",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-01T13:24:43Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
-   "id": "29c2e7ac4e6d8a5c",
-   "title": "« VIH : +41 % de jeunes testés positifs en 10 ans. C’est le bilan du macronisme ! » – Le député LFI Andy Kerbrat dénonce la responsabilité du gouvernement face à l’épidémie du SIDA",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rRDZzOE10NmdvX3RTbTZfS29mb2xOWUhlUDZEM1NSd0ZsbWRUa09xSG5rMWE3QVVScmJMby1Wdkd6ZXp6UExhdHRidnNtRW92dXdueWtPQ0ZGamswaWtWb2JOS3FvNjNRM1NJSjltbzZRZw?oc=5",
-   "source_name": "L'insoumission",
-   "source_url": "https://linsoumission.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-01T15:16:50Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
-   "id": "03a1bfd8c00b9426",
-   "title": "Grippe : les virus circulent de façon précoce tandis que la campagne de vaccination « démarre mal » en Pays de la Loire",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWkVBYWZCSjYxbGd3emhlVmsxY3BTR0RhQzBGUjVBYko4YVNhNFh1OVVoMnN0bUV5TThxSW1fbUdsTG5BRzVBUm9BV2M5X25iY2lybmpESi1GYzkxV05HX1Y4V0p0dks1Sm5mdUlZY0lsV19wbWxISzBhX254Y0VURE9qZTFnWGZyWV83dnRhZ2ppREtkT2pMNUpDcDk3cHZkR0s0T2dlczZpeWl6OGY3eVBXY01vSVRXX0VWdkVlb3hJQWFWWlFSX080ek1wdE9kVkNJUTZiQ2x3ZXAtX0xBS3FIb044d0FsUTVyUTdWUDZPcmV6UVhneFBvaHdXU2FNRnVXUXdITEh0c19SN1hLbDVNVm5qaENDTTZn?oc=5",
-   "source_name": "Ouest-France",
-   "source_url": "https://www.ouest-france.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "virus"
-   ],
-   "published_utc": "2026-11-30T06:01:03Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
-   "id": "916caa92c7dc12d6",
-   "title": "RDC : Plus de 6 000 morts dans la nouvelle épidémie d'Ebola",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTldwXzEtcmVLMFpmcXZiczJDNXR5d2hrVVFONjJfNGdpX1ZKUEVQcXoxeVB1UHRDQ3JWWV94dUpPZGpOZU1QZE5pa01UWVdlS3NST2dRZ3RYQ0c2Rmd3blU0X3VILXlGQnl5bGJqT1EwWHpMcHFZSjNvMTR5djEzcGt1WENjdnVOaU5nU0p3OWpyaU9vNTk3U2dhbW1IUHJ5UmFHekNfNVg3S3RlaHduTzBfWFJGN200a0dScFdrTHA3cTg?oc=5",
-   "source_name": "koaci",
-   "source_url": "https://www.koaci.com",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-01T10:19:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
-   "id": "93817ccf1c27c230",
-   "title": "En RDC, l’épidémie d’Ebola la plus rapide dépasse 12 000 cas confirmés",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVVyaWdaTEJERjllOThpZ1Y1c1RMbHJYZndwX3I0ekIzNlFtMVE1ZjFpOWVwbFR0Nzc3Q2tZbHdoZmxlbnZPT01RU0xTZ3RYanJjb1NqQXMtZ2RVa3BVbHJMQ01lLWxvNURORVd6WjRuaHRySVQ4cnhXY3Z0ZWpIcnFTY240ZjVGOTJGTFFCNE1fMHYzaHdtR1hMTGFTS3ViSjRmNQ?oc=5",
-   "source_name": "Euronews.com",
-   "source_url": "https://fr.euronews.com",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-11-26T09:55:35Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-01T19:34:48Z"
-  },
-  {
    "id": "a583fd1810e5d832",
    "title": "(Multimédia) RDC/Ebola : le premier vaccin ciblant spécifiquement le virus Bundibugyo entre en phase d'essai d'efficacité",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UVlVHblY0YldaVU9ZeXR3THFFdnAwNXNHdWwzNnZzT3NJUmwyc09QT1M3SldVNWl0c0dvMUxXeTVIa2l2RjB1UVoyWldQbzhsV3lyNElCOGVNeWhNRkh5TGZvZzV5eTlWbnZrZWtKeXlwMVdQdEFQaUo2UQ?oc=5",
@@ -16475,6 +17291,907 @@
    "first_seen_utc": "2026-12-01T02:32:43Z"
   },
   {
+   "id": "67fcbe39d235175d",
+   "title": "We Were So Close To Ending The HIV Epidemic. Then Trump Started Cutting Funding.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15SkVrLWZ5dDFOSllBc1BLLXZXc1BOb1ZIQ2NMVV9qQVdwSG1IZEdLUVZTTFl1bUNtZkxWbFlnUFpsX2NLSjJEbWJfLWgxcUV6bERhbE5xVTktZHNVRnlSUDcyR3pEX0lia1pjVmdSZnVWbTBHQ25aOWU2SQ?oc=5",
+   "source_name": "Yahoo News Singapore",
+   "source_url": "https://sg.news.yahoo.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-11-30T21:43:24Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "013149ae29d5fa2e",
+   "title": "Ebola Surpassed 6,000 Deaths in Dr Congo, and the Strain Still Has No Approved Vaccine",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnc0dGFsVktVYUtKNnFkTDEyUE9uRFV3N1lJTHZRalpaN1ktOXZRTjkyOHF5elZ6RGoyNHg1UGkxUU1VTVRGd1pXcWQ0STA3cXZQdktRUUQ4ckpadHZUS2RiZzhqU3NFbG9HUEppNm9mZ0pGcVpITXVFSnQzMXhZellXYkJQc1huME53TQ?oc=5",
+   "source_name": "Latin Times",
+   "source_url": "https://www.latintimes.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T16:39:10Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "61c8442db8d34445",
+   "title": "HIV becomes a leading cause of death in working-age Russians, report reveals",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGJ2RkZKR3VFSlpWNDJ5NDRFS0V0V2RNeDJuZllCM0FaZUtFOGdGZmloNE1fYU85ckRTX2ZKQ2NSN2k4OXlZZFdmQWY3NGg2aUhkQnhwQXdrYkJMTEtiTHY0U1phUTNKaXJ1WFRBcDAzaXlTQUtsenpBSkRuSG1DSVNLc0VoZ25aOGhxMWRPVkVBemsxemNNOHVjM3k0RGFTeXR0c19XLTBDVk80UDZENDUzYkdadEVsOHFWTnpaWQ?oc=5",
+   "source_name": "The Telegraph",
+   "source_url": "https://www.telegraph.co.uk",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T05:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "aac556b5edc18b0c",
+   "title": "Game cheats malware risk grows as US searches surge",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zcUZhTUdUOHJpYkdRbldydHctNDk4QndkYXJFNFlyNXFuUld1eXBLd2ZYWTh5TUdpekZTeW85S1N0Y0ozNE5IM3hFWm03aHE3ZjJ4eGxoRkdfMDcwbkJXaHZYRTZhQkpEQjEycVg0b1FCLWtGZVE?oc=5",
+   "source_name": "Cybernews",
+   "source_url": "https://cybernews.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T12:57:30Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "ec62e51462c77515",
+   "title": "Fiji among countries with fastest-growing HIV epidemics",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcE4wR3VKZzBES0N3V2lIWEtrYXFsQ3J5ZTFHc3ZVdWFVR2lPWEVmWkZ5WkhCd1ZxbEhfTHJzRGp0cnlJRUJNZC1QX3JKVGpvU2NLZDhvaTVHM05yQmpEVldBVDZyeVpsa0l5RHBJandRTHpsSDduaFpETzZma1pWOE03bDZFYWRHUTF4a0Z2eXljcHdQczdTQWVGZw?oc=5",
+   "source_name": "Islands Business",
+   "source_url": "https://islandsbusiness.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-11-30T23:07:45Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "f5a9f18b56e10e6d",
+   "title": "NSW enacts third biosecurity order for fire ants after inner-Sydney detection",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWVZNUVVbk5DWkJWMjNFQ2NLUzhzcmNmdDBpV1hOTml6azVDVU1FdFExbk1mVzlYbWdZZVhoSVRhS2k5Y01FRUFjb2dEMk0tanY5SVI5TXZlNWFQWndxZmYtOGFsaGdubVdZd2FrMUVlMGVZTGp2ZGtPMjNFRHh3b2RvNTJ0MlVHRUN0bmFyN29qb2I3emVyUmJObThQdE8xaktYUVdLZG8wMnc?oc=5",
+   "source_name": "PS News",
+   "source_url": "https://psnews.com.au",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "biosecurity"
+   ],
+   "published_utc": "2026-12-01T01:44:09Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "c78d158eb7e415d1",
+   "title": "Shared Roadmap For Stronger Biosecurity System",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaUwzZ3BXbjdRdVpMU0ZuMVJBa3ZBcTFyUmhtZEE1M2R1bG9Wb0lCQy1XTGh5cVFBR1pOeTVxcjJtQkwzMktYZXVlMHg2S3BoNmQzS0VIVDRZb25JM3ptNDFPYlFPMG1iTDFmSURWMERnNjAxVmVuRGxZUjVFZmZkd0o3d2Q0VGluNVE?oc=5",
+   "source_name": "The National Tribune",
+   "source_url": "https://www.nationaltribune.com.au",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "biosecurity"
+   ],
+   "published_utc": "2026-12-01T00:31:09Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "6594b471498f3969",
+   "title": "Palestinian red crescent warns of epidemic Outbreak in Gaza",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IcmRhbENnbkVuckFYZ0NqbFpucGFjcjlmUTB5Tnc1bkZqQmcxRzVjd0xNVWl1bVNqREc0SmxBNW1qWHlSb2NnaXZDOFkyYWM?oc=5",
+   "source_name": "وكالة سبأ",
+   "source_url": "https://www.saba.ye",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "outbreak",
+    "epidemic"
+   ],
+   "published_utc": "2026-11-30T11:30:51Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "72d15cd06f6347cd",
+   "title": "Sustained commitment needed to address growing HIV epidemic in Fiji and the Pacific - PSGDN",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPai1rZ1Z1Z1VFakZCUEVuaVBPV1prdlJIVDllamZQWGxEV1dFc2J5MWE1ZjZYUC1wRmJqMnFBeUtleExQWjBqRTZuUnVsSEFJVk5mOTNqVUhpRHBhUFVzbVN3cHZTYnNfYmNOclVlYVJ6MkI4bW90LXhmTVVYdFpvdTkxOFByTmdrcFFLX1pRMHdZV1g0QmRKYWtZb0NpUlpYNzFpdHE5VHFUUEVTNGNuSzBCdXBoUFRMZkZFOXlNdVB4SDhmVFE?oc=5",
+   "source_name": "Fijivillage",
+   "source_url": "https://www.fijivillage.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-11-30T09:59:02Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "593b7bfd6be443a4",
+   "title": "What to do about the epidemic of bad dogs",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPck1Fb0dOY3k1RE1IcVljaTZkS2MwTFVUclZhYU5LanZLeW9kOUZJOVc1RUxtSmJCNWNtUmFtM1NwTEx6RnVKTTRkdXQteXV1djZsdmVxazctOGFPcDVTalJnY1NLQ2RVeHFPV0Y5U1l1T0xzdFUwOTlBUDJmQlROeFNqQS0?oc=5",
+   "source_name": "The Straits Times",
+   "source_url": "https://www.straitstimes.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-11-29T10:01:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "4532119fd9c99bbc",
+   "title": "Helen Rees: Four decades on the frontline of SA’s HIV epidemic",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWRQUnlsMmhTZnYzcl9IYXZCX1REMDd1SnM5Nk1TZW5mOFBfazVrVnd5ZF9nTnYtNDJzSl9nZjM0YVY2OVk5T0FoV1A3NS1fTEJPQWt2TkF2Z0xsUjUxN0c5NXd3Y2hZMV9URWRpVENicU9GZ0p0Rjd5VTBMd2UzSlFRV2Q5TmVFVlBvRGg3aGR4NUs2elV2a0hR?oc=5",
+   "source_name": "https://explain.co.za/",
+   "source_url": "https://explain.co.za",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-11-30T14:05:47Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "dc32c975934fa26d",
+   "title": "Helen Rees: Four decades on the frontline of SA’s HIV epidemic",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSmxDX19YMWI2OWRMeHN4VUlrVEFEdERpSUswYkFPa3FQZVIzTm1DQVB5ekk1TUxBUlotTXhILXI4UW5OdlN1THZhSjJiWkVHa0NIU3VyWlY1dVkxOUFDSjZYZzVPQ1BQeVBzTEdGUV9mc3NZQUF4WFdvQndCSEppLWE0MmRpVDFab1VxVHd6cjNDVXJyOG8xRkVDMG1MM1RNa2pBUUVqTjhldnU0bjR4OFFYT2lxUm1HMWdF?oc=5",
+   "source_name": "Bhekisisa",
+   "source_url": "https://bhekisisa.org",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-11-30T02:33:16Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "4a748bf81c9b6cc8",
+   "title": "The RSI Epidemic Is Costing Employers Billions, and One Danish Specialist Saw It Coming 30 Years Ago",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd21QR1BjakUwS3pSSWhRak5keDdtMGRyV05FSVNEdHNvUDM0dFFTYVI5N1kwMy1xSzA4VGROSE1UM3NaVHdjRTN3cF90bWhtX3ZuRDBXQktiRVJMUHBnd003QkQwOFdHcjdXX2licWhRSW1tT0J6aHM3U2hZRnA4Q2k4cGZ5Qko4MXRzSVFPVFpVeFV3NFJCdWwyTEQ3Y2tMM1J5VFZTbmNtNU5rSlhsbDkxN1NXekhNc2w4RUc1YkMzelk5c1lwc0ZuaExaTUIwc19scVF1M1BrS3VzVFhwNTFUVGM?oc=5",
+   "source_name": "ACCESS Newswire",
+   "source_url": "https://www.accessnewswire.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-11-30T16:20:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "e6525131cc93e0d4",
+   "title": "Mixed emotions as buffel grass not named weed of national significance",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWZPd1NuaXZrNFI5ajZ5RnBvRmFkbjFReUNKOTBnd3AzTXc4M2dmWHJOeVFEZmtra2c0RDFNYWd5T0pSLUVNb09xcDZNRHViZndNcDRBeE41T3RXTWI2LV9YVDl6VjUxbXBPeEtoaGM3RlR3dm1uWTdQODZSX25TblBNRUtKbV9PTUZZYjZrVUJOS0JCbHE4T0dSSVdoSzNfcERhQ3Z5TlFFUQ?oc=5",
+   "source_name": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "source_url": "https://www.abc.net.au",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-28T00:28:04Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "2f459d9e5b483e9f",
+   "title": "Health Minister: Meningitis cases cannot be classified as an epidemic » Iraqi News Agency",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMURVS1JuU1kxMmxzRkdZbzY0dHhGNF9oUGJCbkMxeHpRcEUtaFg1Z2IwRngwOHhQTFdUUHNmaTNpeE56YzZZX3pidVVuZEZ3NjAtS05TM2lHUmt2V1hic29lVXpVZlA1cnIyWHRTTG1mMWVuUW9rYk90LVRwV1NrNmhnLVhuT3VPOFFwdlFqWWtsZUJDWG1oZUdmcHRlcjRsckFkdFVR?oc=5",
+   "source_name": "وكالة الانباء العراقية (واع)",
+   "source_url": "https://ina.iq",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-11-29T10:52:44Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "51a371f23a6db4a0",
+   "title": "\"L'épidémie n'est pas terminée, on a encore de nouveaux cas\" : si l'on ne guérit toujours pas du SIDA, les traitements ont considérablement évolué",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQR1dtdWdiT3g1VmhqNTAxTmt6VG5CV2V0Y0NWeEN3ZlBGMjNzbEZ2b1pqOWhOVG14UHlKMTlGejh2Z1N4X040YmtLeDRsTlBGSGtzcDgwUWpKQk1zZU9YbzVsTk1SenlfX2dJZVhlZm1GNGJzSUl3Mk9MUzlwWGFEdDhybGV3RWlQdm8xbWFwbHVPLWZSdS1lRTVOdGozU0dGcXZ4QnpyMlRIQVZiY0ZqVmg2ekFIaWRUUUdVdnF1MGcySmpQY0MwQms3dEtQeDBOVE1aWFFpS3RQMlFHOUtoRllKRXNPUWNCVm5jOTIxbW5CQlNWNGM5aVJrM0NTZVN4MTBBNTlqVW1FYUdSWW9KaTFwYUFBcDczTzZ0WGZONk9tWFNGRFdRbVJ5eU5JRHlHRVFSRzN0SmwzWUFWWEtuRVhsd0QzbXpLWnk1YkxR?oc=5",
+   "source_name": "France 3 Régions",
+   "source_url": "https://france3-regions.franceinfo.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T17:55:10Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "fc12e16ed6c3b756",
+   "title": "Ebola en RDC : la barre des 6 000 morts a été franchie",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtYkZMUlFXdDJMSWlqbldJYS14UTBESXQ4c1pXOW8xNFlKT2pHTGFDN0c4N1hKRnZvdElCc1l5U2Vpb2tDUlVXNkRxTVAyXy11Vm1KTnI2MA?oc=5",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T14:15:58Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "f2022eaecb8bca7f",
+   "title": "« Une possible aggravation de l’épidémie » de VIH ? Comment la baisse des financements des pays riches fait planer le spectre de la résurgence du Sida",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTnlHZTRPREUyNUZ1TVppZkNKeW90b1JpTldtUUlBMmdmT2tDMFcxU2RNU2RYNzNraXN2dVJ5b250akJVWF83OEk3Mno1dU12M2wxNF9RMjNiX2E5aHVoczdhMzZ4blJJYzh6WlY0QW5ZYjUtVWc1SkpHaDBSUEo4MVlESnZXdVk4dWVqSmQtZzVzemdJbVg5akN1bXdLdzFrSy1zTl80VXlCSVowTVl5UTFCZVEyWGZZRkVZNnR3Z2ZNWkpodVR4TUZlRmlqeTVOQ3NtNlh4Wk0yWHBVc0dSVXlOZkQ2UkNPOVlFdFhZdExxVGxPeDlCRVF5czdHWTBQcU41R0xYU0VPNklwaUxLQk1pTmhjaDZFUkVYa0djNDAwWEVDcUhV?oc=5",
+   "source_name": "L'Humanité",
+   "source_url": "https://www.humanite.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T17:43:51Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "0d342e1aeb9a12f5",
+   "title": "Plus de 6000 décès liés à l'épidémie d'Ebola en République démocratique du Congo",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZTNHZHZQM3JTZWpYQ3lKVWhCNXJHekdaSk1iZ1NxZHluUU5NcnJpYW9EZHh2eGM2QlpyTHpraWMxN0NqMkQtb0toZEFNWkNqd1lFS05NUGdfYnNDcnlkdmVpOTNoUFlTNmFhdUZYbGNMN1pWN1JoTGFsMlJVSkszT2dlY180MGZiaWxlX29nYzB3cEFfZHlqbW80by0tWFFWc1Z0RWdFS1dRcE1qa3hGYmhuSnVnQUpGSGVfOG9Pam1vczZlWXJtOTItZ000ZVk?oc=5",
+   "source_name": "Noovo Info",
+   "source_url": "https://www.noovo.info",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T17:08:54Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "75e3f35e88af49ba",
+   "title": "Combinée à la biosécurité, elle a réduit le nombre de cas de 96 %",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2tvbGtTRGxRY3M4UkVIV1dVRklhTVFXeDhVSmJrUnlKQnVWbkRETDZSWmRCLVZ2czA0a2R2QlpCbUlOeFp4ZUtWSW9OTjhxX1JqRU5RcXViRkZINjdiN1ZZUFhFWENPSGFhT2p2T0JwVlplSTRLYV9WX3gyRlRWRHRIV19vVVR1c3RyQnlkZnROQjFFWlo1LTRLN3BaQkJCaE1Pcmw2QUloSXM?oc=5",
+   "source_name": "Filières Avicoles",
+   "source_url": "https://www.filieres-avicoles.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "biosécurité"
+   ],
+   "published_utc": "2026-11-30T15:40:50Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "c675480026bd8ad1",
+   "title": "« La logistique est au cœur de la lutte contre l’épidémie d’Ebola »",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGJQUTBrbDJ1TVdNRmxWRVBGRlZWOFBiQmtaZmhuUjVzaWNRNkw3YUIyV0dVRVlHcTF2a0EwVGZ0WFRSTktwWk5iSDdfbmJxQzFsa3JfbkZLb2dsYWpGRXZ3MlB2OEJ5VUtpSXhzUHJZSmFPc3dSdW9xQlEwM1ZqSUhKR3pDcmtKOE5ZZVFwTUtLX2RkZXRhUEJNTQ?oc=5",
+   "source_name": "Handicap International",
+   "source_url": "https://www.hi.org",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T08:51:08Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "94548412b999fa8c",
+   "title": "Lalheue. L’épidémie de chalarose du frêne touche à sa fin, « faute de combattants »",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb25tY0Y2a29EazMxNWxMVEU3WUlyZENvYXY1N25FVFQ3a0d3YnZCRUExemxaRUI5ZEFLS0Z5S0FXYjBtRF82QWFCTGNsZnFfTVBnRENtaDRKLTFsdEZPb1ltNkVVTFNFbEY3TzBuU0hlUTRSZ0hUaFB2UUZOeTMyb0s1bl8tZ0JRS0dmaXNyLUhtRlhPTGRvTE56cVJyLTZKbnNBQlMzSXR6QTJEWVhBYkx6TEk4YmM?oc=5",
+   "source_name": "Le JSL",
+   "source_url": "https://www.lejsl.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T16:23:14Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "41e600ac8bc67cab",
+   "title": "République démocratique du Congo : l'épidémie d'Ebola fait plus de 6000 morts en six mois",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaEpsVnhmTExsUGsySXZKTnZwbHNNaGozZDQ4Qy1xSWN2SzE0VGRJNW1EMUs2LUV3OVo5VVVtekJGdzcxM05Ub050X19BbTdOUXZEZmZFaVdxRWVTVHFPMDYwQ21YOGtxeDZoY080NnNha3MwTkpqMFJYNlRISnhqdFc2UmlJMGNlZktyZEVsMTB2M3BYRkF6NW5OS1MxV3p3MHI3d3JUWUZwU1loSTJBRVNPaTlzTFBGd3hCejZMWmpNUXRndnV2NVY3TU8xVmc?oc=5",
+   "source_name": "Regards protestants",
+   "source_url": "https://regardsprotestants.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T16:52:03Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "19a8077ce858afa4",
+   "title": "Grippe : l'épidémie s'intensifie, la vaccination des seniors en forte baisse",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcU5YZ1dMOUU1M1NuR2psLWFxUjBYVEllQmNSeVlkTEdGdm5rckdtMUxKOGw4cmhOd1cwRU1PaUVSRlkwYnIxR2xPRk8yTHVmRldjX3dHWG1FZ0JyRmV4Tk5wRnI4dk81Z0dMRzdQSjFGODNDNGxnZ2MwbWl0cTMxSldQTWN1QldxQ3NmWTFPVDF0ZWYydUc0eDBMd2toYTNuSThFYnlWWTFPRzQ2eXQzaFNaTUxEX3Q4NUt5NnA3NVEya3B3cGNLVlE2cXA2Q3FKckFzMQ?oc=5",
+   "source_name": "La Provence",
+   "source_url": "https://www.laprovence.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T09:22:15Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "f3961ba9dad9c109",
+   "title": "Grippe : 500 000 seniors de moins vaccinés cette année, alors que l'épidémie commence dans la moitié de la France",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNnpGOS1yUVE4ZWFUVFpkZ0Z4c25Wd2tiSEJCOVNhZUU1VGtoRTB1WG1aRWNPV09EWkkwTUp1TXJCVkxuX1dmZWFYRXlENnJyd2NGUF80T2UzdW1JY05JeHlTMFR6elhuSjFfR1pQUWlxczg2UTJLRU00MlFWbExOd0VZcmR6M2h4cXhfS1VfOTZ6VGViY05saVJNbGRSWHRiUjRSbQ?oc=5",
+   "source_name": "Linternaute.com",
+   "source_url": "https://www.linternaute.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T13:40:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "821b7b45828b4791",
+   "title": "RDC: l’épidémie d’Ebola franchit le seuil des 6 000 morts",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JaVo1NXh6SnoyODczY3FRTkR1LWRJU2NHOGlzQjZaZi1PT05RZmdqLVRvY2ZMdGlUWmNpc1dTNjktdHlIdk8tWUtjU1pEaktCeW1wY09UOWZ2cEJt?oc=5",
+   "source_name": "TRT Français",
+   "source_url": "https://www.trtfrancais.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T08:55:28Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "52987df40d1512c9",
+   "title": "Une 'épidémie' : au Royaume-Uni, des victimes de viols sous soumission chimique appellent à l'action",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNUZiYnB5ajlTRUtVZkZad0ExT3ZUT2xOMndmbTQxQldnei1HaEU4cklCSGloQ3F3Z25tZmFUNFFJeGtnRDl1WDVTRUoyNy03SUE5WWU0X1FFQi1oVnRJaVJOOXlSWlVUZmtKRkhEY2E2OXV4Z3Etd3QycXRMWFd2d2p0ZTBIbG1MQkF2Wjlvd1J2Y1JJTTZOSnhuVlJJYUVDUWQyNkYyRjEwcDJLN1VHNmZOblJ6Wlo1N0hIVk1UX3RiQ21zT1doQ3BZUVVOTEp3bzdSX2V6ZVJtZFhoUlkyLQ?oc=5",
+   "source_name": "tv5monde",
+   "source_url": "https://information.tv5monde.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-29T07:55:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "7d3fe156bd77451e",
+   "title": "Ebola en RDC : la barre des 6 000 morts franchie",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX0sxcXZBUlNpMmFTLTJDaGxvVnVNbTRWTzBWMndBbnFWZ0stQzMtaE9zRmJtay1MOGc0UzhBeTBmWXlsT1ZMV0V5Q3hyOHVHWHFTZGJmaUw2QmlzcDFoVDVuUnZQMGhHYVh5b0xWNXMtM1MxZ2t2Z3lVeEdWUno4TDR30gGHAUFVX3lxTFBMZGllRkNjVGdPNmsxVXdKM0pnbWp5b2tVX0VPQzhvOFY5b2dBeHFlcmlmRTdySWs2ZF8wal91R1BYdVBtM2NTZFJFeUZhcjVkUVRuNDhtN0hNN0FmRHE4OWVtODdQaE9rcjNrcWNuUnNqam82eHJUeHNrVHhjWURDUlVscTMyWQ?oc=5",
+   "source_name": "The Times of Israël",
+   "source_url": "https://fr.timesofisrael.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T12:50:08Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "beb3bc4c321f75ea",
+   "title": "Grippe et Covid-19 : l’ARS alerte sur la baisse de la vaccination dans la région",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDNBOFpWWG41TEt6MDlWQnNINnFXUHlzemdNZUtXSnhRUmRoMUpCb0pBeG1XMzNjUnNkWnVrdzNwY2FORUNUdkhXQTg4aENGcEV2cGU1elVtU2s4S1FmVFlFRjVrS3N2dlMzcGZEaF9qck5UUm9IVTRWbUhVcGtqdGdvYkZjZEo0T2ZRTzdfVmFKMWRGS1NEUnJST2hleDZrQndmbDlLUnI?oc=5",
+   "source_name": "maCommune.info",
+   "source_url": "https://www.macommune.info",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T10:01:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "ee4b367914af1a0d",
+   "title": "(Multimédia) RDC/Ebola : le bilan de l'épidémie dépasse les 6.000 morts",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5Y1ZIbENwU2RLVHFOVXZQNjVHc1FYUVluaGctVEVLeUhiR1VzUGlEelNYQ3dLdnU5d2g0dWxhcUNkWDFvZWZaaElmQ1JnVnFmQmtHLWFOZ2VYLXJWSHdjRThaYjVKdU1jZnctc29Cd2ZhYnR0WjlNeEhJNA?oc=5",
+   "source_name": "新华网",
+   "source_url": "https://french.news.cn",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T07:32:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "81214d9e4d22b4de",
+   "title": "Grippe : le bilan de l’épidémie s’alourdit à neuf morts",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFhlbmFsVGhVcDdwVGY4bHl3VTM4TzRpZVRKd2ZEam9LMFZ5SUpyVFNqNVdOVU1zSm5QdEZvYzd5VVNuVFc2VXNIMFpwcnFXMk4tblljRzNNaXlJQWNiNU1fNGdSR0N5c0ZPSTYtVDh6eFctR3h3Z1RlYUJFVXR2OW13OGFNaHBuaHRNdG1BQUVteTdUUkxz?oc=5",
+   "source_name": "TNTV News",
+   "source_url": "https://www.tntvnews.pf",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T19:38:16Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "e73d5ff04fcb43e0",
+   "title": "Plus de 6000 morts : l’épidémie d’Ebola fait des ravages en RDC, deux vaccins sont testés",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjlXQjVWdEh5ZzliMTByczctSXZvX05EUWhQTzRkMGxqLXVfMGVmLXo5cl9JU1g2cnBvbXlLOTZ0b1hER3JPRm1MWEVWVGxQa192Q2ZkUnlLbGxXTXdKRnZUR0ZibF81ZU83MUZ2eVhXamRLWFBSek5RZFc1YzNlRjRpNmp0VzBhNG9vc0ZBdmlGWG9vU1ItMWQtQXV2ZkdpWEFEUTFubGI2MzlOWVFfY25aRDRsTTM2OVkyVmsxcFM?oc=5",
+   "source_name": "RTBF",
+   "source_url": "https://www.rtbf.be",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-30T09:08:51Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "e7c199f27c45ec1e",
+   "title": "En République démocratique du Congo, la moitié des personnes contaminées par Ebola sont décédées, la barre des 6000 morts franchie",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRkZWM2hhdC13YlF4dVNGU1dxVE85UG9KX0RSSEhnSWpXR2xnWXFhWjVVWjBiVkVqTUtNdTk4aVczaERGam1HdUdIaVBOa0RoM282R0VFeUlHMVZuOXR1bWtxa1FCMlRYZld3QjJpS2NhUm9DQVpRTzVzcXZrME9CQzJkNTh2Q2lEWVpJME50a2k0dWs1TXByYlBtT3FKX2RSeURYMHlOSkJwaWFLUVl0TDZVZWxwRmYycXhFX21wV2hSbkdDOWF2TXlQTzJHVXZEemtKU2Q0dW5Ed3BCWVBSUmdQbFZuT2lxRUlVQkFUV2M3TnpEM1cxTVRNcW5JUGp3ZEFfTXlMbGp2N285Y2hmRjJxVVRjZ0ZFRmJpMWJyX2t1NUN1V3JHOExiNnRORmlpajFINQ?oc=5",
+   "source_name": "Le Parisien",
+   "source_url": "https://www.leparisien.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T04:27:56Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "9cbc0e2370541aa7",
+   "title": "République démocratique du Congo | L’épidémie d’Ebola a fait plus de 6000 morts",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0FZRjN1Sk5xOHFyazJLdkJCMHZaRUttSjhrdkF2bHZRR3VQU2VJcEFkOElna3QyYk5qYVdWQkpOLVNVSVNNNndkMnJObmRia1VCRVI2c3Q2Q2JjSEVmQXhTTXk5UGFQUVBFMDNWYVJVM0NyZHktdWtXTEdMQzRFdEFseXM3NWxJeFVFQ210QjZuRE1GRmVoWnFIRFZBY1VoanExQlhfODRhbWcyTWlPa215eHp0a2ZiTDIxV0hXSThDeWdZdkV6SVZhb3h0c21kUEI4Sg?oc=5",
+   "source_name": "La Presse",
+   "source_url": "https://www.lapresse.ca",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-11-29T22:53:45Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "59fdf10715ae3e0e",
+   "title": "Grippe et Covid-19 : les 7 régions déjà en alerte et le rappel urgent de Santé publique France avant Noël",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNUd2bzFuS1ZfMHZZOG1kSldPb0ZzdERxQk1TMnlneHFNeUhNd1dkRnNoeXBqOFhGSVkwZURCS3ZTd1BsMlNqcDQ4Q1ZCai1OZjlQb3lETkJybC1DeVk5TEVORUxsdTRmY2lfd0VBamEwbXBucERXcVlYaWV0dExwMk1kWlVkYmFJVFNGVUcybGYxaHhoeGVKV0JHdWRpM0JWMVJCN24yME9ZRzJpWnJHLVVMbVBlcTl1aVhnNm9yaFFzVEdwamtFRDlyb2FndGJlZ3pHMkNfbTcyODU0MFZkLW1wQjhQTGdTZTRLbmFn?oc=5",
+   "source_name": "Doctissimo",
+   "source_url": "https://www.doctissimo.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-29T17:45:23Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "2afef021f11cc29c",
+   "title": "Au Congo, Ebola fait plus de 6 000 morts; l’OMS teste deux vaccins",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLRGczazBxSktZRENIRDc3T0N1dE5LSHJiWDdISWZVUFczS05VaU5WQ3M3WkFzQ2k1WGRTaU5pZ0hCRERjQ0VjS2tEb2pfV3BsVXk0?oc=5",
+   "source_name": "سانا",
+   "source_url": "https://sana.sy",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T08:45:07Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "037a014d7594a992",
+   "title": "Reporteros - Duma: cómo Siria y Rusia encubrieron un ataque químico",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ09YQ20wa1NiNnN2WkNMWTA1eURmSnJfY3V2bkxQaTNDMENrbW0wbWxOQk4zUm9iT21mYk96UktxdjVMMmRWNWJmMjgwdGFzN0o4Z3lkQ0hRTXdhc0hET1pXVDRyd2Qzc2VTaDBUMWJzMFdENkpud2pLQnR6ZTFDUUg4X3lFbTZ6VF9hSTdaTUtKQmMwTFpJbG9Ybi1XMW5jSFNnQUw1RVM2UGVIWGxkdVJhOFRVR3dYR2ExOHhn?oc=5",
+   "source_name": "France 24",
+   "source_url": "https://www.france24.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "ataque químico"
+   ],
+   "published_utc": "2026-11-30T15:06:16Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "ba3eb38d930e6f9c",
+   "title": "Líbano arresta a general sirio buscado por ataque químico de 2013",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmNtbFotZU5NVGhzaHBVeFJ5bGlaZ2wyNnI4OWN5cVFmWTFrSXBpNmQwOC15Y3IzQlNaMjZMZm43Z3V6ZVlMaHVvbVBxWGQzR2ZmR1JTQmZpUU93U2pzQ2dpcy0zNGM2SndldVNMVEQ2NHhid3h1Wk90eUg4RlBuQzljNnFiakNuaWt6azdBZkxLQkV5RnQ3dTZBeXJwTWFTbmhVbE9jdmo?oc=5",
+   "source_name": "Enlace Judío",
+   "source_url": "https://www.enlacejudio.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "ataque químico"
+   ],
+   "published_utc": "2026-11-30T18:32:30Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "f97635343e38d340",
+   "title": "Irán tacha de \"basura\" las informaciones desde EEUU sobre un ataque químico iraní contra Washington",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeklHZFFzN2sxZ2pZYlJRUTUwZGRJY0h6dVYyYlVPdnI1aEpoZ0hBTEUyS1BqTm1OTFpFcm53TVgtbFBkZ2h1V25ucFh4Tk5DZ2hCOC1DajhWUFduS2NDalBzYjdLVnlBUXJZSHJsMnIxaXlPRFM5OE9kMWVzd3BIVzlPRXQ4TTBSS0lvVzBZQzNLMlkwZ2RocUNCcFd4WXdySGc1dlBQNkV1U1h1M1hHbGZfMW9PSzFMenNHaGdHZy1KcWdKczByTmNscUY1a2puRHM0MEI3aEVZZ2t1NUFlN1dBSkHSAf8BQVVfeXFMTk5ZUzZiSmtMeXFZNThJbUJzUmhEYWU2VGdmTG00RHcySm5XS0lHa2VvVEZET0hTS09rS1pYb1poblJlanhMTkdZRHNDUmwtREVxVFNjWmdoYk1vWktKODA4c2lOc2VlSFYxM1JxcHB4dDJ0NnB1SVE5OXc1cWYyUmtVdnZXRE9RR0Z0alg4UUZzTG95NDJMc292SVBRdFA5WTJjX0stVXNYdkJBNXU5UHN4cUtmeU1RYmNlSkVuU19YS1NRNm1yWllNUzZOQXVtaVRzSlJqdTN6T05DVlo4UEJPOG1BQlhXbGhuN3BQUU5QUVRiVFVXTDlZUmhRd0JF?oc=5",
+   "source_name": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "ataque químico"
+   ],
+   "published_utc": "2026-11-17T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "1dbf18d4cfd0f780",
+   "title": "Perú registra 133 muertes y 130.451 casos de dengue",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa2NMWEo3MW5KY2pRWUgwYVptQW00dVF6Wkt5SVJKVGk5cG5XMFVSejkzQy1Kd09iTzlnRlhGMnoxamlZMHFiS1QxVlBlSDM1dEZtQzVsMDdGS0IwU3pyNHhnLXZpOFpBZ0xCS3h4S2tJc1BidnRsRUNzclU0MVhqcXIwUTg1TDROQnfSAY8BQVVfeXFMTTN0dVZSbFFjZ2ROdDJnMWJfdEZJb1JndjVhdlpVZWZyRzBuaWgwV2tiU01veDlScmRFU2QycEZ0Y1pkR3pZTTNmSjQyVG1TdHFRYTZQVVlUWjNSMzB0LWQwbXQ1Y2ZWSmRxTUxvc0NCNzVUR1lRcC1oOEV4bWVqUk9QRWlIWDRqdnN1SFpxRU0?oc=5",
+   "source_name": "América Económica",
+   "source_url": "https://americaeconomica.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T23:25:24Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "ec17c828defc9b9a",
+   "title": "El ébola ya provocó más de 6.000 muertos en RD Congo",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWFrdHp1MG03ZXhCQlVsSmdncHV2SFBFNXVScV9ra3J6dUcyQl9TbE5DRzd1NTR1ZGs5cUVwWE5FdWxmZjlJXzljZzdEeW9WcHBGb1B2bG04d1FFcG9lc2ZWM3VqX3ZmSEd0WEN3ZkQ5c0xjclVTS29oSVRiQXNaMjRhT2ZWVjVES2lRZnBsd3RNcWEtSlhJaWdmRU9RMkdnSVcxeEkzbjFaSWpzalA1dTIyRTFrMkRjUlJiRg?oc=5",
+   "source_name": "France 24",
+   "source_url": "https://www.france24.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T08:43:22Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "cafead7f2e1eff02",
+   "title": "Cáncer de pulmón en mujeres: la epidemia silenciosa que crece en Córdoba",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN2MtUDZEZlFBemc2TjNod1RWbUd1aGY3eWNOazZJaEw5UFd3Mzl6UVNyWmJSZ2prNjY0R21RQmhPMEJ6TXNYaHQxYWc0dWN4aFd1dlM4Z0IzakNxYnBTZ2RMTmRRSklyZFd1T0k2ZGpqT1dtMThZS0VHdVVSVVNhdkFmQnhXcGpGQWRCR0Qyc0VfTTlqdUtxc0RDamJPQ0Jld2fSAacBQVVfeXFMTmN3ckpnd3N1YmlKQndtZjJFeGZaTVUwc3AtamhRRmVEX1RwZXcxaEljNi1jMkE0WnZib25FVnZnUjdNMVdlSXhUTmszYzFvbmRTT2Y3VlFvVm5jRTlwWWlFWjUxY2JqU3hpd2lLMFlLNThBRmdHcUdia1hQWDNJbUVoRG1rcXMxOEdoRm9IUk56dHllVmhsVV9oV2FfbFg1aENaa3R3eTA?oc=5",
+   "source_name": "El Día de Córdoba",
+   "source_url": "https://www.eldiadecordoba.es",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-11-30T04:00:58Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "5d9225e25ead8777",
+   "title": "SIDA, 'si se recorta el Fondo Global, hay riesgo de epidemia'",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaWFGU2NJUGE1eHZfRnVVMG9OQVotUWp4REg4UXloM0RfQ2FpQmlZWmF3T0luQXhyejgwS1JwYnpfRS1ZSVI0MEhLcnlvd1JfdW5FZnJQZkotQXY1a2NqZEg4WF80Njl6ZzN3Xzl2LUwwajhpQlYzR3Q3NVl5OEFPaGV6TlZOQzQxaHREZHNObnE3WDhKQXowZXVlNnZMQ0loQTU5MU0wc2gzWS1JbU1xNlFNVFpmc3ZiM3VpZjdkbnluZFJ6ZVhEU09QbDM0c0NiaVl0a3lKM1UwNU4wZVhBMUhBenNZWWRPaklnNzdPNE9SSVY1NXNlS0dtUzLSAYICQVVfeXFMT3htRnBoWkc4a3pkNC1VQXR3N1MzelBwcnJ1d0N5bzViYVhyR0poSlFNSjdEMkY3cjhoUzl2dG5MRFpXdzhRMzB6dG84MktQNVJZcWhTb2s2OFBsZG41T18zV29xZUU4bkltVm1ZOFRtbFVzLVVqbzJMc1c3NjJpWUxTaVFWZTY3cEtwd1RzTzY2VGRidmNRcHdWOTQxcVE0TTQtR0hZWWVCWW0xMjhRaWdabmpTOXRiS1RFNzdLRFJSSW1QVXJsWkZpUlVhWDB4SUpPQ183ZEMybDRvT0xxdzZBcFdkX19KZ1BqUkJ5c2FHT1FvSFM3RmdhTGh2bThJMWpR?oc=5",
+   "source_name": "ANSA Latina",
+   "source_url": "https://www.ansalatina.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-11-30T14:33:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
+   "id": "df75ed4171bf686f",
+   "title": "Perú registra 133 muertes por dengue en medio de una epidemia que suma 130.451 casos",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV3RzSmRubEpocEp5d2JCa1RYU3JPR1VEdVNUMDVfcUtuQjloRjV1T0lrdThkN0ZfYjFvd3ZWNkN5eXdSRFpraVZmb1lmXzNqdDdBTmphdXV0VGNNZ2F4S3A4cklLY0dXemdtQ3ZsbWEzX1BQa1o5WVZVUFVON2ZfZUk2bTdvMDRJZGE4a3VuX1A5T3JnRjBFXzROOFJhY1pHYVZiMHVRVGpmc1FuWENMWUFuMEFiNk9PWnV6VUFn?oc=5",
+   "source_name": "El Periodista",
+   "source_url": "https://www.elperiodista.cl",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-01T00:11:37Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-01T02:32:43Z"
+  },
+  {
    "id": "c9f2cd579ecd6ff0",
    "title": "حظر استحداث وإنتاج وتخزين واستعمال الأسلحة الكيميائية",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYWVdUQXZMYXhiZFU2eVVhMVV3ZGdCc2RFX2RGQzNlT2d5dEZveWtjVjFSUnpnWnFPWlk5SEhNejRTcDJHV2hqb0RvcklSRkJ2eXhiQ1ZUbm9oczJjUEE?oc=5",
@@ -16804,6 +18521,107 @@
     "禁化武组织"
    ],
    "published_utc": "2026-11-26T18:13:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-30T08:41:04Z"
+  },
+  {
+   "id": "20ff9ea2df45f81d",
+   "title": "2 天三次严肃发声！80 年遗毒仍在伤人，日方必须要履行责任",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2pvalhGRnI2dS0xLWZ3ZVhtQVJvVzdqT21qWEZNQjdkY3F3QWNzdDd6NXFNN0J2cWllY2I4bHpmenpUS2F3bHNhQ09JQjNDajZPOUVsWDFEclBUazNsYTAwZEZuZ3NHckVKN2dsYmRuZW9NUFZXbS0yRHRIcS10cXhEMHpSYjNCQVl0Tg?oc=5",
+   "source_name": "Sohu",
+   "source_url": "https://m.sohu.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-30T06:24:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-30T08:41:04Z"
+  },
+  {
+   "id": "1917b790bae55d4c",
+   "title": "以媒：以防长称伊朗“正在研发化学武器”",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9leU5sSEFPN2cwYjJFRmVIRV9OMTdETzNfcEFfeUx0MHQwQmFSTktNY21fbFRzc01oa2lwbG1wNHBpZnJjYzBneTVLcm5RWVNDbnJzYjVTaXVWOW1tQzVqci1lMGlLVnBNd3daUXFZUQ?oc=5",
+   "source_name": "浙江在线",
+   "source_url": "https://china.zjol.com.cn",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学武器"
+   ],
+   "published_utc": "2026-11-25T00:41:22Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-30T08:41:04Z"
+  },
+  {
+   "id": "1a156b11a1e09e50",
+   "title": "视频丨日本在华遗弃化武受害者代表呼吁日方尽快履行责任",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XZmV0UFRSMkhTdXhqU0RZOUZxLVNpbnpBc1A3UThVSlJtSWRBcjltVy14V2p4eEpPM2dudzA3M1BhcWZvdHJPLXE4LUg?oc=5",
+   "source_name": "凤凰网",
+   "source_url": "https://news.ifeng.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-29T06:31:54Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-30T08:41:04Z"
+  },
+  {
+   "id": "5cc7118c1e2b6c6c",
+   "title": "3.8万余份孕妇血样被偷运出境，国家生物安全遭威胁",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1NTkwYTdjbEtmNTBlYUpFZTZ1eVJyUHdCR0JZZmREVjVCWnZPN2w3dGswaFFqZ1ZXQW5WdFZfUlBoVkNxempZcnNKVnA?oc=5",
+   "source_name": "凤凰网",
+   "source_url": "https://news.ifeng.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "生物安全"
+   ],
+   "published_utc": "2026-11-29T22:30:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-30T08:41:04Z"
+  },
+  {
+   "id": "bc5530923b3ab54b",
+   "title": "欧洲户外与有机家禽养殖的生物安全与健康管理：基于六国专家的SWOT评估",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YZ2hjZmJDZlBpQ1ZZQzNYY2VtWHBuSF9XcEoxTkQ5d2Q3STVSMkFwTUV1ZFQ4UmVoS05rbEJwdnFFYnAxRGVWS2ZteU9tSTEweFBIdk1ZVE1wUHJBLU9WNGpLdndLZVpaWUp2RUtR?oc=5",
+   "source_name": "生物通",
+   "source_url": "https://www.ebiotrade.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "生物安全"
+   ],
+   "published_utc": "2026-11-29T23:57:51Z",
    "via": "gnews",
    "first_seen_utc": "2026-11-30T08:41:04Z"
   },
@@ -17210,6 +19028,157 @@
    "label_confirmed": false,
    "matched": [],
    "published_utc": "2026-11-29T08:49:07Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-29T20:41:38Z"
+  },
+  {
+   "id": "3ade64de7239f339",
+   "title": "انتخاب الأردن لعضوية المجلس التنفيذي لمنظمة حظر الأسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOd1NOMHZaeHIwd0oyaFQ4dUlNV0RXUnFfMjFrWlVrNjlKdGlNTGw1RjZWeXBGVTEwUzFtNUQ5TllPXzNNVXFEaGpaY3ZKQmVYWWtLUE9oY25WYTZ5V1RQZmRJYmNLVDlNNE5MTGFYMGF6QnpWYzJ5WWdYOE5obmV2M0tkcDJnSnRsT2c5dVQxSGgyVVZGUnBDVHdHMm9GSUdOeU8yM3RObHMxM2FfQmw0dGRsN20wN2VPcThuTE5PN3dqaC1ib3RDQndCemhTSzFOT0lVOXRGRU9pREhDNmxEeGJlMmhuVlV2Sml2Ml9qM2NIUTBYbGNTNElvaFh6SzlHVDZ1R2wwYkxJNDBXTXpleFRHSHFDUnA3S3pUdzJWSDU1U0R3Wi1EWkxzZWZ6NXljNFVPazliUUhqM2MyeFhic0JEcnpWcXFvV3VaeUJFQ3l6OXhVNGg4LWZjX09jSHNqS0VCaC1QNXlBdjQyVVVvUEpYblFxSHVXYmhaTWpkMnpKSVVCZF92MUxhcmlMVlNDRjUxb3JWYjQ1VHRUU1l0RWRJcmFjaUZsUVh3aC1kX2R2R3JEYzlYaWlEZlVuNUV2ZlAtSVRfbDFMUWZDRVIydW1Xc21ackp1dm03bzdVMWJCazlIMzh3YVlvbUJYZlB0UldHVWdQdVd3dUt5eUlCY2g0MEM0X1J6bFpuSG5WeldTZFBzM1Rya05OMGswbzVQbVE?oc=5",
+   "source_name": "قناة المملكة",
+   "source_url": "https://almamlakatv.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية",
+    "منظمة حظر الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-11-24T14:49:06Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-29T20:41:38Z"
+  },
+  {
+   "id": "a68402074e76388c",
+   "title": "دعم التنفيذ الوطني للاتفاقية | منظمة حظر الأسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtNVJaYzVyOFFGSmRPRGxuTElOSHVCdXdjeVZxNFVwRFFyMFR6R3dPelkwaUptNzlsR1BxZjhVbVBGTHJNcE1pTXJVY09LeXZNcndsR0NzTG41c3F1d2xQS2RsaFVXSGYt?oc=5",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية",
+    "منظمة حظر الأسلحة الكيميائية"
+   ],
+   "published_utc": "2020-09-18T13:02:19Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-29T20:41:38Z"
+  },
+  {
+   "id": "5fbef4aa21e94d37",
+   "title": "تفاصيل انتخاب الأردن لعضوية المجلس التنفيذي لمنظمة حظر الأسلحة الكيميائية للفترة 2027-2029",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oZ2pUcW5rRkJBY0VQeDNyWmw4X3lWM3otQTZZTkN0SXBfakxuanlkbWdsa3FFYUNVLWhVLVdYckhhOUpoMXhvX3Y2bjQ3ZWVMcVE?oc=5",
+   "source_name": "بوابة دار الهلال",
+   "source_url": "https://darelhilal.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية",
+    "منظمة حظر الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-11-24T19:37:15Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-29T20:41:38Z"
+  },
+  {
+   "id": "857c771bb598750e",
+   "title": "عراقجي: إسرائيل تحاول جر الولايات المتحدة إلى حرب جديدة بذريعة الأسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxQTUdqMEtvSEN6dFdFWC1Pc2otd0JjbGQzVmRDQlQxQU9jZGtya0ZTd0MzMmczbnV0cjZsbU5sUEZ6WkxtU1JFQllHeVU0eEY4Vi1DeHJreG1NcGVoTmVEeklvd1RVc3E3aW9NTHZzTFpQT0p6U0thaEtZLVI0U2Uzck44cTk4ZEZVdzlZYUs0UmFBRzE2TEVTS2ltaXJ4VHQ4UUVBNUVGSzVWaEliSHJGWC1oQWpWSEN1VGFCelFaMjBsbDhfYXhsMng3NHB2d3lNTnhtcnNqMDBsV2FCYkZsMko0bjBPQ2FScDRiNmlQb0VVd19ldWd6TFVGRGt0dkxwWnlNaVBVVkZTWFhVQUdqM0hoM1h2bXd4NFVGU2dneEZWb2ZKRXZlMmF5OWVoWVBQdHJTZS01ZDlfR0hvd3ota2NQWFNpTUI5VmtHVU9YVm9ZSDJJcUVsU21jRmZPNF8xdkxlQmNYbGZta1Ruc3RwXzVzN2x5ZzYxbzY1MnlNaU50M2VRSm4wT0ZzY0RZbnVxV1hKd3lrVWtURmFjQ19hSzJla2txYkl1akpESWl1RkRSV2NZSFJ6TlVZT2xZUEsyQ2cxci0wdlNtdXNibFBJZDd3SVFWY3gyWl9FYWZ0eXh5NDU5cnpPem40dnRjd0lCYmFZX0doSUVnQ0pIcmdNSDhBeFdKTEJYbHFFMkNwTURiQ2c1OFRjQ2JUcnJoQXQ2LVVEOVVaRmtNc2JvWlJ2QlZ4dGZhb0tYTzJVQ09fYjNmNlFlNVlKQjdQaW9IZGk2bm1IdEY4bFVtRi1PbXBVZi1oNEptWEhhb2NKU2VCZVBHN3dZbEJGc3Fpd0kyMU00dGNBRExR?oc=5",
+   "source_name": "مبتدا",
+   "source_url": "https://www.mobtada.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-11-25T16:36:06Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-29T20:41:38Z"
+  },
+  {
+   "id": "e5f482e5901a180b",
+   "title": "الأردن يفوز بعضوية المجلس التنفيذي لمنظمة حظر الأسلحة الكيميائية للفترة 2027-2029",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uV055dXlkOVlJNWRram1XQ0gzdlJUMFRuWloxSExOaWEtOWVPbktBUHY0a0x6dXpqeFE3ZmVNcHQ1bXRZcHdfU2pkbm0?oc=5",
+   "source_name": "البوابة نيوز",
+   "source_url": "https://www.albawabhnews.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية",
+    "منظمة حظر الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-11-24T21:47:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-29T20:41:38Z"
+  },
+  {
+   "id": "40f95b1afaf2cf5f",
+   "title": "إسرائيل تحذر من سلاح كيميائي إيراني.. 4 أنواع من السموم القاتلة",
+   "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxON2xlQXpXZjJROExDR1VYa2pTSXFyaUE0TUJNSDl0NE1ZeGE4dVhYem5wbGdwVEZpZmhYU3ZaTUJUZ3Z4WXQwSXBXTnAtSGdiRzRBWXhlcDhPLUlWajhiWEFBZ2dPRERyLXR3b0xYeDZhcW9FdFAwUG8tRnNmN0o1b1FEX1NCY1ZfQzJlVTk1ZU5mZGU3VlBaaWxtbllhQTl0cFNYQjlXdzVDeVExcmFHNnR6bXUwMVpWUXZYYVUtVk9nWUlmQVFYa1VOQlRPU2o4eFpwSWZwYVhZamtEUFpzYmkyV2l5SXV4Rm1FTXk3Y3JPU2M5WlhLTTE3ZFJfWVpDUkM2NkVVNDZwamVZbUNlcW1TMmkwTW85a2o3V3E4c2RxVjd2RlVfaXFXellieVlZR011N0JRcHRrUGhPM09WZXhKY1JuWTBDTjlKYUZrQW9nZk5WUjE5V0pLSm5nQXMwSTI1QWxpSno2bXlHVnJYdEV3Y0hzVE5wWHRoamQ0bzhjQncwRVVseUV6djVHeWwtSUdyUjlYck84WDVOaUtiaGd4dnRsQXFpSWxzZjY4eW5ZZE9Cb2ptTWIwX0tYREw1RTkxTk82ajdBMjNQODJRcVZsSmkzY0tvTGowR241NnA5X291ZTBlMnVEdDdQOFV6Y052bUg0Vm1BMkFiZFRRZ1FNNm5nVHhNbmxpd1QwaldQODNYRXdkdTFLWdIBoARBVV95cUxQVldJbHc0MW5xYko1c010SVlrLWhVS29RaUp6MGk2SFRKaFRlanVCQVQwQXRUdEdzeUZBMFJOMjFFZnl4NlVPektOMmFUMm8wb1h2ak8za3FQNFpHMUZOakxablZWalJRMno1Qmd4cVdHRmZHeU1UWmJLOEpQZnZJVDFiWUwzZWdvaFNQQWFaSnhqenBrN05TMVVjNHhsZ0pUTVNPNnNWN2J5ZnVFZEkwX3hwbFNLb2JLbFBpV3lmRmFwOGl1N0ppT1kzQXVmTUJXaXNBOWRFRldzUkdYMGtrNzVqMVB6Yy1ybm5PaEVsTi1rM0xpcFM2cDlyWGFqUmFjYnB2STVLUFhoR0Jhck1teGlvbmRQX25NNDNrN0VPTmxuUndfeGFJeVlnS1hwb2pOeDh0RmdGSkRiZDlKSGJ3QndGWDRtQVFtTVJmX3pMdUlXYmFRdjd4cWtMVk1tVHE1NEJXZFNORXpWd3BrSE5sVGluYXVva1ZKcVJ2T2tDTU1XbWpLU0tqQ01SN3Yya0M2Z1ZRSkQ4U2FHY3owVDk0VDBsQUozcmJpLUFlUVJBbU1BcXZKcjU1cEdsb3J0YTRYQmo3ek5Zem1aREhVWm1DajJYemU4dlRseW1aUm5rTGlfV0laZktSOTY5QnMtOGlVYTZDQTBtQW1fLU84WG41QXhUZTEtTVRxRktZR2p6czYxcVh1RTZBcWo3ei0tQUdT?oc=5",
+   "source_name": "قناة ومنصة المشهد - أخبار العالم اليوم",
+   "source_url": "https://www.almashhad.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical",
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "سلاح كيميائي",
+    "سموم"
+   ],
+   "published_utc": "2026-11-26T10:55:30Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-29T20:41:38Z"
+  },
+  {
+   "id": "f9dc2b65b4c48258",
+   "title": "بيانات رسمية: عدد وفيات إيبولا في الكونجو تجاوز 6000 | رويترز",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmlDcVJOaU1vMlpYZW05Wjh1WGxleDE2NGEwbC1vd1Y5cW9mY2J2LXZLeGR6V0NxWWlLV2VWUC0xaXlDR2dZdEFvdVcyOUw0dUJiNV8xbGx0dV8xV25XMElJQkJuS1hJLVRQdUk3eWgxUmxFWU5tRUQxOFVUMUxJaldB?oc=5",
+   "source_name": "Reuters",
+   "source_url": "https://www.reuters.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-11-29T13:03:40Z",
    "via": "gnews",
    "first_seen_utc": "2026-11-29T20:41:38Z"
   },
@@ -21730,46 +23699,6 @@
    "first_seen_utc": "2026-11-26T08:35:21Z"
   },
   {
-   "id": "d47197995a9fa710",
-   "title": "Арагчи ответил на обвинения Израиля о разработке Ираном химического оружия",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHVXcXg1dGNsWWdzclFzcWhHaGJYOThidklUYjZ5S3RBdm1zWWVKLVBaVWV0amJLRFk3ZWc5b3dtNVFSQnJKYTJjRE5rTVZBOHRWbGxpU3piTURNbUNRVE9veFFQODV1dmhhSURrLUR4eXBhNE5USTBIS0g4OXZYSGg0WnBiQzUyYnFOWkltUWU5YVJLcUt1RUk3aGtyanBQREpwaTJLX0t2TW85cTF1WQ?oc=5",
-   "source_name": "Report.az",
-   "source_url": "https://report.az",
-   "lang": "ru",
-   "lang_name": "Russian",
-   "lang_native": "Русский",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-11-25T18:42:24Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-25T21:49:57Z"
-  },
-  {
-   "id": "b597875da4f65254",
-   "title": "Юная сочинка Зарина Эрматова завоевала серебро Первенства России по киокусинкай",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdlNjNnY1TjdlR0JXbFBvVzVidVliMW04RkxSRHVoNzRZbG5LQjVreEFLeVhzNlJzZ0xnVjhHWG1jM2hKbWN4OU8wenk1S0dPV3poLXFSbWNvMEVEdkFLQTNFMjFzdGozOXlzV28wNzdqUlRxN0l4U3VVUmVLYV9YVzlxUFBPWGtlSWtSUGFZUTFaZURtVWRjX3d3LWVZUDlJLUR6dl9B?oc=5",
-   "source_name": "Sochi24.tv",
-   "source_url": "https://sochi24.tv",
-   "lang": "ru",
-   "lang_name": "Russian",
-   "lang_native": "Русский",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "зарин"
-   ],
-   "published_utc": "2026-11-25T14:34:46Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-25T21:49:57Z"
-  },
-  {
    "id": "b65c732b65d8169a",
    "title": "Chlorgas produziert: Verstopftes Klo endet mit Feuerwehreinsatz",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3RJTkFoX0hCb3NGcXV6blhDSVEwSFdEd3NXck10QUZsaWtCc2ZtdDQyMHJGRXU3X18zR1FySlFtWVo5cmZsbTFCbWtaSmNkMzZjTmdoeGxCRlY0aTZhN1Y2cHFNS0hOV2VTenVpekZGaEdOS0tzYUJEQW82X3Rlb1VNWHRrTTVsMGU1N1ZnS2lPSEd5elQ0Mi13UmxKeGRMc1ZrS3k1QS1ocHRYWkZ3dkFCc0ZKMUYyekRuY2hEZGJTdkh3WUlkSFlFLTd2Vms?oc=5",
@@ -22184,6 +24113,48 @@
    "first_seen_utc": "2026-11-25T12:57:27Z"
   },
   {
+   "id": "b8f9b22c8d49ed65",
+   "title": "イラン外務次官；「化学兵器戦争の傷痍軍人は、虚偽の主張者の不祥事の生きた証拠」",
+   "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPdF9uUjgtTjdYWjFyQ2NCazRpUUpnSzJGbHUySW10VDBCOEY2SHQ0eEIxeWtUaTBSb016UW9Mb1o2N1Y2TmFXemtidk5ndUYyREdILVg2Q3d5cmhHTlBoZXJteWF3NWgyb2h5WVNoY1VuT09JbVBJdGp6RVI2VTlETWt6TThHNEVtVHZFd3BJcFhMUnBHOVcxRng3R3pLQmQzLUVsdUFyMVctUkdIa0xOZDZwc296Y2pyVm5ZY0FIUVlzSnRqQnJwTnVNRERrZC0xSHdFV2xwem0teUFNZy1jTFF2RFV5ZnFWV2R1Z0w5dkE4V0t1OG1nTG9yVDhVY29fd0daUUdyUm9uTUlkSElMQ2w2NkVQUXo0a3FUYlg4X096T2Y4VHZERmNxVGxrZHd6Y2kzU1RUVHBmUHE0TktZZEZEUGNzNXNCcC0wdkczdG8tdkdlNVc3Z2lEVF9ONUZyek94TkVzcU9TcHU0WXFlM3hIRV9LOENCUHZGMmx5VUtCbjdyZHZxYjNPdUJNTnhJYjEySEEtOGdtMFlYTmprMGU2Zl9UaVNUVmRRckJuZGFULXNwMTM1eElfVEdKSGg5TTdGWklNdTdNaGc1M0o1V1VQQTJWREpfVm1UQnNuaGNTNGExZ2VwcjdOLTljNU43Unh5dVVXMWd2djg?oc=5",
+   "source_name": "Pars Today",
+   "source_url": "https://parstoday.ir",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学兵器"
+   ],
+   "published_utc": "2026-11-24T20:43:47Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
+   "id": "850955aef18aa36c",
+   "title": "イラン外相；「化学兵器禁止機構を麻痺させるのは破廉恥」",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQY2FmdlhQc1JLTjFGOW9IN2Eta25rcmtFaWN2OGpWbmt5LW1fc2dJUU82Vy13NkgwWG9JbUlrSWFpeEc0QnBPRFVuNDhvSm5YbVRxN3dzdXdTWHFveEVUd2JjczZXejBvMTdPYlNwZWhuSUZZUWRvZW81d3FZOHBQNmVzNnJsbkpIclkteVlTdUV6QVFRNEx0MUJIWl91UzlZNGZueXBqcl8yMjVpTk5ZdENoUnBmaklVQ1hXLVIwUWJyTkNsMmIzSS1UNmEyQVdlQ0dXS2k3ZU1HVFpTUjdyUzlPOEpzUjhZanFTb1hqSnYxbFNCajA2R1hNRmhxZ0tXT2Vlel9zVXJndEJ0UW5QZ0tlNVFYSWoxM2toaElfcVBob1h5T1paSHVXT2xwRmlnRm04a0JHWmpvQVVVMldZc3ZHYmhKVlBIVE5hM1hMcmR5QmQ4aGV1Z3dFYjVvRkFpMEFaclBfSWlNRm9lYlY0N3d1S18ydw?oc=5",
+   "source_name": "Pars Today",
+   "source_url": "https://parstoday.ir",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学兵器"
+   ],
+   "published_utc": "2026-11-25T06:04:04Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
    "id": "e576d448446de848",
    "title": "충주시 단월정수장 염소가스누출대비 모의훈련",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JNG9MNXV4ZmJfaWJOcGlwai0tVW4tN04ydWFPTnVEY1BvVHJ5LWptNEh2LTNwR3lxdDllM3hlbmMyMnR3VTJjR3pSUzdmQlJrMmdHaWdFX3FXN2x0RXUtVDdVNmExQk5s?oc=5",
@@ -22285,6 +24256,153 @@
     "생물테러"
    ],
    "published_utc": "2026-11-13T05:01:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
+   "id": "87cd45ecdd07493c",
+   "title": "충북보건환경연구원, 생물안전3등급연구시설 재확인 ‘적합’",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XX09pa255RDBTdXNmaXYzc2NONGZkZ2lBNWNjbjBxcEF4SUJnazNJeDBrRWFvdGlvdV82YV9mQlp4clFyMnJIakxsNzA?oc=5",
+   "source_name": "시사일보",
+   "source_url": "http://www.koreasisailbo.com",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "생물안전"
+   ],
+   "published_utc": "2026-11-16T22:57:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
+   "id": "4b55128826850191",
+   "title": "영천시, 생물테러 대비 초동대응요원 합동훈련 실시",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE45azZLS0QzdmtwNlpiS3FKX1doZGlDSjRVcG9DWVoyc0FsYmZ4OFVvZ0xfdEpFMi0tVXlWLTlacWFqVW95?oc=5",
+   "source_name": "다경뉴스",
+   "source_url": "http://www.dkitnews.com",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "생물테러"
+   ],
+   "published_utc": "2026-11-11T02:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
+   "id": "2df3ae0e30d0331d",
+   "title": "전남보건환경연구원, 수인성·식품매개감염병 병원체 감시 우수기관 4년 연속 선정",
+   "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxQLUMwZ2RsMUtvMEFFLUhHYkFTU2tvZ2o2VXVuZHNudmYxYjNTSGxjd2k1V0ZtSnlrWU5yX0t5R1NnWTU4MkoyNElfY1lmcE9ldVFCTE1vS1I2LS1RaHI3U3BjSUZWRUpnR1ZpYkpNVmsxb2dBbmJBeEQzWFNJdzg0N2o2YlQ2NWN1cFp1c2pzSzQtZ1UySzV2NllEV1ZjZGwwZEtzV21VVTBzVmRpU0luYURVbVFSMVBRT2dRZmd3V0dTWTFGYTV5Sjh5SFhxampReUdpT09qNDMyTHRrdmpPUkhSXzJPd05iNk1GenJQWml6ZGxUZGJXaFJJUzU5b2hNYlpIN01NaXlfa09pR005UnpaZDJIRzRTdE9idGpna1BhYnhhdDdtN1JBMkhqd0lFSEl1OFhKbF9HTW0yNmZwR20zakRjVkl1YXhqVUVLZTdQTFVmM1JoYTZybklxQ3dGVlY5T2xxYjFYbXg4b3M2dkJzT0FVUGlSZnZ3ZkZwSjY5MEpRNXB1Z0pLT29sWFc0ajhwaU0tajAyaXJTWlV0elplcGVQTUZXem9vZjNpbkFJVHhONXRwVG1mVUJ5VkFpeFIxMk1uSmxUWWJ2ZUFuUjQ3VU5RN3dLa01jYi00dHdBNFBnQS1aM3ppdFBxVzZFRGc?oc=5",
+   "source_name": "순천독립신문",
+   "source_url": "https://www.sunchon123.com",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "병원체"
+   ],
+   "published_utc": "2026-11-07T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
+   "id": "a4a6412522663cc3",
+   "title": "김천시, ‘생물테러’ 가상 실전 훈련… 유관기관 총동원 초동대응력 높였다",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0za0ViQVFycjF4X3FrYXRvc0cwYlF4ZzZqcEo4VG1Fd2pvbFpfVTJxVnBydlg0NGZ0T2NnWVZmRlhJY21VTkxqXzJNRlItYmF5dWJ6WmozNHhYb0FCblhWb2lFM2prUDQ?oc=5",
+   "source_name": "영남경제",
+   "source_url": "https://www.ynenews.kr",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "생물테러"
+   ],
+   "published_utc": "2026-11-09T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
+   "id": "9ac628ab673e4b59",
+   "title": "삼척시, 생물테러 대비 소규모훈련 실시",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqaUhBbTh5WkU2UEV5cjUzMGNGcUxlcDY3NFBMRjlTZWZURGNPM0dTc0ktUzNZcWhsajU5S3dEczNTT2ZIdk1MWmpGQjQ3bXh0Z21IcjVQOW1GTDEyVFpPcXV3Yi1NQ1hiTFVzSkpR0gFyQVVfeXFMT1lWV3JGTVRPcjk4QlNWdDREamtmS2kxOVJnSzJlR0JEU2dpSFN6UVhmQ3hKZnE4S1pRUk5CVVFCOTNmWlhsUzRPVEdjTVZYYXdTLUtwLWxRQ0VyWEJEV1NETGpoU1VidWZqaDdjaFhrWjR3?oc=5",
+   "source_name": "엔디엔뉴스",
+   "source_url": "https://www.ndnnews.co.kr",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "생물테러"
+   ],
+   "published_utc": "2026-11-12T00:59:35Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
+   "id": "50a7a6945cf43118",
+   "title": "김천시, 생물테러 대비·대응 모의훈련 실시",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02S3FzOWFHZmUyeVZWQWtEUTZ4R242OW1tVnlSSDNmVlgxYjhBa3V0NWRESkpBTTNUamo4OTJuak5pT3ZiTFBlS3ZkXzgyR2pCX0JLM1diWS1BVFVyTDc4MVZDc1RsOFF0UExrUXUtdURoaG03S2xF?oc=5",
+   "source_name": "김천인터넷뉴스",
+   "source_url": "http://www.gcinews.com",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "생물테러"
+   ],
+   "published_utc": "2026-11-09T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-11-25T12:57:27Z"
+  },
+  {
+   "id": "0172aa5ccc5fde4c",
+   "title": "2026 생물테러 대비·대응훈련",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BSjFEc0VCWGtTb2NTR0VjcTJaa2gwUGdpY2dLYTk5X2oyZmN6ZkZtU2FCNk9KWG1YR0dyWUJEbUZnelpYWTZJX1YxUEtDM0g2Z0NpQ05JWVFfd1nSAWBBVV95cUxOaUpaRVJvSjRUUFpMdHdUZW1xaEs0aVZFaUVWVFZ3c25qUEVvb25hZkdmSU1oejZhWHZsb0JHdlBRQ2wxQlU0alQ4bm1WcmlITlRzaDhSRnNQcnpNLTNtMTM?oc=5",
+   "source_name": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "생물테러"
+   ],
+   "published_utc": "2026-11-02T08:00:00Z",
    "via": "gnews",
    "first_seen_utc": "2026-11-25T12:57:27Z"
   },
@@ -22543,2232 +24661,112 @@
    "first_seen_utc": "2026-11-25T08:50:10Z"
   },
   {
-   "id": "185d56a2983c5a7e",
-   "title": "17:30 SAT.1 Bayern - Chemieunfall in Regensburg: Chlordioxid tritt in Wasserwerk aus",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0ludFNaZUdxbVZUUGMwYnVKQ2JIU05ZbWxnS1V1YnFZRjlsSFplQjVxVWpPX0drblduTkF6OUkyODRSM2hjczJLOXEzemNnTTNUaU5Ec2x0dzFTQk1VRXZHZFNCNlF1b215dWhKMElPcmlWQXRYVVhOWUxtbnRNMFgyUUY2VjdfeTEzQ1VmV1c5ajhiYjgyWS1XcjdCdGVqQ0o4NmlVekFpUWNMWVI4OG9pQ0V6N0lkcjZPR3BaRmhhdUNl?oc=5",
-   "source_name": "Joyn",
-   "source_url": "https://www.joyn.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
+   "id": "36138f217bd7907c",
+   "title": "化学兵器禁止機関、トランプ政権の分担金未納で財政危機に直面（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oYnlsaWhrZXRXX056blUwbk9rYkJuS1hoREZ3SFRhSmFEbTV0SzF6VjNpVURGOXBKMkdpb3RSQy1Qa2xwZm9DckduZXo2OTY3MXdSMHdDXzFIZ2k0eUxZQkViMklnX2ZIdlB1Rms0NTZuTUwxZ3k4Y2R0ZkFYbXc?oc=5",
+   "source_name": "Yahoo!ニュース",
+   "source_url": "https://news.yahoo.co.jp",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
    "dir": "ltr",
    "domains": [
     "chemical"
    ],
    "label_confirmed": true,
    "matched": [
-    "Chemieunfall"
+    "化学兵器",
+    "化学兵器禁止機関"
    ],
-   "published_utc": "2026-11-24T18:59:04Z",
+   "published_utc": "2026-11-25T02:35:28Z",
    "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
+   "first_seen_utc": "2026-11-25T08:50:10Z"
   },
   {
-   "id": "4fa43f9b906939b1",
-   "title": "Chemieunfall auf Betriebsgelände: Mann durch unbekannte Dämpfe verletzt",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQmltdjVpSjhVTHlpM0NFTUdUaDNXVWRnWTNuTmEzWDBYYkVRLVdQWVFxZGVMaWdTN2ZlMnJFVHU3R25CN0RaaEh4QjB6WWZtQXBtTGZXMkl5ZHN2RTJ0bWxkOTd1Slg4bFVLUTFpc1R6UE5DU2FSUFJoTlRrTGlUSFNqYkwwS3VuMTdyRGc3RFBPUU56R3VsWHZzcjh6WkxuYWJwWnBXSW42R0gxSjhhQUpOckVwcFRLX2FTUXF4dy00MnRTRFVua3k2WHR1ejNHeHJyeEk1dWgyVUxnZXoyRDdZdVjSAYACQVVfeXFMUGZsTlhJSjBRQ19yV3BsM1hBenZiSUdLQ2lMS2VZd1BtaklFNTFXQ1F6RGRmLUE4blVPMzl4UWZpdzd4aF9QQmlXYnlydVhsYzRrNzBDMWdRYnhLa09uS28tcnVhUGV3aHNIZHhlV282VFJKcjFueU5zR1B0a2JjbWJhZzhyankxX1dLRE9qZUt4X01UVjZlTnpsdU9KNjhQWXlUZVlRbUcxR3dVVVNmTXR3RDRMN0Z2U0NLRW9GN1hiemRuVS1hVU5EWjlPTGh4VzRwTEVqVU1ONUllTV9GUkNIU3Y5S3dBQ0I2alp2WjBtWmdXaE9fR2t0cTVqajVGZw?oc=5",
-   "source_name": "HAZ",
-   "source_url": "https://www.haz.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
+   "id": "5a38d0f5007dceb1",
+   "title": "イスラエル国防相「イランが化学兵器開発」 保有阻止を明言",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HUk4zZ0oyanNMbUtuSXhkV0xMSF8yTnFTR05TZHVDQXQ0djU3eVp1eFg3MzVOb19Wckt2eEVKQVVmZklid29hN0xmQjNBSEZVOFHSAVRBVV95cUxPdGloXy05OVNBc3c1UFRyTWI4VEd6RFRBUWdfTDgwMVVYaWtPdDZDODFLNm42dGZXREQ1ZUpWSkRicy1HSlhjem9qLVlVaFhsdkJ1VU0?oc=5",
+   "source_name": "AFPBB News",
+   "source_url": "https://www.afpbb.com",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
    "dir": "ltr",
    "domains": [
     "chemical"
    ],
    "label_confirmed": true,
    "matched": [
-    "Chemieunfall"
+    "化学兵器"
    ],
-   "published_utc": "2026-11-24T10:21:42Z",
+   "published_utc": "2026-11-25T06:48:50Z",
    "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
+   "first_seen_utc": "2026-11-25T08:50:10Z"
   },
   {
-   "id": "ddfe5f2c4c3037eb",
-   "title": "Blausäure ausgetreten: Chemieunfall bei Firma – Arbeiter schwer verletzt",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSW15TjREZ0cySmxSd2l2TVhvT0pGNHY0ZHdyS0JfNFhoRlR3bnJCSVZEUzhoZ1JxYTg2Ui1PSUpIcnlLcjFjcmc1OHVYMVk3bFFVSDlzODBoTFkwVTRwd2RkdkNmd1o5Qzh0ZTljNk1XcjBtc3BBdW9janBHYk11dzYwbU9xRWJDbi1qcFpLYWVnYTVNQzRCMjVUZWFhOEllOElGVTNPUVNhZVF5eFpPYmYzblRZOWkxQ2RMMEtMSk9pcVRmLTZNRU91RkhaNFh2WEM4Q05Yei1PYWNf?oc=5",
-   "source_name": "Neue Presse Coburg",
-   "source_url": "https://www.np-coburg.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
+   "id": "2d54a2fafc68ae97",
+   "title": "化学兵器禁止機関、トランプ政権の分担金未納で財政危機に直面",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TTldyVVd6MlJRR2pvalVVOVVpUnExZ25HaXZvNFJoS2lhOFFVbzJvQlh2UW1xV2ZMb3pyaUNKdUxxSE9yR0JaT29keGFBbndxYTZOLXRNdVpUc0VndlpGME5wYmNoV1BtLUJBQkdfSUN5bVFzVkZmTFQweTVTbXM?oc=5",
+   "source_name": "Reuters",
+   "source_url": "https://www.reuters.com",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
    "dir": "ltr",
    "domains": [
     "chemical"
    ],
    "label_confirmed": true,
    "matched": [
-    "Chemieunfall"
+    "化学兵器",
+    "化学兵器禁止機関"
    ],
-   "published_utc": "2026-09-28T07:00:00Z",
+   "published_utc": "2026-11-25T02:35:00Z",
    "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
+   "first_seen_utc": "2026-11-25T08:50:10Z"
   },
   {
-   "id": "23a6950fe52e5731",
-   "title": "Schwefelsäure-Alarm! Feuerwehr Duisburg übt für einen Chemieunfall",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVVrV1hmdTZiUDVTX1dMWEJpR3ducmJEdjJ0S3VBVEpoYUEweGh1UFgwSDRwQ3d3eWxRS18yUnVfdUtzZ2RhRmh3U2VaeGVlYkJKSV93WDczN2wycTh1QVp1OEU0SUQ5OC1vMWZnMk5qWmV6aWdEMUs2VUdiTHdDWHhGOFk4MS15Y0NCNkF0WW9WMFdmSm5UamFEWldfRlVHNW15dGpzbGJYX09GTlVZbGtWVHJ6SU53eDNHV0NJZ2pLQjlZ?oc=5",
-   "source_name": "WAZ | Westdeutsche Allgemeine Zeitung",
-   "source_url": "https://www.waz.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
+   "id": "545f31e8b0689a4c",
+   "title": "化学兵器禁止機関、トランプ政権の分担金未納で財政危機に直面",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vZ1pZSWxENnpMX0I2UmxlSWRqYjBrdm5oR1ZZMDhTeGFHOXktRmJuMUxQQnVIM0ZjQ0NtZjRUMEtYa09XZkIyMS1KTThMcDJJVUJaWUdsdHgyZw?oc=5",
+   "source_name": "ニューズウィーク日本版",
+   "source_url": "https://www.newsweekjapan.jp",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
    "dir": "ltr",
    "domains": [
     "chemical"
    ],
    "label_confirmed": true,
    "matched": [
-    "Chemieunfall"
+    "化学兵器",
+    "化学兵器禁止機関"
    ],
-   "published_utc": "2026-07-16T07:00:00Z",
+   "published_utc": "2026-11-25T02:35:00Z",
    "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
+   "first_seen_utc": "2026-11-25T08:50:10Z"
   },
   {
-   "id": "0d570ca6bba42c98",
-   "title": "Nach Vorfall im Freibad im Juli: Nicht der erste Chlorgas-Fehlalarm in Weinstadt",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZVVNSVNqdTNnSGN6cXlkbUpPV3hmRlYtczhOZWxKTzdQV0YwUndoT3l5dkZBMmlnNmt1ZHFHM211WGFGVHJmeVc0djVtRDZDVU1kZU5QRGt6Ymd0U2hjMS1YcHBVY0hKaU1nOGZMMHFueDdJVXZ4cU1oUFdNYXkwWlhLTjkwaW9IMTVMY003ODlZNU1ib19ER0RPTjBCY1BHd2stVVdNM093cC1HVVNpdTBGZWNRcUI1LWdZSHp2ckI4NWltTWluTw?oc=5",
-   "source_name": "Zeitungsverlag Waiblingen",
-   "source_url": "https://www.zvw.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
+   "id": "691248659a30b684",
+   "title": "イランが化学兵器開発とイスラエル カッツ国防相…差し迫った事態ではないとの認識も｜Quebee キュエビー",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iajRiZzR5ZE00TUlwYm5YRDZZcTRlQXBFRlh6Y3ljdG1IMURDYWs3Tjh2UnVuZTV5U256YnVuR1h6RVR0ZWs3SDdxVml1dVpfbG5LQkhjWUQ?oc=5",
+   "source_name": "QAB 琉球朝日放送",
+   "source_url": "https://www.qab.co.jp",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
    "dir": "ltr",
    "domains": [
     "chemical"
    ],
    "label_confirmed": true,
    "matched": [
-    "Chlorgas"
+    "化学兵器"
    ],
-   "published_utc": "2026-07-20T07:00:00Z",
+   "published_utc": "2026-11-24T18:52:09Z",
    "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "6be07caf3ba036cf",
-   "title": "שר הביטחון כ\"ץ מאשר: איראן מפתחת נשק כימי נגד ישראל",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FNDdIa1NSWjM0WFNxNDVDeXhiUUMzTV81VXhsZGIwUUE4bV9NRy0xcTZ6Vy1MdUJzQ1J6THQzaVJweFpTX3dDTjFmQUxvUU96UDdvN0k2S2d3ZTNPVDZFRzdUWlJYR0U?oc=5",
-   "source_name": "כאן 11",
-   "source_url": "https://www.kan.org.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T16:54:26Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "dc2bc747a4ce020d",
-   "title": "כץ: איראן החלה לפתח נשק כימי לאחר המלחמה האחרונה",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNE52aDBwLUliZXpma0llZEFQN0R2bEVrQ1NtUUFpOWN6ei1PNHE5OVFyRVExNjlXN1pLdEpnT09XMGhBc09yN2RiTmYxRnRJMXd5QkJEc2hiNGU2VHZOZlNhNjRPLXItZVpITlRsMFp3VU85Tk5sYUNhMG81a3EzTmNWZ0hHV0pLd1JzeUJJNjBBMEhFVTI3U091M1BGN0hfOF9iZjlRa3JBdUdmbHpLNjZVc0s2cms?oc=5",
-   "source_name": "הארץ",
-   "source_url": "https://www.haaretz.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T16:24:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "46aa97b5bac71e2d",
-   "title": "כ\"ץ: איראן מפתחת נשק כימי כ\"שובר שוויון\" מול ישראל, לא נאפשר לה",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JbHdJZnhxTDBldE51WUp4NTczWE4wNGdET3hvLWFVVlM5VWJxcjhlb2RrS3h2d3I3TXpPZzBOb20tRlJ2eExpQW1BX0hWMERGcWQ3bmRlOE1jUQ?oc=5",
-   "source_name": "YNET",
-   "source_url": "https://www.ynet.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T16:59:27Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "2fb7466f56412a75",
-   "title": "הסביוב הבא מסוכן מתמיד: \"האיראנים רוצים לפתח יכולות של נשק כימי נגד ישראל\"",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81MGRlUXRyZTM5YWxTeklDQUctRXF5RWZ0REJ0ek50N2djSlRkX0pDMERTaEJwSy1FbXdVRWdyZGtmOFJ6VGwyS19RU2xlX3puOFZqSDM1c2ZsQkV5TXBycENVV2c?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T20:01:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "b4f277ad7a1de53e",
-   "title": "שר הביטחון מטיל פצצה: איראן מפתחת נשק כימי נגד ישראל - יודעים על כך כמה חודשים",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUHNOUjdtQ0tLVm5wVFF0Q2VpbmI5d0V4ZDFhMzVXNUItR09VMVJJMjRCSmNZUDc5ZzdiazRwcTAtRDBIYzlrYjJWS2hQbndNYTk3TEdNTHR0ckRaeXJabzJZSXBQV083TE5nN1ZMRXFNRm1MU2ZnSjZMVFhjaVpIRkc0S0I?oc=5",
-   "source_name": "כיכר השבת",
-   "source_url": "https://www.kikar.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:14:15Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "2d7d5d8366ad749c",
-   "title": "אישור ראשון בישראל: איראן מפתחת נשק כימי קטלני",
-   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQQ3M5X2N0NWVrZnRzX3ZCVElpVmV0N1Awd19FVThjdFowQ0preHAzSVZTVDdZakRnMHZVU3IzYi0xUmFJVXpLWkxJQi1RQjJQYWxzSThRU0ZMQ3Z2VGR6R2ltYUhTWjBpU3ZveVdEbXM2YnVsLXphTjg5OVplY0otZnUydUZrOVUxNUtiNE9Zdy1LenlIRXNRMnVkM0hOZHF5ZlFVS3VFLTFnVWNWWVMzTG5laU42MzVJZ2lMcGtvNkw5Ni1NSkEzeWtuWk9RekdTRDk0M3VfNmlySGkxZnVUelBSanljOVIwZVktQkJ6WlpiLTMwUVJkQnZaQjA1QXpHRkh5cWN5TDIzVFkzUkhJR3gyNEl4R0htbzNLYkpFRENTZ0lLbWRiTnFBcTdHS1dUcmFhelRpRm9NVGhzaG1hNEtvWU9pZER3OTZYSmpMWnRwSWhQOXljRnZCNA?oc=5",
-   "source_name": "סרוגים",
-   "source_url": "https://www.srugim.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:28:48Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "8cca4aad504974bf",
-   "title": "שר הבטחון ישראל כץ חושף: איראן מפתחת נשק כימי; ההחלטה על תקיפה בידי טראמפ",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmNHlVT05ueUZYVWRfZlhkang1bUc3NFFCWnF1a1AtcnJzSGNvZ3lPOUFzZzQzRDFnTkwzQXdlY2dQSUlLTG9zNTZmWQ?oc=5",
-   "source_name": "JDN",
-   "source_url": "https://www.jdn.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:29:42Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "6238c644a1688ea4",
-   "title": "שר הביטחון מאשר: \"איראן מפתחת נשק כימי נגד ישראל\"",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CaGJOOUJ1S0V5UGtKTEh2Ykx5aGd6UjMyVHlwVW1hTVlTOWUyempuSm15bWM4Q3AxeDBHNFl2UFo3X1lkNF91Mmo0eVdEdw?oc=5",
-   "source_name": "אמס",
-   "source_url": "https://www.emess.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:17:19Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "1fe7a53c239ea38c",
-   "title": "שר הביטחון חושף: איראן מפתחת נשק כימי; ישראל לא תאפשר לה להשיג את היכולת",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpTzRSVmlVbURZRC00ci16WTh4UVJ6LXdVa1dnMTFScWl6U2ZvYWZGMmpRcUxyTGhTdkZHSURlZ0ZsVFh1b1ZmRw?oc=5",
-   "source_name": "ערוץ 7",
-   "source_url": "https://www.inn.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "f3bc549c869f7acd",
-   "title": "כ\"ץ חושף את האיום החדש: איראן מפתחת נשק כימי נגד ישראל",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5lb00yQjJMYzBTazVOVVNNQVQ4Qkk0bzdzRWpOX1I3Z0VOQmF3TlBSeE9udl80VzJCVDlMQjFNaEtiTXM?oc=5",
-   "source_name": "המחדש",
-   "source_url": "https://hm-news.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:43:05Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "8c46ca8cf7289adb",
-   "title": "שר הביטחון כ\"ץ: איראן נמצאת בתהליך פיתוח של נשק כימי; נערכים עם ארה\"ב לאפשרות של תקיפה",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZTjlfVzVoM1pKLTFaZWpyVzlhaE9xUmoyYWNRY0M5VGlCYk42cmxCMmNlZzRnZjg1bkd1dnF3b0dkbWxTZDRoeXhoVUVGR3I4WERoRHFkdER2d2FiZGk0U1Fmd0JCVXlV?oc=5",
-   "source_name": "גלובס",
-   "source_url": "https://www.globes.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T18:45:26Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "0205cbb8dd875db1",
-   "title": "כ\"ץ: איראן מפתחת נשק כימי; צה\"ל וסנטקום נערכים לאפשרות של תקיפה",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3pLbm4zbWZtbnpKb2NDRzdOaklVZDdmbEtEdlZlQldZZl8ta1pLbjlUR3lrcHJWLVJOaV8tSU1ZUkpIWVVkbmNuWnhuNEtkaUkyTEdhOTlKemFGaVJVZVlmWTdwRkhjXzJ2dmliLThpdVFycWN3dkl2T0hSN1A2ag?oc=5",
-   "source_name": "mako",
-   "source_url": "https://www.mako.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:06:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "982b8c275dd8cf74",
-   "title": "שר הביטחון כ\"ץ מאשר: \"איראן מנסה לפתח נשק כימי כדי לתקוף את ישראל\"",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb3JmSUY0WDVMTXVPSzg4QlowU0N4U2cwaEVVbVJUOWcybFZKRUh6dEU2UXl2WFVLY1Z2dUpFQ2JpSWNDYUhZbndWQlRrX2lLdmx1b25JclNCbm8wUE5EMkUyQV9LYXVaQkZfSUNnOUVibHNyMkI0NzdOejBaa010S0s3eURHQmpsdkkya2xyeTExN25xVVNUWGRyWktCY2hKWENz0gGrAUFVX3lxTFBXdFZOeHpVbEhfS05mRHBNMWpXUkthbWJMUV93UURXMkhjS0tFMzJoXzgwc1JUQWJ2Q3JGTHQ1R0lNUkFoc2pvaDNWc1YzMElZZ1lvTUpaaXJWRDV1VEtWakVwNVdLSVlFRGZ6dXJ1SFNvb3VUU2lCNnhwbnpkVEhCTGJBY2JDV0NjSTBJTE83WVg1RGgyYmg3Q181ek9KaFpvRHNYZ2UxU3JfQQ?oc=5",
-   "source_name": "כיפה",
-   "source_url": "https://www.kipa.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:11:59Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "46e4b0254dcbab64",
-   "title": "נשק כימי, טילים לטווח 4,000 ק\"מ וחיסול טראמפ: כ\"ץ חושף - אלו תכניות איראן",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4OVBTLUpRZ1JleUxFaTJqYnhCMkhJZG1IWTNMdVhOZWlfd2E4dW5GNFY1ZGVyVk5ka2EwM0xwdTBYVXNRUWFLdzFER3RBMlJTRTFfVndIZ05kMGc1NEY5TFBNWDF1dEZhYW9r?oc=5",
-   "source_name": "היום",
-   "source_url": "https://www.israelhayom.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:00:41Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "7f0ea9f129da6b02",
-   "title": "שר הביטחון חושף: איראן מפתחת נשק כימי נגד ישראל",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydDdyRzk0SEZsenpZLWFyV3hlYURQY2FITlhhc1FESE5Kb3lqeUx6enAyWUQyVHFoX2tYRFlyZmtTQjU3NlNDaUhUbzBidw?oc=5",
-   "source_name": "C14",
-   "source_url": "https://www.c14.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:06:09Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "2f4b3cd8566c04c7",
-   "title": "כ\"ץ: איראן החלה לפתח נשק כימי ופועלת לחסל את טראמפ",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lWTZrbXNzNVRqcUFOM0JvLVI0QlBzR3luWGFzWTY3aGNPUjcwOXJRZ1ZlZW1HUGJqRkpTYUtKRGlic1p0cmdSc0lQckswTVAycVY4MER5elZLS1FfOUxWYUJKLWlqdGozTFBLRENCV1I?oc=5",
-   "source_name": "רשת 13",
-   "source_url": "https://13tv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:00:47Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "dc7493fa63494ce4",
-   "title": "שר הביטחון: איראן מפתחת נשק כימי נגד ישראל",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nbjRPRmdXamJDZUFoTVcwVkxueTBXVVM5bkNJYmhqVWE5VUVmanJPRUlWaTlORFV4TzVNOUNlajV5YUxjeldmSlF6cmNDTTlpai0w?oc=5",
-   "source_name": "הידברות",
-   "source_url": "https://www.hidabroot.org",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T18:04:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "63c36b9f504bc5de",
-   "title": "נשק כימי נגד ישראל: שר הביטחון חושף את התוכנית החדשה של איראן",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxcDc4bkhTRmFhOUs0OXBvZTZSOXpBUVppMGdDQUpHanZhUUZxWmJ2UF9naEZPOFViamxXTFlBVmRBNUlHa3pialdZYw?oc=5",
-   "source_name": "בחדרי חרדים",
-   "source_url": "https://www.bhol.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:18:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "69fee6551baaf173",
-   "title": "חיסול טראמפ ופיתוח נשק כימי: ישראל כ\"ץ בהצהרה חריגה על איראן",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WdUhFOHJRZVNPMFdrZk1IYU85SEhpZkF6Vnl1VXZZcDVjVHJOOC1SOXlLVFkycVdMOU5YQXB3M2hwcG9yRGdRajh2THlvNVBFRUdlTGd6blg2N1ZUcEtfbzhJR1k?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "66bb86d85599e509",
-   "title": "שר הביטחון חשף: איראן מפתחת נשק כימי נגד ישראל",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1hWFlVcEFYMU90OGhVTU9MQ0ZoOG1SR2xlLUt2TGNQU2l1SmxwRml2UHdrdUlTMEt0Zy1hZERnci0?oc=5",
-   "source_name": "לדעת",
-   "source_url": "https://ladaat.co",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T17:31:13Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "0235e3d740242dbb",
-   "title": "המנגנון מאחורי תוכנית הנשק הכימי של איראן נחשף | חלק ראשון",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nSGxVNnBiQ3AyQUNkU0pVRFJmaEhuWEM2RVhsLW1xXzB2Z3JFT1Q2VDFWN3NSWDlxOExYMkpkRmNwN1lFNzlCd3lVYzgyQQ?oc=5",
-   "source_name": "C14",
-   "source_url": "https://www.c14.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-11-24T18:46:35Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "94bc276f82ed301c",
-   "title": "שר בממשלת הכיבוש טוען כי איראן מפתחת נשק כימי ותוכניות להתנקשות בטראמפ",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SR3Yxa1BhWTY3c2JNbHpCbmY4d2ZNekxIOG92SVJwLVpkdnNPOEI1QVhJdS0zNk9UT0ZFX0hwMjRRZzBGQUZVc2RR?oc=5",
-   "source_name": "جريدة القدس",
-   "source_url": "https://alquds.com",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-24T19:48:16Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "70242701945b3416",
-   "title": "דיווח דרמטי בארה\"ב: \"איראן מגבשת תוכניות לפוצץ 'פצצה מלוכלכת' או נשק כימי בוושינגטון\" | היום",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aWXo5OXB1ZnVRMFlIcTc4UFBicG1sYzFfOWhlSVNRNmFMUEVnOTlyd0wzcEtUMHRfbWZQa3FCR0lMUmc5MzJaSXRxeXdzS3NGN3NVVGxabGk1M0JXNk9wT2Y3dHFKTHhkY3JHZVRYTW56SlMw?oc=5",
-   "source_name": "היום",
-   "source_url": "https://www.israelhayom.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-17T04:56:46Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "33c7db762e30fed3",
-   "title": "כ\"ץ: \"איראן מצויה בהליכי פיתוח נשק כימי - וסימנה את טראמפ כמטרה\"",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nWlp1UDVYc01VRXNyVkJwODFSNlo2Q2stRS1QUjV1X0gzRFR0d0JfVnZ5czIwQWpKaFpocVZWbHNsUXppNW9aaWo4VzRNSUI4MlNGaTdhcENYYkE?oc=5",
-   "source_name": "וואלה",
-   "source_url": "https://www.walla.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-10-21T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "4f4d9a07542a8df0",
-   "title": "הדוח שמדאיג מדענים: AI מספק הוראות לנשק ביולוגי | וואלה טכנולוגיה",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rdjc2VnUzaEtUNGRmWVE2QXRhOXhyNEthbWZuOXhOdFFYRDR2eE5UaGlWbENGUnVMRDRydnBkOHRhR0J4NUU0X3pNT3hnVWpfVW5EaFg5ZWx0UQ?oc=5",
-   "source_name": "וואלה",
-   "source_url": "https://www.walla.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק ביולוגי"
-   ],
-   "published_utc": "2026-11-21T20:53:21Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "bea00c632fbcdb06",
-   "title": "יישום טכנולוגיה דיגיטלית בניהול בטיחות ביולוגית של גידול בעלי חיים בקואופרטיבים.",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNllPWWhuX1hxcUNJSXFVSHRWRjRPdDgwRDQ2MzQ3bHNVMEVsRG9CVkJpS2cxS0xCcnl4WFc0SUFMdEYzc3IwZTI3VDNVSlAyV1lMRmR5Y2lCYURMNHZ6MWZ0WHNvVkZ3V1dMUDZxNWtNQTBoWGtoV0xOdGZwRnFxUVhoRzRZM2FLaTN1cnBRQmdpeVNiaGJHTXNiNDd6RWl2V1R2MTZn?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "בטיחות ביולוגית"
-   ],
-   "published_utc": "2026-11-20T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "ca1f8277931eb598",
-   "title": "איראן דוחה את האשמותיו של נשיא ארה\"ב על החזקת נשק ביולוגי.",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1VwN19lbEdacjk2SVY1TUNqSzM0YV8zanRObFR1NG4xeHZLenNhX2p1b1N3dDU4emVpZElvUlpDSDFRUU9UclA1NUhvMUtSS3VYcVFlb01PMWZMaXRIMC05ZkIwRTNBLU5rTkh3SnljN0RfS1F1Y2RpX2piMVVVUzRQc01La1VBVlQw?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק ביולוגי"
-   ],
-   "published_utc": "2026-11-20T19:19:40Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "ad1cac38c7e9f9cf",
-   "title": "בצפר יחממו את להקת אנתרקס בישראל",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12bTJSSW1CbE9SNHEzdzNMWkh4WWptNndwZFdFWHdIZ3I2Z1BhNkNIbUtaUmI4Ni15cUd0aVhrYmdaaldadHR2OUxOX1M4MERiUnM2QVlvTllVOEpIcW9OZg?oc=5",
-   "source_name": "וואלה",
-   "source_url": "https://www.walla.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "אנתרקס"
-   ],
-   "published_utc": "2013-07-01T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "21d509cb43d2c75d",
-   "title": "VX, massavernietigingswapen waar één man mee is vermoord",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmlQYmhTQnlnOUFWZVJLdnRHUTVGSmZQcWxUVk1LZk9ZZGdhOGV3TTg5OWxkMmxYNXU2VGNQUkJEWkJaVmZpUGlranphcFhSRTVPM09CWkg3cnFvUkprMDdfVGotak9pNUM5Z044YXdnWWJxVkZCMGh5d3VQRVhyRWduTW0wdWFVekFObkFqTXludTcw?oc=5",
-   "source_name": "NOS",
-   "source_url": "https://nos.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2017-02-24T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T22:35:39Z"
-  },
-  {
-   "id": "ecb369794fda7a27",
-   "title": "גרמניה: חמישה בני אדם נמצאו מתים בדירה החשודה בדליפת גז רעיל.",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFVkUHhWOGdVcV9aV2dnQVNTYlRJNEtnd244VVg1ZWdJMVhVX2VZNWhZRHdONTRoc2kwZDZaa09zU2hzc3FwRVc4Q0VJM2VjMUpCWGxYUGlvaTZsVFd1X0V4YW5yOHgyV0prcm50SWpxeTBZMkYwWVZfamx4ZnNJN1FocDdzZTVhTFFkZGpwTnU2eF9i?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "גז רעיל"
-   ],
-   "published_utc": "2026-11-24T01:40:53Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "eb5d7930ba64e9ba",
-   "title": "מוסקבה ממתינה לביקור מומחי הארגון למניעת הפצת נשק כימי כדי לחקור את הפרות קייב",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5bi1jOG1LZjZtM2hnTTZQY0w1YVhTU1AwQ3o1Y25MVlBMZWZMVnp1eTlDM2dnMFByR19ZZVNSQnRvaVB6ZnpQMlZR?oc=5",
-   "source_name": "جريدة القدس",
-   "source_url": "https://alquds.com",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-13T08:48:25Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "129bbb3da1456ac5",
-   "title": "דיווח: ישראל העבירה לארצות הברית מודיעין לפיו איראן שוקלת להשתמש בנשק כימי",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oa2k2ZkNLY2RMbkpqeDhReEVqR0szMk5Od1FtVkZWQkJHSDhDM0IzaE9nSGVMUHdaeDdMc2trcjhfT0xwRUNzMDVYdmt4QS0tODNZNGZ0LWREQmY3T1N0by0tQVVHbUZfQmtZYmxZVQ?oc=5",
-   "source_name": "i24NEWS",
-   "source_url": "https://www.i24news.tv",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-03T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "d0f5837744e3fa19",
-   "title": "טראמפ: איראן בוחנת פיתוח נשק כימי וביולוגי.",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRlBQUHNFYTVQU3ZyZ0ZHeHN6Z0d6RFdMOUw2V1Y5TXo0b0tPektoa0ZGdEg5WTRKQmlTdlJNY0VTRldFZzRwd1lZNGZQRmptS0R2VWRpaHdham9aeDE4R29qVmpldENTQXNoYXZqcGhnZDg2UjRNejRZS3dTZ1daaWx0b2s1QXZ5T0I5dkF3bGtlLWkzRC13?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-19T14:53:16Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "bdda2678524909db",
-   "title": "איראן מגיבה לדיווחים על מתקפה מתוכננת של נשק כימי בבירה האמריקאית.",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2czR3UxMHBDTVV3RUdjYVZQdm81T045MmNzX0VnUnBCYjBEUDhXQ2loSHozUjcwZlNGd3h0MWxrbFdSdUdCWmQ5T2dMSmFUZFJ0aWYwbkduNnNRUDRVd1dxMWtINmtXUG5IaW9HeGNRbjAtcW1LOTlzME5UOGQxalZrelR2Zm1iRWQzaXdEdzRSeEZiQW8tOXc3bWk?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-11-18T09:09:40Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "ab7b9e7d18a8cd57",
-   "title": "18 נשים פונו לבתי חולים ממכון יופי במזרח ירושלים לאחר ששאפו גז רעיל",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd3Rnd0U3aTI0NU02Qk9BbXlUSmlKTmZqNmNncy1VdVg4SHNSajRCcmE5QXY5UnF1b21taEJIMXZQcmpZU3FHemNtMV85dGFvb29YRk04N3Z4ejFTb0stX2VkVFRuZEY2dFVUY215SGxneVR3NnZwTkN6S2NsbVgzbUpxRGRmV3NHVndSUExoMmZOcWZESWtMejFySQ?oc=5",
-   "source_name": "הארץ",
-   "source_url": "https://www.haaretz.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "גז רעיל"
-   ],
-   "published_utc": "2026-07-08T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "8bb257588657fa5d",
-   "title": "נתניהו בריאיון לרשת ניוזמקס: \"לאיראן יש נשק כימי\"",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80R19rbW85c3BoUWVIMjZoelZVS2EtTnZtTFROMnFLdFVuRlJiV1U2WjBtUUp0aXVrWXBPZ3UzdUdLQjczSHFsb2VLdGp0dHlybnVBTF85c0QzZ096WXdIejhtTm4?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-07-08T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "a584896792528cdb",
-   "title": "חשד לדליפת גז רעיל בירושלים: 18 נפגעות פונו",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OVFlSUVIyX1JGalBIN0JzUEdsVEs3U0tGQVdsXzFXeTVGTVBCQmpmSkNCS1BiSlhGWFNDNXhubEI4OUYwZjc4bDVFamVlY0pyVk11MkZQZzNCbndabzZINUFrdl90azg?oc=5",
-   "source_name": "מקור ראשון",
-   "source_url": "https://www.makorrishon.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "גז רעיל"
-   ],
-   "published_utc": "2026-07-08T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "5bd7e69ae0b6f43e",
-   "title": "גז רעיל נפלט מגנרטור במכון יופי בירושלים, 18 נשים פונו לבית החולים",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wWS1RbU9ydkt5TWdka1pMMlpmekdLak5SRnFvMjJlTXE3QUQ4T1FVdnplNWpPdWVOaGVHLWUxcVNkRHlkMGE1Wg?oc=5",
-   "source_name": "ערוץ 7",
-   "source_url": "https://www.inn.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "גז רעיל"
-   ],
-   "published_utc": "2026-07-08T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "017e57674ace9b3b",
-   "title": "אסון נורא: בני הזוג פריימן שאפו גז רעיל ונמצאו ללא רוח חיים בביתם",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5POUk0WERwdVVhRDlobjZDdkQ0WlhVTW5kUHB2ZUxTT2FhdWxMX1FnSHNfQTR4bDJsSEhwbXlSZGNSTGhmZTRnMld5OTEtelZNV2hNOHFQTnp5S2lmUDY0SDJrQzNoQm9DbmJ4Um9MQzdzUC1EVjRnLWp3?oc=5",
-   "source_name": "כיכר השבת",
-   "source_url": "https://www.kikar.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "גז רעיל"
-   ],
-   "published_utc": "2026-07-12T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "459b8eaa04f297ef",
-   "title": "נתניהו: \"לאיראן יש נשק כימי - זו סכנה נוספת\"",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hWEdxZThleXVhWXNqY00xMFNFUERfcDZMOXZ1aDNDblg1T1VieGkxWW1YejA2QXUwcjdWbVRpZHZJZnYzc29KTWMxYmUyQUJXb0JKa2JBaVgyUTBKWjVKREVJem4xZDg?oc=5",
-   "source_name": "היום",
-   "source_url": "https://www.israelhayom.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-07-07T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "4521911cc4ade79f",
-   "title": "דרמה בסוריה: מעצר המוני ונשק קטלני שהשיגו אנשיו של אל ג'ולאני",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sZGRmRzZSb3Q2YVpFbkhhem9ZNUU2SVExY1ZnX3RfVDBFUk02Y29NTmdoblVYVTNpcF95UThuTXVCT2FtOWRPSXp5U210RHcwX1daWXFfekY2WEdzRzdtc2ZiTW0?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-05-26T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "296ebf7c4f2bf258",
-   "title": "4 מטרות, מטוסים וגז עצבים: התרחיש המפחיד שמדיר שינה מעיני מערכת הביטחון",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02R0drRFFMMnA5YnFPRlo1U0sxbkNmTmRfd3pzd24tamk5c0FReFV0dzM3Wlg5alZwSnJObTdndE0zQWJLcl9aNEF2ZzRTNG96cFR2SGk3ODMyN01OY1FYMg?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-03-08T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "ed03103fa20a82ad",
-   "title": "תקיפה נוספת באיראן: מפעל שסייע לייצור נשק כימי הופצץ",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00S19CUEhUZ1VySlJ2cDkyZmZ4X3F4N09vZHRDUHgxcFhHSXZMM3JPLVE1dmZucWduV0s5UEotdDRYV2hsVHlJcnAwc0plNGhiUG96dGZGMURZMHBfWFFWV01yN1U?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-04-01T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "2b23cb0fb18bdea3",
-   "title": "הפרויקט הכימי של משמרות המהפכה שוב על השולחן",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9FVENzdTlrVkkwdXN5bDlvOTdOUUNBcjRBdWdmMFp4SVNocEFiWG9rOUhVNE1Qalh6RkcwRlF6cU5qa3Jk?oc=5",
-   "source_name": "זמן ישראל",
-   "source_url": "https://www.zman.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2025-12-30T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "fe5d024f1f819ab7",
-   "title": "\"לחקור שימוש בנשק כימי\": החשש בארגון האמריקני מאופן דיכוי המחאות באיראן",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54X3pXNktBYXp4RkVSSkRtOXdLOGh1dmlOV0hDMER1VTNhY181VTRqRkVyX1U1WWtoYWwtMDd5ZTg4RzhZVG9YdEJnWG1GYjEwOVlEQzVDeDFUUQ?oc=5",
-   "source_name": "YNET",
-   "source_url": "https://www.ynet.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2026-02-25T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "8e9b4adb0a74e3a1",
-   "title": "דיווח מטריד: \"איראן מאיצה בפיתוח נשק כימי וביולוגי\"",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpazNVaUU5UzgtMmQ2ZHBQMWItc3dvbjNIRFEteGxYOGVQMmFLWFJpVEV4cEZFbFdYZENpUm1zR3p0dTBrNDBlUGNwWEV1Zw?oc=5",
-   "source_name": "אמס",
-   "source_url": "https://www.emess.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2025-12-29T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "f54eaa46b738bcc4",
-   "title": "כך הושמד הנשק הכימי החדש של איראן: \"עלול לשתק אזרחים\"",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55djhxQ1pXaVRpRmpLWTlMLVAyX0ZxRDJGM0tQQWhReUlwNVVVLS1ucFNYam9GeHdPQ203aG1kcWdxV0JoaU5id3I0NWNrUQ?oc=5",
-   "source_name": "C14",
-   "source_url": "https://www.c14.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-04-10T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "8f10da0c0f754337",
-   "title": "הוושינגטון פוסט: ישראל תקפה ביוני אתרים לייצור נשק כימי בסוריה",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjdWY2IzQ05vT1FHZkhUZE45N2NZcy1UWkIyT2s4am5lYURzZlRYNWY4S2xyQlpXdVB4V2JYYmFQdW11cjN3Xy1rSUZjM2dlcVpOQWdKOUQ2VTZ6X05xMHJscjZRT0ZzX1dUZUl3ekF3eUJJTDkxYVJZSzJuaXpoZFdUZXJvdUtxazZJRFc4NDJELXF5a29Md1duTTlINTg?oc=5",
-   "source_name": "הארץ",
-   "source_url": "https://www.haaretz.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2021-12-13T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "3fc07624ac3ba6b3",
-   "title": "השר התימני מאשים: החות'ים מתכוננים למתקפה הבאה - וזה הנשק החדש שלהם",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40c3htWHNhd1FCQWZOa3FjOEd1Vlg3c2htSkMyZmxYbktrLWJadjdPSVpYMVF5OVJHWG1yQVhtLW8xM3IxM2oxR1ZhTkdRNjRCSEh6RHpxYVZVSDN5TXlCejJOYkk?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2025-09-05T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "b36b7a8c28892ca5",
-   "title": "האסון בבתי הזיקוק באשדוד: חשד כי המיכלים שחוברו לחליפות המגן הכילו גז רעיל ולא חמצן",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yMHFkOTJPUDJVanZuNnl4N0FBVnRmS2ZTYWRXY0hnM3EzMlVSN1B1MEFUSkpyU01KN1hCNDlVTTdjdm1EYl9QWDlUVE51MG05V2lF?oc=5",
-   "source_name": "הידברות",
-   "source_url": "https://www.hidabroot.org",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "גז רעיל"
-   ],
-   "published_utc": "2026-02-13T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "e026f3bb46ab7ab7",
-   "title": "נשק כימי בידי חיזבאללה? הממצאים בשטח והתדרוך החריג שעברו הלוחמים בצפון",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXeTlXUnZWUGpraUw2eUVDcm5YVmd5Z0tKejBPU3hqaXVTSGxEcURxeGQtUzREY3FmYVF3VGhNd2hGYldkbWM4UDc2eVU5UlU1aWs5ellrNEMtdzNqb2c?oc=5",
-   "source_name": "מקור ראשון",
-   "source_url": "https://www.makorrishon.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2024-11-27T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "a2d7fc889560f676",
-   "title": "הנשק הכימי שאסד מנסה להסתיר, והקו האדום של ישראל",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbTFFcmJYWnVtTThvb0ZJb0lLdTEtRjFYZjJFMkpFbnl4NzI3alEwQWxwVGhWZ2FoWHJQZ1Q5ZDdjNzRuN0tuN0tHanhrSFNwc1kxdS1EZmI?oc=5",
-   "source_name": "YNET",
-   "source_url": "https://www.ynet.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2021-12-13T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "64197955fdf88908",
-   "title": "100,000 טונות של נשק כימי נאצי בקרקעית הים הבלטי",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QY19ncUNDdTRWQWFSZ2N1cm5XSUk5b1FFSFBPZTFYRllKcVZnazduRDlMQUdieVZvUEhfVWhZMHlzWjNLcXBKR3hiYw?oc=5",
-   "source_name": "בחדרי חרדים",
-   "source_url": "https://www.bhol.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2022-08-10T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "c2b8893a15979467",
-   "title": "\"נחנקים, רועדים, מקציפים מהפה\": העדויות המחרידות על משטר אסד ממשיכות לזרום",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hWlF3N2pIUnhlUGx5amhmZ1NVR2ZTbE9vRWhuMXY4TjZKTm13NjJGUXlDQjhaSWtONmtybEdUQUUyNTVCZ1BIXzNmVjhiWXhaZkprb3ZVUDJtVVRyeU1oMQ?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2025-04-19T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "036d11d8c3491e7e",
-   "title": "\"איראן מסייעת לחות'ים בפיתוח נשק כימי\"",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kYjN2bFNwUlctZ3hTNEJYRDQ3X19Ybm5Gd1lxYUFHVTBQSUtFWmxaNldfZ2NsZHluZ205Um1ydTRwTXYzVUtaQW5mY216QmhUSWRzeFRyMEFFS3ZvTi10bEE2RUwxSy1OdUpWS2N2MmtfdWRfMTVXb05RVXF4SzA?oc=5",
-   "source_name": "היום",
-   "source_url": "https://www.israelhayom.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2025-09-06T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "d86ada7c27c5ff1e",
-   "title": "הירושה הקטלנית של א-שרע: יותר ממאה אתרי נשק כימי נותרו בסוריה",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xRTRYSjI1VjNVbUdNa0xpM0lxSUdOSktGT3N1a3h3NU5Zc191Qlg4TnZKZGh6MmZRNjY4QVZ5M1U5WW9nRnVXS3Y2WDl0WE9nSVp3OHM2YWV5UnNtT0JiYWM3VXY5bjl1a3Bram9lTFNFV1I1RmpQeGZwc2lFQXc?oc=5",
-   "source_name": "היום",
-   "source_url": "https://www.israelhayom.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2025-04-06T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "0c4292ad193059c6",
-   "title": "חזרתו של הנשק הכימי: איראן וסוריה מפתחות מחדש יכולות כימיות",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPamxpMzJsaHRKY3YzWEpESlFaQUtscmt0UFdNcTUxQzRCMXZfeXNPR3QyVURqX0dfMFQtSnhCbDdNczlWandFTnhKMndraUNGOGRjYjlZUHJHSlJkYklkVlduNlY0Vk1HM3JwX0dCRXpnNy1weFptZ3ZQc2RHeDdGYU1DdFpjRElJR3dadGdta3p1VG9qWTF0ODFTRFZraFF5MGZySkZ3YlpMbnJuQkthdA?oc=5",
-   "source_name": "הארץ",
-   "source_url": "https://www.haaretz.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2024-11-20T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "9d4843d48d9e8c46",
-   "title": "נורות אזהרה מתימן: איראן העבירה לחות'ים את הנשק שובר השיוויון | דיווח",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsaGRzdXdCcVRURV84MHNheE85b1Q5Yk5KQlVlX2ZOYmJ0UXNUVjJtX0JwQ1o0Uy11Y3BrUUNKY3VWOE1SQS1wclJRT1I0Rk55X2QtUUhpOWFLbmZWZEUtczBXWWw?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2025-08-14T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "9ab7da610a1655c3",
-   "title": "דיווח: ישראל תקפה אתרים איראניים בסוריה, בהם מרכז מחקר לדיוק טילים",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlJzVUJJWkF1bGttQVN5RVMzQzI2OTdyLW4wQWU5eXZFc3ZCdW5tWUE4ek5vRGFxVy12Q29CTGkwM0pESXNYSEFUaDlBR04zZEVYLVFVMmFWaHFJLXhKY2ZoN2lSV2d3Nk9QUWN1d1F6WUNBak1DbDNUWk5TS0hOOXhQcUcxLXpvS3ZMQl9UdHJhbnA3Q284UEZKSlNRcGM?oc=5",
-   "source_name": "הארץ",
-   "source_url": "https://www.haaretz.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2024-09-09T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "c8839aa2e8bd0884",
-   "title": "דיווח: ישראל תקפה מעבדות לייצור נשק כימי באזור דמשק",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeDBnV1FMXzJrU3NkMGZfSWVjeWVnMXdBZWp0VnM2cHlaTHR4bFNCb3ZlRmhjalhNU2ZrSUFUUE1ELThLRnY4YU5xTDhTdDNISXNnRjZLNjY5OTJpYXVLdWFIbTN6QnI4ZzZMRkxwczVaYlFGa1NxRDdtTnczN1p6Ym44YW5pVFpBWllUMQ?oc=5",
-   "source_name": "mako",
-   "source_url": "https://www.mako.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2024-12-07T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "d77b76fe94e997d6",
-   "title": "דיווח בסוריה: ישראל תקפה מרכז פיתוח נשק כימי של אסד",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoREV4TF9YQTM5bm0xRU45Z0lIRmk3NzdSZlBtWFUwTXVYbHE2TUZLa2p5bm1OaFpuNlg0cS0zN1pwenlCeVlyck5yY2RNMmxmbmZGNkNja0VORmowODc0dmtLN0d3bEt3?oc=5",
-   "source_name": "גלובס",
-   "source_url": "https://www.globes.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2017-09-07T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "0c77a809d2d79806",
-   "title": "בכיר לשעבר בצה\"ל מתריע: \"סוריה לא תהסס להשתמש בנשק כימי נגדנו\"",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YVUkxQnRZek9KM01vZzBOX2liVF90TjhoV3RUWU5pc2RGc1NGRWlhWVhrZDQ2dTR6MGpYSVVYR3AzN3RDelRGNEtGb3Y5dC1wQVFMNzdEZTk2a19SQ2VQak9KWQ?oc=5",
-   "source_name": "מעריב",
-   "source_url": "https://www.maariv.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2021-12-14T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "e05c1e9f7d1486a7",
-   "title": "החשש הישראלי: איראן מחפשת תחליף זמני לנשק גרעיני",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MYlVKRi1tSG4tckEzVTEzUm5IZDRydFdfQ0NmWXJiYm9JTXlxMHZvUE55clZleDE5ek9ITnMzS1dwUnhtNHNQYUdlc2hhXy05YUtWNE5WdGV2dw?oc=5",
-   "source_name": "YNET",
-   "source_url": "https://www.ynet.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2025-12-29T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "0e452ac726d9744d",
-   "title": "דיווח: דאע\"ש הצליח לייצר נשק כימי והשתמש בו בעירק וסוריה",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXlXVWJLYm4zaGlWWTRLQVJXdDRWYTJsOUZiZkFYWl95OFd0R3FnVkkyUkFLMlc4S2JqaVFIdm9SN1NfR1NMeUtsSmY3U0VfSzg3ZFM2NmpkTWhjcWhVUkNDSUZSajFRLUZFOTlQSVo4U05zaHctVHZyZTlvaUZsdmJmaw?oc=5",
-   "source_name": "mako",
-   "source_url": "https://www.mako.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "נשק כימי"
-   ],
-   "published_utc": "2016-05-03T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "cc5e70694c392f99",
-   "title": "גז העצבים ששימש לניסיון ההתנקשות במרגל הרוסי: רעיל בהרבה מסארין ו-VX",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWV4OUlsSjdzemYySXB0ck9jSThrWDNEZHhtT2FuTzNGUlo0emdoMUdXaGZjclNxelVfRnh2UTBaX0hHd3RvdGh3aXFHN0JCdWpiaWtZaVZBMGh3ZTYxMTZuT3VPdkxqcUZ2SG5CdG5BZ1Jvd1FIN3pGeTQ3T0RnNFZjcThGY0xBY2tCTWlxRUF3bEpwaUZPSnBwN0JBMUJsUUc1NjB4c2NaZHRzOE81Qw?oc=5",
-   "source_name": "הארץ",
-   "source_url": "https://www.haaretz.co.il",
-   "lang": "he",
-   "lang_name": "Hebrew",
-   "lang_native": "עברית",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "סארין"
-   ],
-   "published_utc": "2018-03-14T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T10:04:38Z"
-  },
-  {
-   "id": "26680e90d5ff7c8c",
-   "title": "Hof: Nederlands bedrijf niet aansprakelijk voor mosterdgas Irak",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOTlnVDJaVDFNaHF5OVpuVUJBLWdZRHlIX2hCZE5ianBrQk9iSC1NdWRzaWZUbHJIcFNlR1ozcnQ5blF3RzdrLVVaNV9zMVpjNzlGY2I5MlNpSUl0NFJEWXVRTGIxMklWTWh1Y19uUXlZaU13ZllvVDMzX1lleUVjLUU5V1F4SEFpNVZETnRYOWdjMzA?oc=5",
-   "source_name": "Nieuws.nl",
-   "source_url": "https://nieuws.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "mosterdgas"
-   ],
-   "published_utc": "2026-09-29T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "7375651f1839eba7",
-   "title": "Giftige damp bij zwembad Emmer-Compascuum: 'Iedereen gelukkig hersteld'",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3Z0SGNnVXZPcVVDZlBtVFZyMGxaVldxS25SWEpCMjd0cTByVlpLRG1xNjVHSzhhSU9kSHc1dW9Ta1FDT2JjTXVHRE1EUWtqN3kyUHJoSVBYTmVJZy1RbktXalRjU1lUX2tlUng2MTA3VUJmTWZSMlZ6aVRacnlxdk9NVXNwVXZ6eXVRUHZZajk1M0xiX19mRm9NREV4Vk53SENFb1VjSnIxelFfRDE4?oc=5",
-   "source_name": "RTV Drenthe",
-   "source_url": "https://www.rtvdrenthe.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-08-11T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "38c2e688c6909dcf",
-   "title": "Iedereen uit het ziekenhuis na chemisch lek in Waaslandhaven",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblNzbFhpdHdUTmRraVE5MUlGaGwxM0lFSXl5SDU2NlA1MmZSN185Vkdnb0F4YURHT180LXlDTTFFY0ZJOGxieU1iV0JzMDNwMnM3NHlxZk9IbUsxRFNOX0lId0dGUUJHdFRpOEpCUDBhT1BHUkRKdUl5eUdnbmVJaXJtMlZobk1DNi0zR0lmSWJSazd5Zm1iTkxfTHo?oc=5",
-   "source_name": "TV OOST",
-   "source_url": "https://www.tvoost.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "chemisch lek"
-   ],
-   "published_utc": "2026-07-24T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "1af05cfa499597c1",
-   "title": "'IS-strijders in Syrië zetten mosterdgas in'",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tRXVlN1lDeVFrb3I1aW9Hc0pNc3JRdlBEVVRHcWpMd2ZFRHA1b1dpRF8welpwbHh0U2VyMXNwZGtaMmhlQzJEeUZFQzJhQmNFRjlvOWhKQmkwUzBHdzUta1I1WmpRNjVHSnFRbXl2b2pRenc5TmZiMFJDaTVqUQ?oc=5",
-   "source_name": "NOS",
-   "source_url": "https://nos.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "mosterdgas"
-   ],
-   "published_utc": "2015-11-05T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "183c3fca82dfea63",
-   "title": "Sportschool in Apeldoorn urenlang ontruimd na chloorgaslek",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS21Ud0ZpQl84VlBSdXZ2NzNHak9mYy1kWDVTeUJ3RHNYMmszN1FSSUlNaGgwUWdRVFk1eTV4ZTJnOG9iamNnTDVhQkt3aVRzeDY4N19rZFM3VlFBUEhIaWNXUVdlU2h1VlhxNGpRcE9HMFpHZVdkQ2V1NEUtYlpCYm5aQ2dkMnBFeUdXSENPdXh2dGZOeVNseGRtdzVJSVZPblVZUUxn?oc=5",
-   "source_name": "de Stentor",
-   "source_url": "https://www.destentor.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "chloorgas"
-   ],
-   "published_utc": "2025-10-30T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "04a3245fd50bb650",
-   "title": "FAVV scherpt controles naar bioveiligheid bij veehandel en - transport aan in strijd tegen IBR",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3NyNWNXOFBYQUVUVkVKOG5aVTRnRXdZbzhVRlVqNS1YcDF3QTY2Z09TTXR0Rmw0TzB1MkFRdnZnMUc3T2lkWnNLVU9nRXNNQ1FGQWNkZGFTejE1U25tdkE3Zmd4NG9HOFlBWG5acmRYY3hqQ2VLbkdwUVJnb0Z1b2ZoZlJ0akNrX2hJekt5c29tRTRmLUNHdzREM3RZcjlUY2M4VW1sTzZUYmJnZTJFMU4xMk5KRkFtTXc?oc=5",
-   "source_name": "VILT vzw",
-   "source_url": "https://vilt.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "bioveiligheid"
-   ],
-   "published_utc": "2026-01-30T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "3b832fbb098f888d",
-   "title": "Wilde slangen dragen vaker een cocktail van ziekteverwekkers bij zich",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMW5FTE5janN6YWJCWXdvcmVpd2lFM0xTSWlyQlF0QUtXY0JkeDB1MHFWc29ZYld4Y0c5ZWM5N1FocDVDbzFzWmNjRVJTR09ELWtYWTVnNWlWT19LUWlscHBVV1ZMSDdNeUtpbkd2M21UckV0U2MzSWRuOEIzeU1ta1NBaUk4bTBSSFNxUTN1S0VXX2xGZVE?oc=5",
-   "source_name": "Scientias.nl",
-   "source_url": "https://scientias.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ziekteverwekker"
-   ],
-   "published_utc": "2026-05-27T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "a982981c94e3158e",
-   "title": "Griep en PRRS op een varkensbedrijf: vergelijking van de ziekten en belang van bioveiligheid en vaccinatie",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYTMwd1Q1d0JDXzM2bUg5eWFaaWtyUEVhMDRNY253ZVpWUHlPWjF6cjZ4ZHlkTDhBdWE4bTJ3TFpZbmJsWHBaMURmMWZzYXMtekp1bHNaR2U3bkFtVjZSMW90SjFhTW5zY29LV19uOXpMRTZFOVltaFZEMmNvcEdQNURCTThwSmdNbGxoY3l2d2xUS3VLNkhySGhuYXlYLWpXQzRWV21hRlRCZkZHLXB6bWQ4NXJVUXVlUnVTQ0VKSXhxUQ?oc=5",
-   "source_name": "boerenbond.be",
-   "source_url": "https://www.boerenbond.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "bioveiligheid"
-   ],
-   "published_utc": "2026-02-01T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "8801da7dbbdff4a8",
-   "title": "Tientallen dode nijlpaarden in Congo door miltvuurbacterie",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1JDYWc4NGczM243Y0hkcVFYWXVrd2ljM2hGbGVrMnl6V2dBM3FvWFFOMGUwc3J1bjhaMFAyeXdaN1Z3ZFJCWngzY1lOUmhPYmpGUzNEaU1EMGdldFRNRVE0TmRlMGZ6cndvWS00bmVRTEh1U042a3M4cHYzTEVtQ0p5ckgyVlJIeEdfaUJIQUZLVUE?oc=5",
-   "source_name": "NOS",
-   "source_url": "https://nos.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "miltvuur",
-    "bacterie"
-   ],
-   "published_utc": "2025-04-08T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "c555c94a37125940",
-   "title": "Wat doen al die kleine bosjes in het boerenlandschap?",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUEhmelFUZEFzX2V3aGwtXzMyY1BlWGFFNE5DdE1vYjhFRlNrSWtrSkZJUlA0bVpkTGtZaVRtMkNkOW1MYlc4UVBEQXdBT1FfeTVqdnoyRnVHQWdOd2k0Z3hnal9TOW0zOFJfemdGVjJRR0pNTDd1NnBiTHdsejA0RHRncW1KODhZdW01UjNabGJMZl8teGxBZTZiMTEzSXJz?oc=5",
-   "source_name": "de Volkskrant",
-   "source_url": "https://www.volkskrant.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2025-09-29T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "738ba22fe283a1fc",
-   "title": "Het immuunsysteem - Expertisecentrum Alcohol",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSkVMMkMzV1hpdHF3OUZEWnN2dlJjUEtNU2hLMVhVQ3dDbFBQSHJoekI3Zk8wQS1Fc09ZOGd3WXkwSzY1MGVldjUwYjZTclFFeFRCSXZtcDdUYk5rczBvQWhvTlRBSDg0NGdIZkpsRjdrUXNTQllpRGs1ZUROUURrc0RqaFFWSVQzdVpMWllGczBxZzF5bk1qYWRsNA?oc=5",
-   "source_name": "Trimbos-instituut",
-   "source_url": "https://www.trimbos.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2023-05-09T12:19:08Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "5e37f73d240b807f",
-   "title": "Diarree verder terugdringen met nieuw cryptovaccin",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWNGZmlvb3cwdHdwOW5QZy1kdEh5Y3VBMDFrTDdtT0ZLcmp4ZldWQU5vOVF3Y0x3OFVjMWZUdXhBSDZPSjVFYWt4a3NLMVBucEYyQl9kd0hXU0FuZ0Nyd3hnTXoyQ1NQNDdPNEhnTllCamJwakJlSGllQk50Y09fbjVMbWlUbWJ2YS1OTUM3Rm9jaWhLOUpZVGlFQ2RPdDA?oc=5",
-   "source_name": "De Kalverhouder",
-   "source_url": "https://www.dekalverhouder.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2024-07-17T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "e6b8b078b6de211b",
-   "title": "VS moet onderzoek doen naar de inzet van teken als biologisch wapen",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0xzRXZ1Yk5lT2RldkxwamtxV0o4SjNGbzRtZXozNlZPQjRzZnZTZ0VkVTltbFcxQ2pTY1U0VGZBUnNfVmZjRXM1Y1RhZk45VHREV0c1TFRwQVBkRUg0bDBRa09HYXZlNFlvZGtXOXF0ZXZ4Qnc5MlYyY1hWdHdxMER0WFdrVWRYZVNzbWZLY1VYWXFiTnM2c1ZHNFVOQ2pVY0R5T2Flbkxxdw?oc=5",
-   "source_name": "AD.nl",
-   "source_url": "https://www.ad.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "biologisch wapen"
-   ],
-   "published_utc": "2019-07-17T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "546acc471ae9f844",
-   "title": "Zette VS teken in als biologisch wapen? ‘Miljoenen mensen die lijden aan ziekte van Lyme hebben recht op de waarheid’",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVjlaNk5DcTBFNzJPaWtrNEFnRzJ4UnZ4bU1iNk1TS3g1d1NLby1ZdWg1YVk5NEVRLUJwTm1qbGVnd3hxdWJBQ0d5ZV9OQlZUajZJNEg0TmFoR2haWVZ6MGRhNGxqcU0yVl93Z2tVMlJlampmNTk0RUhrcWxWaXRIOVA4SkIxQkM1SGRqbkVYcDNodUpFZ1VBQ293eG94N3dOcmJSTG1hQllNUkg3QU9nd3M0Z1hfYkV5S3V6aXp1TWlRWUVoVTZ5WFIzM3NEd19Hb3Z4NjVLVXkwdXNrdFhrcTlTQVZXUXhxSTc3M3J6MXVzb194d2N3?oc=5",
-   "source_name": "De Morgen",
-   "source_url": "https://www.demorgen.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "biologisch wapen"
-   ],
-   "published_utc": "2019-07-18T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "8389d45698d34954",
-   "title": "Helft FvD-kiezers: 'Corona is ontwikkeld om burgers te onderdrukken'",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcUxXNnEzVUpBNTRES1FUeU1IdGxqM1JIeXlMMFo5WlRJTzFkZ0tJWXROeUhaY1JXWkdzbWRJSGJoVjI1RlJKVDVFdDBuSHlCbl9xTExfNGozXzhKV095OWNXaUZ4aENiTXdSTzRQNDF4eldKVHpxZzdlMHlGRmlycGlMS2w2ckxrclQ1aGQyQ1V4TC1QLUN1WFlMS01qYWtjMHc0UW1qZ2k1VG9ucUVWZldxVnBqRUVSNGJ0Y3Y4OA?oc=5",
-   "source_name": "NOS",
-   "source_url": "https://nos.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2021-02-27T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "f6568530cef9af8f",
-   "title": "8 tips om de insleep van ziekteverwekkers te vermijden",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdXRsY19iS3lDSDdWV0duX1dOYkhmazhVTXItV1hoY3dxQS1rQ29TQWZnMmtCRVNvRGJUYTI3cU5nazY4YkVPZ29sbVdoY0k0QnI3SlpSWDk1RVFGdnowOFJpV3E3Yjh4SUttX01xZ3ZJUWtqWjB1SUt3dnBqZUdnX3lPMUdlUG8?oc=5",
-   "source_name": "VILT vzw",
-   "source_url": "https://vilt.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ziekteverwekker"
-   ],
-   "published_utc": "2020-12-23T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "b19893fd3442f829",
-   "title": "Miltvuurbacterie ook verstuurd naar Canadese laboratoria",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcllyX0FVWndXXzI2anVhTF83S0lOQ09MTWtsR2RIc3lLa0hIcE5VZnZkRGkxMWhiSXdVMWNvUEZ5d2NFRWxCeGlwUFhaUHBwSFpZMjdsUzhLNHcya01xYzMzVEZHYmJoeUZpblIwV1RDQWF0aldIVmx0MERwMTBkOFZtbTV3VzcwWkJDMnpieVQ3MFd0OHJrZExTZW1sVTA?oc=5",
-   "source_name": "NU",
-   "source_url": "https://www.nu.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "miltvuur",
-    "bacterie"
-   ],
-   "published_utc": "2015-06-02T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "3827bc2769f99762",
-   "title": "Zette VS teken in als biologisch wapen? “Miljoenen mensen die lijden aan ziekte van Lyme hebben recht op de waarheid”",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVHI3TmFua2tpSHNIOVozVnFneTAzZGdhVFEwWE9KaDN6cmJOQ1N4LVJTQnprdW54d0p5Y05JOTNrekhNd0R5ZkNxNi0yMEVvbjZyM2ZxQU5VOUFWVHIwV0Uzbl9tSjRJbkdNV2k4Y3FaR1pVUFRhLVR1djAwajRXT0NDSGlhaWpRT1JPaU4xV0kwVTNQUzB0SGpUdmZ6VUdaZkFPMU1rQ3RsTTIwbVZjd1BPMWl5Z3Z5ZnRDYTBoWldxaGFsU1JxYlJtNjZVVE5qN0VES0VlZDNRWXZUOV9FNjlLcVpsejh5QVE?oc=5",
-   "source_name": "HLN",
-   "source_url": "https://www.hln.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "biologisch wapen"
-   ],
-   "published_utc": "2019-07-17T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "a05ab781d9828ef2",
-   "title": "“Deze bacterie kan als biologisch wapen misbruikt worden”: waarom stijgt het aantal mensen met ‘konijnenkoorts’ in VS met 56%?",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd3dzc281RVZpQWxTZlpHYTZDaWNvSkxWSTJnbzRoNHFPVmgzS0RZXzZWWmpUZUYxeEhYYU5ubE1EeXdNVHI2RTR2eVNZZ21IMERaNS1lNmkyYXhXS1praDhVdHUyTWdiN3g2WEVyd1hYX0JXdHd1MEpRUWp3N1hLcVp2VnpIN1dYWHlIN2RicmpxWkF2aXoza0NuWHhKVXRPZk56cE5iX0RNcFVTT2VZQkRXNzJ2UEN1a042ZU8tUU9ybXdyZVRuc1dFbmV1d1RYQm1qZlBsdFZTYW92Qy1DbWZRX0VvQ25QNkhQR2lEc2lDc3BzZ0VXRTRCRQ?oc=5",
-   "source_name": "HLN",
-   "source_url": "https://www.hln.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "biologisch wapen",
-    "bacterie"
-   ],
-   "published_utc": "2025-01-07T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "87ad019dfd248a0d",
-   "title": "Wetenschappelijk aangetoond - Virussen zijn met moderne technieken onweerlegbaar bewezen",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Za3YtTF9mX3ZRdHAwM05mT3FGZWJVcGNqRWNFcFhueGs1VEVkY0lILXZUNHh0eE9MN0N0azNuT09nQksxSjVSUjhtdXREd05xOW4xUFZfY1NMWDkyNTJZTVJFbFFfOVYw?oc=5",
-   "source_name": "dpa-factchecking.com",
-   "source_url": "https://dpa-factchecking.com",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "virus"
-   ],
-   "published_utc": "2025-07-28T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "9499872c58d571dd",
-   "title": "Soms is het juist beter om eerder te stoppen met antibiotica",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUFENUZaQUhObGNTakpubzRjdHFRQXZMNFlKZVNZSktKdFppOTNBT19obHEwZGQwVFUxbUtpZ0hMelppQ09EWUhUR2RJcFU3THlCQ2hzR0FZdTNOa0RiVGFQVjZ6Z3hTU3NibWJRRElBdjc0QjUwUkNvRkRnTjBlV3dVbUhqNExFRTlYcTM0TWp3SmJLMWI2WUFpRmkyVFE?oc=5",
-   "source_name": "Trouw",
-   "source_url": "https://www.trouw.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2017-07-27T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "bf501ac0e9b68601",
-   "title": "Miltvuur gevonden bij graafwerk nevengeul Lent",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDB1ekVJbDBQRkphRVF5VzlILXN2SXExMHh1MnBzR2NtbUhpVVUweGVnR2pDTHRzNlV2QnVWSW9wSWl4aHJNeXpwZG1adTdBMXZES1lmUWFfekVpZlhVR19BcUpoZlUySGhtNHRtdU1jOHpYd0tVWF83UEZqc3RybUFhT2hUMXFibnZDbFdBVkY?oc=5",
-   "source_name": "BN DeStem",
-   "source_url": "https://www.bndestem.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "miltvuur"
-   ],
-   "published_utc": "2017-03-18T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "f632d57514b7bad2",
-   "title": "Antrax-bacterie kwam ook terecht bij Brits laboratorium",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1JaSUhKVEJVQWdjUklHeXBHY1lYZnM4OGEwc1d5cXNWeC1DYXZiVUlxWDFRSlg5RmpqT2dfTzNjZ2ZBOTE1WTYxRl9tZDMyQm5wVTBEelFJTHBoYzB0eUxZbjNZREhPcXlXd1RNOVVUY3h4TUY4NUJIaUQ4d0I5ZVM1dl9GWVRFM2xCaWRvMUpuQWM1N0ZqX25URQ?oc=5",
-   "source_name": "NU",
-   "source_url": "https://www.nu.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "antrax",
-    "bacterie"
-   ],
-   "published_utc": "2015-06-09T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "586a9d21928b2f55",
-   "title": "Miltvuurblunder blijkt groter dan gedacht",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0s2UUxkcE9XbTBucXplR0U1WDdiR3kySURrbVFIb3ZXcDRQTTBaQXRNN0hYRU9QWHAyZ0VZa1p4TDZPQW9KRXhtbXVsc2xTMEVNall3VVlIaDl0ckRPaUpmMGZDekp0Um1CemdXVGlodW1mbzZFdnd0dGtob3VZUHNDdlgwSEYz?oc=5",
-   "source_name": "NU",
-   "source_url": "https://www.nu.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "miltvuur"
-   ],
-   "published_utc": "2015-06-03T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "09ffd25cca626fe6",
-   "title": "Uitbraak mond-en-klauwzeer in Hongarije en Slovakije, regeringsbronnen beweren dat het om 'bioterrorisme' kan gaan",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Qc19fUndhbjB1eXRKVUtDSHdkeElXV1loWjdkSllETlVOWmV5SDNDb01OSDFwb3NxOHVfVFdXY3pIN3hTbFlUTDBoaEtkdUNMX2ZmT0NzcUpGMm02cVlsZ1dJZGM0QlhqT0E?oc=5",
-   "source_name": "VRT",
-   "source_url": "https://www.vrt.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "bioterrorisme",
-    "uitbraak"
-   ],
-   "published_utc": "2025-04-16T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "ea70458e2b1fa60b",
-   "title": "Overleven de vogelopvangcentra de vogelgriep? Centra worstelen met strenge regels over bioveiligheid",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOblpZdlNrSnhnSkM1QnpkTTlCRkFwM2VOb3lWS202R2VvMk1nblFVMnR0MncxQVFEdjAwbWVBZnJOZzVpUHlpZUhfbU14dFF3ZWNpRUNkX2FuUi1waklfenRNX2UwNldBeU9adk5nVzEyV3ZjSmJzMGxTN0hPUW96dzg4azhqa0pGTEV1MUd2WE5WUldUVnk3cEhSVkl1dVpnWlNxa1ZtVkJQUkNKdkFiSTBZX0c0RGtPMFdhNzdKMjE3S1BiMHFCZnVFU3VYVlZ2R3ZNSmY4bWpTLUpGRko1alpCcGg?oc=5",
-   "source_name": "De Standaard",
-   "source_url": "https://www.standaard.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "bioveiligheid"
-   ],
-   "published_utc": "2025-11-30T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "f409a46fc34545a6",
-   "title": "Bd sluipmoordenaar van de geelbuikvuurpad",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uNWtLM0VheE5BcFdKOHdzSC1HWDRZREVBVGRkVndPM0o5UUlDaW1ZVkhIaXc1bkZJRzE3WVlfTEV3SFJsd2hDTXRJZTBSUjVScjRjRVB3M2FJWkpaV1Rnbmpaa0RNZHY0Z1pXZ1Ztb3hYLXhxbkJVZA?oc=5",
-   "source_name": "Nature Today",
-   "source_url": "https://www.naturetoday.com",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2017-10-04T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "8dc49238bdc42e2d",
-   "title": "Koopt u beter geen makreel meer? ‘We zitten dicht tegen de grens van biologische veiligheid’",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmU5NVBsMnVsb1VQNEZmQndYbDJEN3dfUkpRM2xDcXJ4VnA3R3BtenYwNmRadUwtYnJnOElRNDROMnRBdUkzRV9jTE5VcUJGUDNBNDBhWnZYSGdkTzlPSEdiLWxXcHlXLV9pVTN4YWpNdElud3dha3Q4bXVVU194S2hONHRMcVFnbVZnajZIbGZjRTVtR1lSSDVScDlkZFE5dlpvTWJ2d2JzU0IzN3JqVXZHSzY5ekt3QzRwWWExSHgyVVU0U0VwdFJn?oc=5",
-   "source_name": "De Morgen",
-   "source_url": "https://www.demorgen.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2025-04-12T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "2145e08763164df9",
-   "title": "Ottolenghi’s eiersalade met bloemkool blijkt ook te kunnen worden ingezet als biologisch wapen",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNclVpRlA1cnZMQTJqencyLUZNWmJBX1lkNmRXdVRsczRGSjRmX1Q1WjJqdExUaUFGSnBsYi1iWDRKUXc1bncxcUhZeDBIM0RXX05nVXhCVUhydS1WODZHUmpCNXUzNzR1RGFCcWJFSTVJS2VrN0xsR3Zld1JpZ3Vxclc3aDRVZUIzS3BYUlEwYzIybXpVQVhOTG5sczRTd3JDeXpmNHNkS0VSc3lFWjhpLTNKUTRDQU5RU1pUSmtXeVZsamhtYXpMTktCdWI4eXBGZXNV?oc=5",
-   "source_name": "de Volkskrant",
-   "source_url": "https://www.volkskrant.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "biologisch wapen"
-   ],
-   "published_utc": "2022-08-16T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "8bacd71754662b78",
-   "title": "Preferal nieuw biologisch wapen tegen witte vlieg in aardbei",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkI2WjJmSlEwSGJtR213YnNubGR0UXc0bWtoZ29RSUdwMmZZNDJyeFptOUszdjlMUkNUUzFvNm9DbFhPTU9ORkVCdkpmWTI2N0pJcTl2WlN5dl8yaWFJTndVTjFEUW1RSDVkX0hNUW1LeW5fc1RmSl9pbm1aN0FKaWsyTl83UWNjY05BRG1zZHBraDROdHc5R1VqS0ctRnc4MmRsWE9DRDkyN3c?oc=5",
-   "source_name": "Groentennieuws",
-   "source_url": "https://www.groentennieuws.nl",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "biologisch wapen"
-   ],
-   "published_utc": "2020-04-02T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "7e74ab42d85a07df",
-   "title": "Nazi's wilden muggen inzetten als biologisch wapen",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHVfMHEybmo4Qlh0SHpMbGY4UDJDeGswV1h5WDd5elVSazhia2Y0bDBlTVZBMjFtQkdVN2g3RTZ1TVlFd0phcVZrN1NSUUZ1VWFPeE9zVC1KSThTYU1ndEJybzBvODJnc3ctZVh5b09UZEVZZE5NLThsMzdXOUtOc3ZJLWxDLWduSVFSc2hmVXlYZ19uc1RHaEZrSl9mZw?oc=5",
-   "source_name": "VRT",
-   "source_url": "https://www.vrt.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "biologisch wapen"
-   ],
-   "published_utc": "2014-02-15T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "77aba88ef40b0934",
-   "title": "‘Antrax-kraker’ Antonella Fioravanti wint Eos Pipet 2020",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV04xNmNxM1ppeEY1SEU4M2xnSXhxZ0lzT3NMSGw2R0tTaUcwZVdVQVRWLThjQkNCYlhndzJySkc2WW9aM3lJQUZLeG1jMTNQOGIxelJta2FhNi1sS3BqNmZPbnNTZElHcHNUVzlmTy1NZ2VJSE9uYjc1c2Y2RFBtdDFrM09tR2E5RU1hRndhbWV2UjIxajRvX0V3bU1Fd1pfMWxz?oc=5",
-   "source_name": "EOS Wetenschap",
-   "source_url": "https://www.eoswetenschap.eu",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "antrax"
-   ],
-   "published_utc": "2020-05-21T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "c45288626ac66a98",
-   "title": "VS onderzoeken gevaar dat coronavirus gebruikt wordt als biologisch wapen",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUNWb2RnMXBBOUF5M1Z4MzJUcjVRWHVWYVFhdGluaEFvQmlxaGlJU2ZpU01ZczVLQzZYTHpPcUdXaEg5TE96RDBJTDZId2ZGTWpOUE5uYjljczNDcENyalFMV19YcFprTW9EcmFudG81dnJudUJycEsxTWoxN3RZX0xfX21Lb3Z1alJSaDIxa3FlTEFFTjJ3VU1kb09xNnd3aXYyOG9PemZsVVdEM3FNVnEwVQ?oc=5",
-   "source_name": "HLN",
-   "source_url": "https://www.hln.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "biologisch wapen",
-    "virus"
-   ],
-   "published_utc": "2020-04-24T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "5c91c530c7a5275e",
-   "title": "Coronavaccin zal niet verplicht zijn, maar welke vaccins zijn dat wél in België?",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUh3LTlvcXlpazlIX05IbkhfZzN1NnFURk83NF9BZ3V0b21Uc0FNQTdJb2hxaTZPZ1gxQm9ZakVHSGJmZmp6NjVEZGFZNFE4OWNDQ0NuSVpIRnFTeUtsR0gzRnJvRHJVU3VBLU5BZnZkVGRmeW1wMHNsTnprUnZ6M2p0MWRPbUhvX3RDZEVIZTZhSGtJSWJTQVI1WHVfYjBiTHR1NzRLSQ?oc=5",
-   "source_name": "VRT",
-   "source_url": "https://www.vrt.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2020-11-17T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "c611dba43b7ea281",
-   "title": "Opmars van Mycoplasma pneumoniae in België: hoe gevaarlijk is deze ziekteverwekker écht?",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcDlSNlhkX3NwcWNsekFIRWtuOTBUX2lfTTZNRTlBR0lUb1VEUGZpZXNyQ1JhV1AydUZkLXc1NDIwQkEySmliR2Q4VXZKb18zZWxjc216MWNXcnE3Uk56aEpIR3Q5bVB0bGYxTHlXRW9aRm9Idl9FSGxrdmg0WEFJWkJISUJCUmxRRDFVSFNmLVQ0Y2xDOEZ3VUVNRlpCdDR6eWx0YmV0b0tkTXdmWlBYWkZWN3MxYk04Q3IwaEM2aTlBeEFzdk11aHptUmV3N2s?oc=5",
-   "source_name": "HLN",
-   "source_url": "https://www.hln.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ziekteverwekker"
-   ],
-   "published_utc": "2023-12-20T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "6228fb4925e6ceac",
-   "title": "Veehouder Geert Demasure: ‘Maatregelen bioveiligheid centraal in bedrijfsvoering’",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVnRXMXhySGM5YS03VlNLV054eFNxVzR3b0VrMnNyOTlGZ3NUcjc2bVV2RE1GTG9BRmRpNzY2b3lmVGNvTVNzRWltQlctTVEyeTcydjEtRzhJd09rdWh6WW02QzFFaEhtY1M4aEozcHN5VEU4MldYU011cmtjeFJhb1RwUmN4aF9ONmY0U2V1TmM0aXZ4dDBSTnA1RTM2UHZhRWpIQ3paZlQ2S2hjeEJaNEdsTXo0dUZhUi1mQmlsdHJYTnBOelFn?oc=5",
-   "source_name": "Landbouwleven",
-   "source_url": "https://www.landbouwleven.be",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "bioveiligheid"
-   ],
-   "published_utc": "2020-02-11T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "5375a7047e35aeb8",
-   "title": "Miltvuur is gevaarlijk, hoe kunnen we het voorkomen?",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55LUZFSFZPMGJtSm1HYkhzZXVYRmNsOEY0bnpRaDRMdmdtVS1sRHlFSS1QTjZIQ1BQVmhvU3A4QWRQX01wWVFoVzl1U0xfeUFmZHNJcWJCYTdqU2VROTNMdC1UZ1RNakI2bXBBVnBna3d6N1U?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "nl",
-   "lang_name": "Dutch",
-   "lang_native": "Nederlands",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "miltvuur"
-   ],
-   "published_utc": "2023-06-12T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
-  },
-  {
-   "id": "1e03e8f1f7b36972",
-   "title": "قیمت انواع دستگاه ماینر امروز + جدول",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPMXJXa3Atd01nOTROdHJGWjExWld3elktZThJbnFhazhIYVpVWXg0aFVHMy1UY2pTZ09nUmtVaURoQU9HUi10RDNmRExmcHg0UlUyZDRuNE82RHJuclhDTzZzbFBqUHlhZmFNRjE2dVgyUXQ2bmllZk1vS2RuODVGVllLbUp2c1pQcTVCeGtDbnY0WUcxZEtOR05UMWxJakhDYnRWc005c1FqVy1rbm1EU2FFdDdrUVdSVmZaWGtjUGVxcHRpZldkNUhLZWZNbFY1bi1QMzV4dTNtR21STml2MFdxZ3hrMGswWUp2MFpyV1dHNDBYNTl5Y004ZFlVYmVSY05qT1UwMWpMdlc5bDRYcUMwT0VIaWhCaE1Xa1FKUnBZYkVjSUp3cVhwSHBZRm5JT0VkM0lPbjRVZHlxOVc3anRuc2hCY0NQR2c?oc=5",
-   "source_name": "اقتصاد آنلاین",
-   "source_url": "https://www.eghtesadonline.com",
-   "lang": "fa",
-   "lang_name": "Persian",
-   "lang_native": "فارسی",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-04-02T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-11-24T00:03:12Z"
+   "first_seen_utc": "2026-11-25T08:50:10Z"
   }
  ]
 }
