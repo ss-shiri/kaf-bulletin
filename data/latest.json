@@ -1,26 +1,1448 @@
 {
- "generated_utc": "2026-12-22T14:20:24Z",
+ "generated_utc": "2026-12-22T23:18:12Z",
  "window_days": 10,
  "total": 1200,
  "per_language_quota": 109,
  "by_language": {
-  "en": 192,
-  "fr": 160,
-  "es": 139,
+  "en": 199,
+  "fr": 170,
+  "es": 114,
   "ar": 109,
   "ru": 109,
   "zh": 109,
-  "de": 108,
+  "de": 109,
+  "ja": 92,
+  "ko": 109,
   "he": 28,
-  "nl": 52,
-  "ja": 85,
-  "ko": 109
+  "nl": 52
  },
  "by_domain": {
-  "chemical": 359,
-  "biological": 845
+  "chemical": 371,
+  "biological": 832
  },
  "items": [
+  {
+   "id": "0bad1d7cd3b1fee4",
+   "title": "1 taken to hospital after gas leak in Anthony, Texas",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkU5YTdTM3lRYURRTHYwRU5JcGxZY19rbl9wMUZlcVRSczlqRmtsdDlhQl8wYUdyYTBaa19vbk1ZZFM2eng3eGZnUUpEMjlOT2dOY0xJMGQ4cHB6S0VvdXFab090WmV5eHZCZ1NScTNnMlV2UndudGFlSkhMalE3NVpJV2hXS0hqV1HSAY8BQVVfeXFMUHBwMEI5cEhPOFJ6a1V5aWE1TzN0YTg2UE1ORWVyc3BNVkNySlR0MWJlak9fQUlLTHZYV3BnNmFBTTJYTkg4TXFKNkZISzRMV1NrUlFORlZuX0VwN0I2SzdOSmJvalpkcnFBVjZkYVVyaDlESFZIYWFEUVR0VzBKWjJxRU5GSXB5T05FOUN0UTQ?oc=5",
+   "source_name": "KTSM 9 News",
+   "source_url": "https://www.ktsm.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T18:51:40Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "2ad5f6836c68a868",
+   "title": "Chlorine gas leak hospitalizes City of Anthony, Texas, employee",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEZwd21MMy1Xa3RPLU8ycF9uZkhfbHU0NnlMWF9CZ0EzOHczRmI4cVNaVG9FeTRXV2ZlNmxlTHZqVHNfVVFnanVkNWJDUTd0ZllmUWZzQUJwUktVdzZONlotdlExZEREU3ZrN3Bhb1RMOU5MQVBtbEVFMmM5Ry0tbGJVNW42VENkWVVIMTRlWXhEM3M?oc=5",
+   "source_name": "KVIA",
+   "source_url": "https://kvia.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "chlorine gas"
+   ],
+   "published_utc": "2026-12-22T19:46:20Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "abd0bb03fd539e73",
+   "title": "Mud, Mustard Gas, and a Massive Monster: ‘WORM’ Unleashes WWI Horror This January",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0gxWV9CeXlmc0k4TmM3RXhMTUlRejNNc3dJVTYtdHRoNzVOYnRWTHlhUjZITFN3emZKQzNSNFpFdE1xaVFuaU92Tnk3djNlLWI1ME9oZjNiWUlBOC1RYVpkSGVTaDVWRlFPT0YwUkFuTWxURkFPR090Q0R4b2ZqeWtsZjBQQkl0eE5fQzZFRGVES3JsYVpFTm9uY1FlVWhFNGpMd1VvNV9WNFFabE8wMw?oc=5",
+   "source_name": "Horror Fuel",
+   "source_url": "https://horrorfuel.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "mustard gas"
+   ],
+   "published_utc": "2026-12-22T22:36:59Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "6f95d80a0b4dfa1a",
+   "title": "Bengal: Four workers killed In Toxic Gas Leak At Steel Plant In Durgapur",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWJWdUEya1RfQVg1U3pmSC1NOXR0bGhRcXZRVzR3REl2T0s5OGRPUHI5eVIwVGptSEg4REE3YXlOOHhoS2Z5a2FvbVZ1ZUhHd0R5d3RXYkNLZUd0TkxZLUxCS2dnNnRlRnBLNHBQRDl2V1pTYk1MTV9JaE1zcGxrTzJhMVI3VFltcXZYMTZtR19zaUVFdFkyUWh5MFItZjI3dWNQQU12a2FlQ2pLNVYyOGM5enBCQ0V4N2JITlZR0gHDAUFVX3lxTE1GLVlMTnBOVkRoY3N5LUpabXhLQWwtdG45cklrTHlaTHVVcjNKQldVZk53WW5sY3RMR2E5cFU4Z0JYYWtwNm12OTlQd2FVeDljejNfZ3NZNTVoSXh4T3F0VTZkQ3I3NTEwc1VLczhGTUhaeEZfVmQ0QXZUR3ZDUXVxdUNEeDBlWWNkNHhhMnJKSmxoY1VzX2YtZDVpUzdYTUkxSHRkQWRfUDc1QUlQWE00VVAyWnc5VV80TXVXMVd4MXBaWQ?oc=5",
+   "source_name": "ETV Bharat",
+   "source_url": "https://www.etvbharat.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "toxic gas"
+   ],
+   "published_utc": "2026-12-22T19:25:39Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "574f7f1cd5c14234",
+   "title": "Four workers die in toxic gas leak at Durgapur steel plant",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fTlhuNWZJX1p1TTcydXMxZEhxLVBoYnAxdVI1cmwxWUY2dGRQZF9Sd3Y0ckd0SHdwWUVUdG93LU9ZUWRYa2haNnFvU0lkUGFmM09zV2lPVHN1Xzg1Q0JTMkNiNmNuZTA?oc=5",
+   "source_name": "Telangana Today",
+   "source_url": "https://telanganatoday.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "toxic gas"
+   ],
+   "published_utc": "2026-12-22T19:13:48Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "341d8450a5613cab",
+   "title": "International Day of Epidemic Preparedness 2026",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNXZyaEhjZkVuRG5aSjhjQUJxRHRVdk92SDdZZWFzTmZib29iWHJVMUV4SlVaQVRYeVFHTVEydUEyLXZXV2F1dmVCM3lmSXI3eHZkQnVFTkd2Y3lkN0ZYYmJfa0wxenRSNzhxTE5ycEFxV0NyTDAxRkhkRzNCYXNyRTBCQ0xndkdEYlNKbHp6X0xmUEZKX1pWVFBvNUo5dU5pLTlkUUhBMk4xQW1nbXVRUVNXRWo3RmdBYXM4?oc=5",
+   "source_name": "World Health Organization (WHO)",
+   "source_url": "https://www.who.int",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-12-22T14:41:38Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "2b2d491846e4f13f",
+   "title": "Officials in Kenya warn against meat from animals found dead after hippo meat kills 5",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnlCdU10V0ZJN3V3M05kVHhGbmNRVHFHdVZTYTNvNk13UzV3R0hfOG8yUGVBRW1SaDdmN0dJSTUxOFRvYmNiTkNQbmtJWm9SODhiRmVwaVVNWGxFbGVIckZueW8zY19fd0NSQzZ6elVIYmxlUVlqRXFtWEN1bkJTYldLbjhiUWM?oc=5",
+   "source_name": "The Cool Down",
+   "source_url": "https://www.thecooldown.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T23:11:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "b1fd9b030248f0a0",
+   "title": "Epidémie de rougeole : 73 personnes en quarantaine en Suisse, des cas contacts en France et Allemagne",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZU1ISHB3bVJhRDhCYzVnb1l3WW12Mk53VVY5eDFNaGRCRkRfVVZqaDJDdnZtYnN5UkJKaUNWSndwZlV5am1NY2tRemt3VDNkWnIzVGhuU20yNjZscGxKTVRWakZUOWJNaTBWUWdmYkt4dlcyS2VaV1JfN0djLWFyeXQ2THJTY0hDdlhLbjJ6bGk1ZGJIVjVFdHd5WG9zTGpsTzRhalpCMlozUi1rUTZ6NEVWRXZBaTdfUjd0dFNpN3RoVkJDUE4ycGh1NkJmTE5HSjY5NmQtaUlZdlJtWVhxMFBkMG1CU0NkM2dqZVVoY0F4MWlBU3M1dlBwVndxYnhxTjdaMUxR?oc=5",
+   "source_name": "Libération",
+   "source_url": "https://www.liberation.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "quarantaine"
+   ],
+   "published_utc": "2026-12-22T17:38:01Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "8ba234c260346205",
+   "title": "En pleine épidémie de grippe et de Covid, le gouvernement propose un dégel de 160 millions d'euros pour soulager les finances des hopitaux",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOa3VCVnJEb3VXdDRSdEFKYTFwRk04aXJYb3gwOEZGN3N5NHdIdENEZzdBa1JiZGJZWlpNelV4cFdKbk54bXRQQ3VOMEtxT3cxczFXSDROUS00YXN5cXhoLWY2c3UwU1NZZ2taS2loUEpsRlBleTNSZGRMbGttN1JBX2IzOVR1cWJmOFE3NEdqM0RIUlFUbmJpeGRiYmYwOE0wVEluSnJTWUxjUzVsOUtkeVBXRWFqNjl6Q0NhbDdsaDNEcTdfOTRBMDBUN1dvSXI4MXVDd1dJWDZpR191TjNPNEdGLW9sb3lzdkxwd0xVaWpNeUdTYlFvbU10TlBHMWNNTThjVmduM1lfTXhyZHl4RTRHZmlLSGh4SWdFbXNBYmVYOThGczBZX3JQNUtBZw?oc=5",
+   "source_name": "BFM",
+   "source_url": "https://www.bfmtv.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-22T15:48:56Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "da8430f358d7e43e",
+   "title": "Épidémie de rougeole : 73 personnes placées en quarantaine en Suisse, des cas contacts recensés en France et en Allemagne",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZWRqZkdYUDl0ZUgwS25TRjhHaS03UndhZDBNMWtISHFaOWloR2VwRGZtVEtIaDVvajMtazBrVDdibHducFF1YUo2XzI5TTBNcnoxb3MyY1B2cllJb2tkOXFuakpQQ01rUVJobkFvTjBURnJZTTltSUhTd29Jd1BQMS13WUhpMldDOTd5bmJkbDNJZHVHTklwYUtoYlkycUgyNDhLWHRKSGpfVGhYa2llT3lWU2t2ZXlXOUdXWVBncGgwUXhjZzNzQnA3YjNGRTdfU3R0RjNBT0ZjUEFCUlpLbnF3MHVUTFB2WTBKb0lXMWs4WjZ0TEtPVg?oc=5",
+   "source_name": "Le Figaro",
+   "source_url": "https://www.lefigaro.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie",
+    "quarantaine"
+   ],
+   "published_utc": "2026-12-22T17:38:56Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "dc75c8075f2d3c49",
+   "title": "Triple épidémie avant Noël: l'urgentiste Mathias Wargon plaide pour l'obligation vaccinale contre la grippe pour les plus de 65 ans",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOY2pPR1U3ZDdfanpsbjE1N1lYV3kyekFpWFNXSWQtR2ozWjJsR0RNTVhOYXlydHJqVy1ONWFwLXFZZ2ExaUFBS2l5Z2Q2QjhwYU1xbHR4ZjAtbkVub1h5bHNvSFl5MzBydVVkbDY0clRhaURfSE5Qd2VUQU9MaDJxaHFSakY2MnlFZnVsOUdvbDF5dWw0OGx0SjhVYTFkQVpGMjRfZC1aTTVUSVBCcHhCeExfRnQwWXBDRHZhWW52NUpOa29CbUNiMmU1U21NNkRzQXBUTGpTdkFUZ2Jhd0dhZkZ0VHJtRVF0eUhhQ0lVaFp1R3EtMVNqa0JPaWwwQTN6LTlZTjBsazFSRjhSMlYwR1N0R2ptT3pLeXctSHZYTjVNQ3ppc3FWdC1EU2FlQ3c?oc=5",
+   "source_name": "RMC",
+   "source_url": "https://rmc.bfmtv.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-22T10:58:02Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "55b53597423c2e2b",
+   "title": "Face à l'épidémie d'infections respiratoires, le CHU de Besançon « a pris des dispositions pour gérer la situation »",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPLUpJRWYteGpBbjJHeUVjZ24waFB3d3lJMXpIZmUyNTVKVkQ2WXhjTHY4UTlfU0QzYUZCWVZvLW9GSFg1OV9adTRqX0k5enJvY1FDQk5XcHZCREJTYWdOejJqLTJxcjU2XzlLZ2V3b0NMdEtyeVI2cC1hTW5xY1RocC1KNktLc1hLM3pXcVk0dU9rRm16SUJZS3drX005NFZmS05YcmoyVjlHOXJSRTJJdExGNkhfWWwwMlVNUHV3RkowaWJweWFoeDhGRndtbHVrLVhSWnJQQUpFZ3RSclo3OVdIWGpqMGZhc3pVWVNEYkZkUjh6azVNZThIaHU?oc=5",
+   "source_name": "L'Est Républicain",
+   "source_url": "https://www.estrepublicain.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-22T18:45:43Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "f3e86988e8422447",
+   "title": "Épidémie de grippe : dans les Landes, médecins et pharmaciens appellent toujours à faire vacciner",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONDFzeTVPMllIaXdzbEdCSk1wSE1YcmtZckEtM0NCSzcxYXhvZHpLdE4zZmtuTTI0UW5TN2ZiRGN4NHIxUUN4YTg1WUY0RnYzaXhNZnU2VmpIRHY2RF9aVy1UNVU5MmF1WnRGWURUZVlURVU0allLaDZQUHpycUhLc3FNMnBsajhrdTFDVVRURHRzNDdVV2VJUEQ0Q0VseDRBNkh2LTJ4OVNCajNGSHRNOGZ3cExCNEVLZ1BqSEdxa1VabHc2c2NsVnFtb2ZmNEt3MGxkVmlhNjFvQQ?oc=5",
+   "source_name": "ici.fr",
+   "source_url": "https://www.ici.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-21T13:01:46Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "e2e8ef851200243e",
+   "title": "Le nombre de cas de rougeole à New York dépasse les 500 alors que l'épidémie prend de l'ampleur",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oRlVpclVPNjhQMks5bkFxRXNneDRfaUFYZHhfUFREcEFqMjg4RHFJQ2tablJJSllYUFdXYVpTWFhrU056SEF6cGE1dnVzeUpRNHhBaUpIaWtZQVYwckpVTU1WTTFxUXJ4SEhYS3VGM3R6a2hkMVdF?oc=5",
+   "source_name": "TradingView",
+   "source_url": "https://fr.tradingview.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-22T17:32:37Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "81028ac0fe4771e1",
+   "title": "Santé - Le risque d'une triple épidémie de plus en plus redoutée en cette période de fêtes de fin d'année: Grippe, Covid, bronchiolite...",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPM2l4ZHo5a3VxUTNuVzV3ZlI4TjIwcFV4c1dXdmNROUF0ZDFaQVRsSmNGOHVWR3h6LU1YbFFoQzBQb09zQ29KZENGVTZhVXg4QWxrM05WSklrTU1VWExVUXA4bVNrYmhUSzM1WHo5UzZJM1BPeko0TUtsazVJaGxCdVVGWUpSZjVOYWYtTzNjYmhEd0t4Z3JqWlRtblFpYmxRU2dvdDFjeWdTaXVMSUpFSi00V2lmb0FOakFkTWJNUVdWT3RWRUJTNWtiX3JEZzRjMmJ2VEp6VDVBdlBZSGlmWVpDWGFmMXIyS05CbnFVOHVsQU4yNDR4cXlNYTNpel82dmRJYUFMUXR4Q25xR1RGMw?oc=5",
+   "source_name": "Jean-Marc Morandini",
+   "source_url": "https://www.jeanmarcmorandini.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-22T14:01:16Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "77229cea8f3f5ec7",
+   "title": "Isère. Épidémies : avant les fêtes, la fréquentation des services d’urgences déjà en hausse",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQUtpRkZWRjJrMThKSFFMTTI4cmlsMUdoSlJSdVpsdkVzMnMwQzNObFNmcGVDS282WDQ4ZF9obV9HUl9DWmc3QWd3b1J5VVA5c0FmOFVJVU5ZOVEyeEJxSlc1elgzbjJEWS1YclZFbWFpbUYyY0JyVkNhaWVFeEZTdUZsQzBKa0ktemZDbFdCZDMydVN0b1FDVm5hc2RBbEFlSm1iMUVVSnNyckpka1k0OUU1UGhxLVlQbkthV3IzM0pfV1E?oc=5",
+   "source_name": "Le Dauphiné Libéré",
+   "source_url": "https://www.ledauphine.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-22T16:49:58Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "828affb97439f9cc",
+   "title": "\"Chaque hiver, nous déclenchons le plan blanc\" : en Eure-et-Loir, les soignants anticipent l’épidémie de grippe",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTU1IMUxPNEVocDlhSF9jYUp1cC1vSURFQ3VZRGROR2g2bG9XNkhCcjBTZDBkZzZUQ1hKQXVyaW9HQ0pKeldxR0o4aWxaOG8xM3plYTlaZ2JjZWJjS1dKN0pUbDg4ZnVreGE2Y25ZNUdVWmFWa0FWbkJFWHZBUWlTQWt3SGlIUXN2ZWdVR3d2bzkxVFMzS1hPaC1YVGlVcU54a05qQnFnMWJtOWt0bExtRFNmT0l3YUZzX3pvUjNGaEhpZFgtUjFlSHJCQTlRUU1sZ2dRY2diT0wxSGVCZExlNEVRcW9sN1BxQjRnT3BRNDBPU2o5bE5IYW12Zm9VeTFGY2c?oc=5",
+   "source_name": "L’Écho Républicain",
+   "source_url": "https://www.lechorepublicain.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-22T14:20:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "0cd4f67a4c8fd3a3",
+   "title": "Fuga de gas cloro en Anthony deja a trabajador hospitalizado",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOakw4c0tNSHlxWmF4LVJBRzZHRnNPcFhWcUh2bHdweXlUSEtuZ0k2R0R2VXFwNHAyUlZpUkhCZzgwZzd5blRpZzNuZEhoYXlDbHdnQ1hfRkNvV0g4QzU5NmtPWjdxVUNEMXBpeXF1NFNKMXo5RjUyZlQ5ZDlTZFJ1QUNyS3h1Rk13dU9sSFlSdkRxUDhZZm5FNW1tSUxXdEUxdFJDV0F3YkYxVWMwS1B4WXNsVmFhc1Ytc3fSAcIBQVVfeXFMTjdaQi0tV0x6LUhhM09WenJOV3ZYeUFWNzlfNlBxRVdNZnR3ck5PeHR0MXA3Q09CRzlzZ19MbXhadDVpVGZfVHJGcFVTeFZUNkNCUi1tSVN1SEtZZWd3VUJOamJCbndHSHEycXRQUHVKSUNxeTZPT1M0ZlVjQVhkTW9ubWxGV2tKdThudGMtMVFTWk9qOXpvT3g5Mzd6eWUtZl9UTWlZcU53b2NnUmpiN0VpSDlsTEF2UWZQTTRTc21CaHc?oc=5",
+   "source_name": "Telemundo El Paso",
+   "source_url": "https://www.telemundo48elpaso.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "gas cloro"
+   ],
+   "published_utc": "2026-12-22T21:37:54Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "123188b1c3bace5f",
+   "title": "Hospitalizan a empleado municipal tras fuga de gas cloro en Anthony",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkV4NzNrblVNc1poMC05UVk5WEc4ejNER2NhZGJ2RkFtMXgyZWNqWmEyaG5leWRxY05qTXJrOEY0ZkJuUldZbmlTUlYxMzdTaEpoOUxaZnBhVVEyNHJLV2pPMVF1SzFEbDhvYkloX3BRZEh5czh2SFRxTlo1bDc4SmJLMHBxYktwcDd4Zm1WY2dsMUlfWVQ5V01TVjBYWEtLRmxHVmhpekxNWkFfcmVMZmJNS1VFX3hPLVHSAb8BQVVfeXFMTUVCWHlzM2ZsV2dfbEpfemxlcUZwckdRZXhhVkhDNkNremxyZTV2Y1pMOVRqbGJhTmUtOUZHcWUzM3NRQnAtNFRtZXpVYUlfTEFxazBmcGxnaF9MNElSMm9HRTBoMkc0cGFnQ0MzUFBscjVKS0pKRTdVUWpZeXFKbTFfckR3d211YXdRQmtxU0hSc21DR2g3SkpNQ244emtQbWwxWld5Zzc0aWF0M0kxMWFxNldwd21LNEl3THRheXM?oc=5",
+   "source_name": "El Diario",
+   "source_url": "https://diario.mx",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "gas cloro"
+   ],
+   "published_utc": "2026-12-22T20:24:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "96cf89d82a302746",
+   "title": "Fuga química de tanque de productos químicos en Ohio está siendo atendida y no se prevé una explosión, dicen autoridades",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb0ZqUHQ4dTVNUEhfWXQyYjQtT2hLOUFxUWFLeFJfN3ltajltazY0SmlXazVfMzNWZVRBWmlOeWZkaUp0TVJkZGhYdjFWT2kwVVdHTHRRVkhZWDVydzVTbUxyUzZFUDAyLTlSOFU5LWJiOXJCd3V6dFNFTnBKcENrSjdqNlNLYjBDLWc?oc=5",
+   "source_name": "CNN",
+   "source_url": "https://cnnespanol.cnn.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "fuga química"
+   ],
+   "published_utc": "2026-10-21T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "26a2a4d5c2cbb573",
+   "title": "La epidemia gripal irrumpe en la Región de Murcia a las puertas de Navidad",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVh5UjBPQ0g3a19SazFRby1GUUFjMUFudFNTSzhGUkFOaWlYNkY5d3plU2o5RnlQVDY0YjlOQnJ2aHlFYTlsYkVEc0tscU1GLTJPZzYzMWgxZmJmcWZocFVoTlZUbUl0R0hfb0V2OUFzQWNyeGJpVWNQQlVkRGMzbmJWbzh6TDNqdFlyLXlwX01ONnF1YzNmMXBzanhCUUZpeDAwdUVTdzlVdUnSAbABQVVfeXFMTzlNMU9IQ01GSHFjaUhfMGU4ZlZfSkNvdl9rYkZKemxwRV9SRnZRV3JpRFlQd2w4THlYNm5pT3pnOUxHZndBbUxDQTgtNklGNThIQlBhNlhSbTJFT2VxZkNQcHpxckhDcy1lV0NSbmF0RUEweWNVWXZfUzljMHlxbTNnYXZzamw3aF9aaEs2eWtQTDlmXzFQVS1zVlh4Nk05ck8yNWxGTjdfT1FTV1YxQ1k?oc=5",
+   "source_name": "La Verdad",
+   "source_url": "https://www.laverdad.es",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-22T15:52:26Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "e017942f679fbffa",
+   "title": "Música para endulzar el turrón y una epidemia de baile",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTBWdGExNFJtd0VSdFp3QUZlQ1Q4YnRqLXc2RWhvQ3VtaEpGRUt6LWtvLVBZOWJjQXd5eW1TMU9WaWVwUFZoNmZ5N1VIQm9BOUFKZTBoTE55bjUzOTREWms4TVF3TnRYaDYwVEtCeV9ieE5UbUF1MWtyQmpOdUhqa2Z2ZmI0UG0wREVIck9Bdw?oc=5",
+   "source_name": "RTVE.es",
+   "source_url": "https://www.rtve.es",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-22T14:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "fcd413f7e5c97159",
+   "title": "Gripe aviar en Cantabria: confirmado un caso de H5N1 en Santoña",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OUTVPVzJoa01jYzl4eTlMdkRaNVVPQnFVOWF2M0kxcEJSYy16Uzk3eFkyWV9uRzFhaGRGcTk3S1BSQmlUYUpMVTZhdXVTN25UbzI3LXVHamFPblJpWGVVS2RqZmtxMzZKUzFIUDJmUV9KS3NoWC1xWDk3akJ6dw?oc=5",
+   "source_name": "Agronews Castilla y León",
+   "source_url": "https://www.agronewscastillayleon.com",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T17:00:04Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "953701ddfd87c3f1",
+   "title": "Daniel Barrientos sobre el avance del narcotráfico: “Es una epidemia”",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmdOVHdQLWZMNFNjQi1xM2x0Yl85MGpJbmhQbmlESDBrLUN3a1dKVWZZVjhZY2dDbzhtNndNVkFEU0ZLU2lXSm4xbGN5YjJVVTZad1htNjhoODVRSDdEemNiZnJIRVlHLUhMSXZzbG9NLUYtNnR5VjNELWE1aHVNbDAwaUQ5WTFKQTU4R2t5R3lPbHM4dTZPOUVBMml3eUctajBHS3g3YzFFTndp?oc=5",
+   "source_name": "Tiempo Sur",
+   "source_url": "https://www.tiemposur.com.ar",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-22T19:42:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "ac37343146b9970d",
+   "title": "En la frontera de la bioseguridad, aumentan tanto los riesgos como la resiliencia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOUxudHJZLW5ZMDlpUTJVaDVOaVVnWkFrWlZLTENBcF9ranpKaHdIazNHSnlFeWVYSEtSd2RfSm1kRmRlVkloQ0tMQ0l3TU9uOUVfdktZdExQczlfTloxeklsbmlhcXJTVXdqanEzOVltcldPX0JpLXlOYmJwN0lCT21DS1ZVOWxNTkJXb2FEZmhtdXJ0T2JNUjlDNFBKOWJRYlpzTWZqYU5rS3R4aFE4ZlhhVGxGOGM?oc=5",
+   "source_name": "World Economic Forum",
+   "source_url": "https://es.weforum.org",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "bioseguridad"
+   ],
+   "published_utc": "2026-09-22T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "62837c3b69be5aed",
+   "title": "Piura sin agua potable: familias hacen colas en cisternas en plena epidemia de dengue",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkZ6V0NuaGJHMjlRRm1rZXQxYjhyQlBvbVl1cm05VWlEeUEtTTNuT3Y2cVdkRWllcTBMSi1ILW95TmZWeDR1Z1NqZDZnczVwc1k0dnRDZjkwRjdhbDZtZUkyZkdmLWR6ZmlJS1hTSk9CREJFaGlfN29zM3A0X2E3Ug?oc=5",
+   "source_name": "La Lupa",
+   "source_url": "https://lalupa.pe",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemia"
+   ],
+   "published_utc": "2026-12-22T18:03:52Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "e2d2ca2cb0ed06cb",
+   "title": "\"أكسيوس\": عالم إيراني اغتيل في طهران كان يقود مشروع الأسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12R0J6eUJFWlZIdllQeTBiWHYtNFdjUGEtdFloYklEOWlMMTlxWERMX2lxdEdsTXkyS1JNNkRBRjdqckNLc3dkNTNzb3hOcFFQTmFfZEZR?oc=5",
+   "source_name": "بوابة الأهرام",
+   "source_url": "https://gate.ahram.org.eg",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-12-22T19:17:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "6d1cd75c72a14bc7",
+   "title": "تقرير: اغتيال عالم إيراني كان يقود مشروع الأسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOMHJfNWxJS3VhQlJDajBveHNsSXEzOGd0ZmNLMmN5ZjBpMTBWWEVTM3ZuMnlPM2tPZ2Nqc0o0a2toTUhHcmZLV3FNZ25fUXZnOGxZSDJBd21ZeFVDWTk2Y1ZmeG1aRWk4VUdyZkVNa19TWm1VenhwX0xuMENRTF83WHROSEZYUXBjQmM1WE85QzE3SHZRdmxTVk1HVzl1MkJBV09LdzVqR3VraFcyMm83c0xLeS1vTnZGWlRJOHU5N0tzU2xmTldBUUVQWEQxdUxLQzUzVFZHYlVwX2RqUFBZdktKbXcwYXM2QXpqeWFjVmNRcVV2R2Rvam9DTkxENHNlT2FKRE11clRqSjAtVU92MnQ2djZPUnZURGIzTWgyV0NpVWc3UUhiYkdEeWVNaWFQc0Q0UUVQQTBQZDBYd0hDN1Jfd2h6NDVGQmR5NThwbGJjRDJ2d0ZFTlU4aTljaFUzTERIRVVHRExzekZtWm84T0VmVDgyVVg0UDZ0SGJpMjA0aGhhLVpPdTZrM01RTUlxNUdwMlF3M05EeWZKbVJsS19vNEdKSnFUc0JfN0FPVHFfbS12cEVZeUJPdnNITW9NUENvMllwVFpndmpST3RRanczcjByUHdGeUJmVEUzTXRGbmc?oc=5",
+   "source_name": "الشرق الأوسط",
+   "source_url": "https://aawsat.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-12-22T15:58:47Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "b70ea0cff7e5914b",
+   "title": "أكسيوس: العالم الإيراني الذي اغتيل كان يقود مشروع طهران لتطوير الأسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45MjB5REthR01XRktCSnFTOC1NWDNULVlFZUtfRHFLTnBBVGJuUVYySVZZNzk0M29KbENVakptcG93Mkw4N0dYa1hidmxYSFVT?oc=5",
+   "source_name": "شبكة يافا الإخبارية",
+   "source_url": "https://yaffaps.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-12-22T10:06:50Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "21cfbd048742081b",
+   "title": "الخبير المغتال... هل قاد برنامج إيران للأسلحة الكيميائية؟",
+   "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQUEtiaEpiY1dhNkczUkJkY0NqUTNSSHlhQ05EM09iY0d3dXRNcVpWbTk2Ulc0OFhSUElvLVFzazlwN3lYM3duZ09POXQwb003MlVxQ0pCb2ZJTXVuUXhKSS1iUzB2STZ5UWlXa0I4ckpjUnd6T1VDY2FoN2lMV2J0S2JhRHlZUXh5dHlxYkY4S2xJaXNtTlNJb25pS2F2RGF0TFpsbzRhMmdNMV9PQzFKQUFCUVVDUDZkRWhGU0tJa1BrSk1jZ2YxbTFRa3ZPemhEWXZGRmdTV1dnQzltRTBFd0pyRGlEQTZpN25vak53Zms5aGpEajlqT1FlY094Q1M3NExVQXFQcm1NemFpOWx5NkZORDhFUDZhd1lPNlVoYTFPYWQyOS16ZEh1M0dhNmotbGM1NG9FRVhLS2ZZdXZkVjVNclk3WFVON2x2T1ExdzdxUk5PWW5CQWc3RmxNQ19kcFY0ME1vek5kWmZrUVZOaDQ1NXBmRTkwOVlDRm5jQndTellFNDJZZkw3QjVwdktUWk51LXEtTnVxOXVjX3NpdjNPVmxHRnZ6eEVjYWxsSk0zZ05obmwxZy1CbVdZN2s4RUFXdm9qR0NKSWJOaGoyUFV3OHNGMzBGaFh5TVlOR0t4bUZxMGRnWVRfOUNIYUxzNWdsVTRHOXRuRkdaMmVfZjFjZnZ5OGRFNUxlNWpNMW1kTEZqcTI0N05RQmo?oc=5",
+   "source_name": "الشرق الأوسط",
+   "source_url": "https://aawsat.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T20:58:05Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "c5154cebbf61579d",
+   "title": "«أكسيوس»: اغتيال عالم إيراني غربي طهرانقاد مشروعًا للأسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyZGNQY0tGX3VyUkd3S0VWZldPd25Kc3pMSXI5bkN5aUljNUJPZUZtTjZBWnZvUF9rNGZQb2JsTGFBSTg0OFpnXzJtVFQ?oc=5",
+   "source_name": "البوابة نيوز",
+   "source_url": "https://www.albawabhnews.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T19:46:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "2061a930069ea44c",
+   "title": "أكسيوس: اغتيال عالم إيراني قاد برنامجا للأسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUGNER0Nhc3E0MVNBTDkxV3VpamxnTm5yUEhkUjRlYTlOUjZncGo0NWppRmk4dGd1UnlETWc0WWpmVFoyM1RtMS1qcjFxUzZYZm9QMg?oc=5",
+   "source_name": "وكالة وطن للأنباء",
+   "source_url": "https://www.wattan.net",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T05:06:28Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "6dfbe2d5647632fd",
+   "title": "اغتيال عالم إيراني كان يقود برنامج الأسلحة الكيميائية...",
+   "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxOTWx6TUUxTV9sa05icnhJNW5JenQ3aHF2QmFkclh1NHB1VVBTdmJIckpRZEtJd1VUZ24tenp3WU5UdnhFdkVuaUZRblgzY3F5UVZDeWwzcUVSd012S3JfVWZWb0Yza2JoN01xRGtDOTBxNk4wRlFtN0w2UzVZTFNJR2hTNm1XYms2T2txRC02Z293Tjl4bVhCR3g1ejlnanE3SGZocXZIcWxtallhNVIxdlREYUFJUVZRMkJneFN2WnhaZ1lTcVFXVG5CSGxVSC1Nbm1ZUmxBWGtsc3J3NTFWNkZ6NEhuNGFRckdlMzFkSGlEdHcyNGRSM3pjVmo3dy11WVl6MWpGWTk4OUJrZE5mNXB5VV9CcGIwdFRMeDdEckFTYWgxUWZpY0ZzMWZHY1dRY2pqMG45d0FWcW95b3BETVBQM0lxbEdwSjNQeEtXdDBST0c5R21fSzJxTFRFR2pGU2hzWmxKRjh5T2Z4cjlMY3FNWmJKbWZ0azZNX1hHd0U3N2hvaDAweXViRjBiQmV2Rzlyc1ZxUzdaVlhwVWVlZW02TURFdml1ZlFiMHFadXlVeEs1N1Jxd2JpdmdXQ0Z0bl9rcGhzTFVPOTVmbXhGY1ZQc3UyaHBya2t5bExDUnN0dF9CSU1WVHczRQ?oc=5",
+   "source_name": "جريدة الغد",
+   "source_url": "https://alghad.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-12-22T05:31:26Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "64d5059fc232575e",
+   "title": "\"الأسلحة الكيميائية الإيرانية\".. كيف تُوظّف إسرائيل الاتهامات لتوسيع مبررات عدوانها؟",
+   "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxQRVhFYzRUaU5FQXlWV1lVU05pMWdIRXR6SFJjcU9xTFN3bGs2ajRiVzlmN3g4OWxfWjFVV2VDa2wxTjJpdjhOV0NBaXFTUWhpTFVpODczakJpU0F6Tko3VjBhWG5OOUdqdzlqTGdOaDRBN0cyNjBFaTF4OEJrRDRkOUQtZGZTb3JicTNEMjgydktxRkpuMF9rSnhKdFhvQ1VzZVpCWF9BSlpsRFdaSUs3VFJ3UFd5a2VHalEwaE95Y0tmVUhUVjd4LUFRNEJJcnJCYXNQcjA4NWViRmxRc2hQUU9QNFo4QmhiaDNMRm5zMzNVV21kOUpaU193MXRwX3E4anJlMXM1dzltUUZkSzkxRVM4c09MV3NHWGU4ZmJ1a3lWb2ZGNXkwaFZqQjljWlE1SkwzeFFOcHcyVFo0UThyMVl5N0pYZTVsQmRpNU9DSmpwVGNuaWJ2R1paaHJzRjZjYW5mbUZLUllqeUE5SXZ6Z1pCSC1kVkVybTMwcTI5UTk4MmJIc1BoZGJTUVQ2bmVHWGtpRGZ5Z0FmWFpUQ2VHdlZhVHp0ZWJLQjE3S1hPMWYtbzlLZWdMVDBGWmVuV21rQ3Z6OW53VEczdk42UkhBZ1ZfYzZ6c2U2bFlpcVpkQjRNWndOUVZEOUxBWFdrQm1qWWY3UUFaOGFIZEtOUFllQmJqUjgwMEdMUUpzZUdUd0VfVjVleTIzeVhiZzlRczJqWUdLZEpvSDFBbWZobXBfVWdmejk4R0F3cGx6Zml2MndBNXdibERFUWFDMkx0dnJGOEprSVZzNGxIa0RIQ0dwY3R5aWNfcm8zUEhnV1JBY0JnbGlTQTRtYW1MWWotbFJnZWh0QQ?oc=5",
+   "source_name": "اسلام تايمز",
+   "source_url": "https://www.islamtimes.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-12-22T20:38:11Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "329667f76e5e156b",
+   "title": "أكسيوس: العالم الإيراني المغتال قاد مشروع الأسلحة الكيماوية",
+   "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNM05qSXptanJ4bXJycmhzbnRpZVJ0bUpEUmNTeW04a1N5aFl6MzFGVm43N1BZNkRpaHNhMFhBaHpxR0dBUmdmbXVMUnMzWTNWQU9TazBuM0pZTzFKa3Z2Z0NGVHRtLWNIeEtjU3pYSkdDdkZrTkM4M2Y5SkN1dTVXZnJkZGZ1WnowbVFZLURJeU92dWV6aVZMenhyRGw2cUxKcWxwcjVHZ3BwcEU3VGxvTlFLaW9zSHY0Mnczc2NLaXg2VlZtbXpPVlA5UWhUMjUxZzFZVUt5RUhnNEliZG9UaVZaaklGeUw5ZzRDMWQ0N1lZWGFWU0JFaWxHT1Fka2lmUGpqT29XaVB3bE82MWZVS3BodDV4aVdzSFVzaDNqZXUzMFdkY216VWVUWlE5RXBkQnRXNmxOTkpwOU9EUml2THV5SWg1Q2wyQkhPQlpEcThxMjNHOWIwc3Byd1pnNE8zUnV2YUMyZnlTUXlkRlg4MndzNWoxQmNQS25aT29LRER6YTlCMjhRenhWQVJLeEtvbWZhZ3drTXlERURaZUVsZWgxWGtUUkY2MHlMLVdvc1otdXMwcmZ3QkxBa1dCNlhicWZFekFfOXBDSU9jWjhnQXZzZ0luSnp6Sm5taW85VGdhOXpTRExrVXZHZHh6NHRSYmhNRlVVQjJGUdIB_wNBVV95cUxNMjUxNlBGRzNyVUI2dFhzUHNTal9zNGtUUXVxLWhDUFRzRHN3MEdkZURVM1dpb0pwai1zTmJOa2JxR0s1RWszN0FfRWJtQndhS21lbkJqYVpZdEpfNDdxRFpDd3dXc18xY21uSXpoaDVjVG8zT0lXV3R5aWhma25OUjVZcmVCR3VyTS1Dc3JDZzBWSzFkeXotTzZsYzN5T09fNGxrbUpGM18zTWU2cjBWMlcyN2xOUV90LVVPNWdtT05OVTN0WURNd2E2Q2NTSVZ2T0pBckJkOHlQR2tYMl9PRHZfSi15VGp0cEF1YkVwaE9NTjBocDZESXVIX2VhQW9vNFo0MDU1UDJaNUdnMkk3QnBjYndtWVA0dDhpZkk4bnJUcUI0c19kYjJCUW1DeEJxX0dGdEkyOWhtMjNMWmZQZ1Q3WE1hQnNLQXZjSEZaWHRJUmcxTzFmcEJ1c2J4REVMMTlCZW1wVU5OeTdRbTZxM2EzSVJqNjVGSDJ3Ry1RZ1V1X1Jfbk9GbXZiaDJFOEtSYk9DUllxQUx2eVk4RV9IbzRTcDM1Q1FqQ2lZVS01WDBoRFZMeFlWUlctQmhpRElEcEwxSkVFT3Z4WmNVdUpTSUJVY05Ka2pwX3U1YkhITzRBWkN6NTE3RTZsTkZOTXM2ZVAzcXBTaWJ5TVZSbkxZ?oc=5",
+   "source_name": "المدن",
+   "source_url": "https://www.almodon.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T08:44:23Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "a6d2579759870a5a",
+   "title": "خلف الستار.. لغز اغتيال العالم الايراني رضا فراهاني وعلاقته بملف الاسلحة الكيميائية",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GclJyOXIwZHpQU3cwTE9kSlEweEo4QXVhb2VyQXVNTUxZU3BCdkNYOHBDSi1COHRkYnVfXzM3WGRUQjBiTGpSbVN4NA?oc=5",
+   "source_name": "الوقائع الإخبارية",
+   "source_url": "https://alwakaai.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T13:15:08Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "ef9dcb5209700eba",
+   "title": "«أكسيوس»: اغتيال مسؤول عن مشروع الأسلحة الكيميائية الإيراني – كويت نيوز",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90OVk3QnBNc0pRRDNfdmNjZTRod0FQRGppZGRpdlRWNEVFWXgxYUN4dHViU0hsd1o5TEpV?oc=5",
+   "source_name": "Howl.link",
+   "source_url": "https://t.co",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأسلحة الكيميائية"
+   ],
+   "published_utc": "2026-12-22T11:00:09Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "5aa4ca5acdd37625",
+   "title": "مستشارية الامن القومي تبحث تعزيز منظومة الأمن البيولوجي في العراق",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UU2s2d0did25YVFJ0Q2VzT0w3LWd4UnFQRjFfeVg1VV9kM0MzXzc0MUJTU2xFdzF3N3pDc3BubDl2Vk40X0xaSVpzelZfdDczQzVJV0tZaFpLWnlzMVB2em9Taw?oc=5",
+   "source_name": "الوكالة الوطنية العراقية للأنباء| نينا",
+   "source_url": "https://ninanews.com",
+   "lang": "ar",
+   "lang_name": "Arabic",
+   "lang_native": "العربية",
+   "dir": "rtl",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "الأمن البيولوجي"
+   ],
+   "published_utc": "2026-12-22T17:08:23Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "289fa3cc8b50ba70",
+   "title": "Мать убитых в Паттайе россиян будет добиваться выяснения обстоятельств их гибели",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUZYNlJ6SmxFNFNMc0laMUtITENOTlFnaG5xWDljWWpfb080cnNUa21NN3l3ZjI3RDJGQktBel8tTjdYSS1mY01jMkZzZnJNbkR2T0VSRnYydUpzbjUxV2dTU012NFo0bnlfQkNZR01iS05ucGJXRFAtRFFNM0JWelBma2J1ZWJ4SnRBNEY1RmZkb1Q3VWdHX2tyMUtzUXdqR01zSGJtYXhCdzItekQ4aVRJRDNoSzBjWExZ?oc=5",
+   "source_name": "Тюменская область сегодня",
+   "source_url": "https://tumentoday.ru",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T15:13:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "426176a06f1b10bf",
+   "title": "Семь захоронений сибирской язвы требуют особого внимания в Карелии",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSmJWVzhqdERseEFfM25mbnotVXoyNHdzRDVpVmlTeGZZdHFoX0ZXQ19qVW9GWTMxaFdER2p0c2FLLXR5bThQZVNsNnNpdVp2WHpENVYtbmF5RldseXF6MzU1NlpmRmtDN1cxajZaVTVuLXZSR0s3RXFCTlBLQ2pxSG1icHRyaU5NcGJTQ0UtM2x2QTRVa2VjZ2k0dkJHX2pEUlg1VHRqWEI?oc=5",
+   "source_name": "Карелия.Ньюс",
+   "source_url": "https://karelia.news",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T15:22:41Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "f524a8dcdb099fe2",
+   "title": "Вышли две новые ИИ-модели от Anthropic. Выход самой мощной из них откладывали из-за рисков создания биологического оружия (так утверждают в самой компании)",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNnNSaEEwcHdyZk1WdUxsMEczMUZwemtmSjM5elBVZDRocUVfZmp1eC1yY3VjZFBsZ3E4Q0UzOUtqM055ajRlc0t5WWJFWm9SV1I1QlM3b0d6ZXV6S0huZXhRV1V5ejUxbU1SdURHX2xOOEoyVlR2MHJ5ZUJiWTJ3SHF6b2Q1d1hvQ01EWkg5TGVKMXBWNXBiS0Y0aVlITldlSURfYzVwWTVPVmNvQldQNHVzdVdTSno0dzBsVnlCa3RHeEp5eEVsempfbTRwSW1Fa1NXRUFKNlFFdmdZckdFdTB1cW1NckpwRG93YVFrbFVvUEZockh5UVB3US16SlZNQmFIT3dFWnZKVWFuc0lWR2hJYkxNbHFqWmxVTTJ5TmTSAaYCQVVfeXFMT2xYekl6S2QtZnJuVm92Z2FQTmhqTjZnOW83QjR5Szg1VEtSbU0yN0ZURjZSTHI0eUhhTDZlYXNsSGRuR1BoSEVaS2Vic1pZbDBTdEc1MTBUeVJuSUxEdVpSaHN2T2wzdTdxaGNBRTQweUVrSXZOZGdIaWJUQy1IMjctWmZqVFVzN2Zna3YzV2o2aHlmQ1RzRncwczlhZWpVUUVOT0hIS3E5d2hqSGY4Vk9TbTFsZWpjRWJ0NVQ5bXlUMGlsbWNpODhHUDA0VFhVdy1nem5vTmZITGRBZGRKU0VJTl9pVjNPdWs2VVFneTViTndDVG1GeFpkRGtzOUphcW9lY3J5TmNEZndmN2tubGN1UGFLU0RjWXpHTlJ2WGhrcEc0bXF3?oc=5",
+   "source_name": "Meduza",
+   "source_url": "https://meduza.io",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T15:21:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "e7a1e01941453cd2",
+   "title": "Anthropic отложила запуск Claude Opus 5.6 из-за риска создания биологического оружия",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlgzaVNfNkx5c2hWX2hieDZOUm9vcUNWTlVzdll1VWdPSHJJaExGTEJxXzcwTjAydHZjbHhQU0s4NkdMREZ5SXV5Z190VmNOLTRpV3ZLRHlxOVphQjJKcXI3NDJBbWttd2djbzJpTEs3R21yY1NfVTdFS1dGaVowSEptZ1BpQTFFX3B4R2VucmtMdThwQzYtTmxhRkM3OTZsNndyRGRLR2o1RFZ5YXJLSER3dmRaQ3F2THJEa2tR?oc=5",
+   "source_name": "Vesti.az",
+   "source_url": "https://vesti.az",
+   "lang": "ru",
+   "lang_name": "Russian",
+   "lang_native": "Русский",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T14:33:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "f617eb9e5efca357",
+   "title": "伊朗突传重磅！Axios独家:遭暗杀科学家竟掌管伊朗化学武器项目 以色列嫌疑浮出水面",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wbmdOVC1uMllLc0NxOU5ZWXpGdmduOGtWUUdUODZ0TTJjZmV6dGVLbUIyeUN2cG5jbW8xZ29tX1hZSTcxSW81TEU5MnF5WUpsdlE4MER0SHlfUVAyd2ZYdldfcTY4UldtUTN6bw?oc=5",
+   "source_name": "FX168财经",
+   "source_url": "https://www.fx168news.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学武器"
+   ],
+   "published_utc": "2026-12-22T03:46:32Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "2df544461e526d3f",
+   "title": "印度中部一水处理厂氯气泄漏 40余人入院治疗",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pSWxwSzY4REgwOXdRYzRUNDNEOXliQXI0bnRCaTQzZGRlWkZyNDhTaDlUZzc1NGFCbVhTaUtDY1JfOTlFU0hHbW5KckFfcmhDOGRVSm8wWDIxYjJSUUpWUTVnMHJtNU9aT0tyeVRncklSQzdsRHNITg?oc=5",
+   "source_name": "央视网",
+   "source_url": "https://news.cctv.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "氯气"
+   ],
+   "published_utc": "2026-08-24T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "925e1e5e856c7411",
+   "title": "视频｜流感高发期 同时检出多种病原体怎么办- 健康",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ObzhyWGtiTFd1ZFlYY3hzdGpZbm9NOENTX2xSSEFPOE5sX3Q4ZC1ObW0tdmNYMWNXOUVYR2pTYU56dWVoNTlYRTdxak9wWVRzRE4wZjRONmZxa1BCdHVB?oc=5",
+   "source_name": "中工网",
+   "source_url": "https://www.workercn.cn",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-12-22T12:04:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "68b1c67632cc1d10",
+   "title": "视频丨流感高发期，同时检出多种病原体怎么办",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjBNRFVPVmdMZkJ3cmdoVGJROVEzbzdGWEZTVnIzNlZBdnZvTktpWVFRTnFBcjV4ZVNhY2JlWlVtcnFwYWEzUVl2OUw2YmZSZlNRRTVLTzFuRHlOaElzRlAwOTZVY0w3SVBxTEpmY2ZmeUgtQURyRVdwVjk5RnYxTjE5Wmk1T0h5a1VTN002RUZjNDQ?oc=5",
+   "source_name": "京报网",
+   "source_url": "https://xinwen.bjd.com.cn",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-12-21T13:57:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "34295a9eaa602b13",
+   "title": "[正点财经]流感高发期 同时检出多种病原体怎么办",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OV3dKd0ZPRW1XeTNrTExDWkpJOXJnc1lzOGpoaHJyQXlLOTZPc3dBWTRIeG15Zkt6aWVCOWNacWZtNTNDa3BkOVo3ZDEtOHhpSmlIbWhmeVdRX2pzbnhNUnczQUxnamFnbUdlOS03NC1EQmd3UGc?oc=5",
+   "source_name": "CCTV节目官网",
+   "source_url": "https://tv.cctv.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-12-22T02:30:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "2ea54090ddf96781",
+   "title": "[中国新闻]流感高发期 同时检出多种病原体怎么办？",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00SkdsUWF6MEl4d1FMTVUtTWJrMVBQMHBaT2F4MGtCd0RBOGFQeTZnVXkxRWl3X1p1WXo2ZU10SU9xcV9KY3BkdnlYd3NCX2FGejhjS0xNSDZFLTd4OHZCVXBqd3BHelJRSGJPS0Q4LTJ5Zll1aWc?oc=5",
+   "source_name": "CCTV节目官网",
+   "source_url": "https://tv.cctv.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-12-22T01:46:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "064fc3a2799d2946",
+   "title": "[24小时]流感高发期 同时检出多种病原体怎么办？已服用抗流感药物 为何会出现反复发热？",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0a01MNlpvMzhXQy1ZbUtWcTNvdnJ3b1lJMUpWQTQwTmo1cUw2NmhDeEt1SjY2UEN2YVEwTXUySGktOUNlVUFxYVVqUG5FQWp6Y0F1MkZ5TE4wcXMtMThUakJvQm5wMTMxbnFfc3dreXF4OEdaUWc?oc=5",
+   "source_name": "CCTV节目官网",
+   "source_url": "https://tv.cctv.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-12-21T15:56:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "3cf75890b231383c",
+   "title": "[东方时空]流感高发期 同时检出多种病原体怎么办？",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sSjh1VDZrMDB3VWdvZ1dsR1R3a0xFZFZKc1FaQ2N6cjk1bG9RbmR2X1ppaG1VYkQzY0FBaDl5c0xrM2JXYkxTSXo5VGN6NEpsZkhVbFhqaHRBNHd6NVZ3ZTJIYUJ0NDhpZG9za2JOUWhPdzdKWlE?oc=5",
+   "source_name": "CCTV节目官网",
+   "source_url": "https://tv.cctv.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-12-21T13:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "9cad8d91beb2eece",
+   "title": "[24小时]流感高发期 同时检出多种病原体怎么办？",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fUV9BRHYwTEJhM2dITW14NWdYaHNyc3JzT3hBbW5OX0szUmpGcU5PeFFSSmlOay1zd2pUbktrOGJ6MUpnY3o0V2JJZ3dYcUcxSGtZTGU4VmROTmFEMlN2eURLaTNRN3pabkVydFNuOGRNVXdoUmc?oc=5",
+   "source_name": "CCTV节目官网",
+   "source_url": "https://tv.cctv.com",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-12-21T15:54:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "aa6fe64382cfb978",
+   "title": "AI帮造生化武器？Anthropic延后发布Opus 5.6",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYjB3alAyRTcwaEtfdEYxNjZ1bGtNNlpCRDZfTDBrTUVXZFp1MGk1NTB2RWlQMjU1dXZlY2F4MFBfYTdBaWdsUnBLa2xfU0pUcUF3djhqWFVNTTNoS2ZmWm8yaXNha0RhZE0xX29fY0lUdk1WR1Nxd3JlMWU0d1pnRW9IS3pQQmJocFJBOWh5TDFyUDVXTlZleUNqc0pXdEo1REs3ZmtMQnRNWmpnVC1falQ2YUJWN0JkRkNzWmw3aExzYWYyam92a3YxU3o0bW9kWFJxNmJ3WTJvUU9HcUw4NTdZVTRKdV9yR2VSRkpBNA?oc=5",
+   "source_name": "China Press",
+   "source_url": "https://www.chinapress.com.my",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-22T16:50:42Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "0740dbe832770d35",
+   "title": "气候变化使病原体“后代”更具传染性， 新研究发现",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORFdHenZ0OGw0cUFPMjNrUVRDbFhvdWMyVmlNc25BOWQ3OE5ZVVpnMlRKOW5ZcDB6cnIzQzhPc0E1XzJ2UloteWVSMUVWeVJSTi1PV0FwYUlwd2M3czBpSFpicUZ3ZEZQZFpwSlk3LVRBYlJLSktxaU16UnZuaWhsXzI2RUdzeFpWQkJ3QW9uYldKcjZFZmtIdWd1VnNoTWxHNVcyWXlsMkxnS2RvcVZ0Y1FGRW54bUNWZmEzbVlB?oc=5",
+   "source_name": "World Economic Forum",
+   "source_url": "https://cn.weforum.org",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-10-28T00:36:52Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "c05cdd421df6ae6b",
+   "title": "需要采取哪些措施来防范网络生物安全威胁并保护脆弱国家？",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR250SUVWdURDRnRRaGJZbXY5dzdzTXBZLXFsZVhKNllKZG1VUzkyYmJVMmt2Y3FUcFNEZS1aUG90ZEZEakgxYldlYUFzRkxHcDNrVVlsR18tNE1LMnAzUUlSNkppVkZkVUtMWW02QzVQNlFtS3MxUl9vQWRrUVBNN3ZxT1VzVVZMUlk1Tk9rdWY5TWxKQVl2YXhpVGdkcXdDdGctWTNOdDJVNVJUZGlTVHkwVmw?oc=5",
+   "source_name": "World Economic Forum",
+   "source_url": "https://cn.weforum.org",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "生物安全"
+   ],
+   "published_utc": "2026-10-30T03:55:36Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "286b705058806f31",
+   "title": "为什么我们需要对抗另一种真菌超级病原体| World Economic Forum",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWgxeDFkRHlGdEs1OTU2b2tRb1ZNeThOZ09BeEdTZTloLVZiTUdqZEVWNFd4VE0wNVBKNjVmR20yTklXeUY4d3Z2OW1yTDUyVElzcUZQZnlyemM0c2xBU3ZxZVpRNmd2UTlabnhnbHNfb0JMcTI1QUpwSDM5N29kZG40U1lNa1NKTWxUX2VSbmN4Y3dSMjBRRUFLYTg0S2M?oc=5",
+   "source_name": "World Economic Forum",
+   "source_url": "https://cn.weforum.org",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-10-29T13:07:50Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "2372744a11a96a89",
+   "title": "新加坡生物安全柜市场：规模、趋势及至2035年的预测",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXBqZmtJVlRZb2xpTWhPb2VLOThVVVcyWkVDeHdaZjNwRnp6aHI4LUI1N04yN1FpYkpoa2NaVzlWU0R5RE1oUk53WUdyZXI2c2luSGxWM1dLM0NZbHVTTFNPVmJLeWd6aTJYMVZwTXZieTI2YU1nMzU0cUdqOXJ2M1doU2otbFJjMVpPXzVJeU9HdTFjYmoxZEllY3NWb25ONlloaV9jQ2tMNWVRa0IzbThIRXFQSmtnQWROampjWmJ4UU0?oc=5",
+   "source_name": "IndexBox",
+   "source_url": "https://www.indexbox.io",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "生物安全"
+   ],
+   "published_utc": "2026-12-21T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "0c0794cd84525f0e",
+   "title": "冠状病毒与流感： 为何新冠肺炎的威胁更大",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUlZabU9lX2Q2UDU5NXRxT21xd2xEMmgxWVBQMkhXRjdGMU8xWi1RQ3JIczU2R1lYTXNaWFFWVHdGOGptckdDQXZCSVF6bEdtZ0hGNXJvTnNFSktIZE9vYUxCTHB5WUxsQlJISkt0WWNNbGk3MUZfeUdkTlp1Y1BvVWJjR1lFNjhCa2ludnBZdXAwZUphRDAwNGRZNEJFeEJpUnpNQ2NqOFpnazVhU0RaUmwwcWl3SmlI?oc=5",
+   "source_name": "World Economic Forum",
+   "source_url": "https://cn.weforum.org",
+   "lang": "zh",
+   "lang_name": "Chinese",
+   "lang_native": "中文",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病毒"
+   ],
+   "published_utc": "2026-11-05T07:45:52Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "6868fb62c52c0553",
+   "title": "Bornavirus: Weitere Tote in Bayern – kleines Säugetier überträgt tödlichen Erreger",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN0VTZkgyRTdabEs1cmYySkFDdUYyWVJ1X1N1eElvaUNFRXpDMlNLNWZ5Tk1CYzNER0VDRkJ1bHNPOHNaQkF3SzRPdGNOYm4tSXBYTXpfbVdJMnRuR1NZT0ZqbGtsTXlVQ3lzSXBGcFNtR2Y0S2Q1REllX2VxWEhiMnFNYVdOcFpXSXIyYWlDbEF3MkJYU2pfem1mQm9CWTU2dVF1clY0Q3B1Z2tBZHdPWjVtYUtfLWx3OXlBYzN2WVBXSzZfTXkyVUZiSnhYN3NvNVJfREE0V1FISVBkY3JnTg?oc=5",
+   "source_name": "Berliner Morgenpost",
+   "source_url": "https://www.morgenpost.de",
+   "lang": "de",
+   "lang_name": "German",
+   "lang_native": "Deutsch",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "Erreger",
+    "Virus"
+   ],
+   "published_utc": "2026-12-22T21:32:17Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "dbae3640a2bb5492",
+   "title": "BSE-Erreger nicht durch Milch übertragbar",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM1IzZXNOUndxTklkYXBtQ2M3NUdud1dYUjd1T1VFNFVHMGhxSHpiVXBwVGhGNVBablpwN0NWcGpxcVVpTGpicjJEeDlTbGEycVQwRUxVWWlSNGd1WXF2NmxRYkRicm1hWmh6a09DdDZDN0N2SGJNSzVBZ2JfdERQcXkwVUVxc2owaWtZTE1xMnhYcXVUeS1QV0JQUkxMcVZQUWI0bElzakJ3dGJHbHdlTEQ4Rk5US0lNS1YyaXNIN0lGRjlVVXdDNjBkM1Mtb1k1ZTZqejN1aU9qVUNxSXp1eW5B?oc=5",
+   "source_name": "Deutsches Ärzteblatt",
+   "source_url": "https://www.aerzteblatt.de",
+   "lang": "de",
+   "lang_name": "German",
+   "lang_native": "Deutsch",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "Erreger"
+   ],
+   "published_utc": "2026-12-21T21:06:58Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "13e4bcf5e526a5a0",
+   "title": "Fünf Menschen sterben nach Verzehr von Flusspferdfleisch",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHpodU93VFZ6VHhxeUtLbzNYNjVSSm93a1Bfdy1YaHZ0NHhSRF9QeFVxbnYzZzdSZ1B5V1JsUmNqMG13N1h3VzVWTlpnaU93aXkydmRwQjNBaXRkTEhfOWNqSVVjS3pCTmNyaUdIZzl5ZlJWT3M4UUZpLTlDQmNDajhvYmRtd2xubmhYaEYwSktiNUZ1M1diVg?oc=5",
+   "source_name": "Tages-Anzeiger",
+   "source_url": "https://www.tagesanzeiger.ch",
+   "lang": "de",
+   "lang_name": "German",
+   "lang_native": "Deutsch",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-16T09:52:04Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "c8f304170b71a5ca",
+   "title": "テヘラン近郊で暗殺のイラン人科学者、化学兵器計画を主導か―米アクシオス報道",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zOGFKRFBlSVRBYkZ3WkdwelN0SWhkZGFUSWxKYjdHTmZaXy1icEctTXczOTliSDZlRWFPb0pwTUhrS0hTNy1FV3JXMk03ZkJwOEpsN241ZE8yVDZ3RU80UFBGWdIBaEFVX3lxTE5RbUtWQTRDa0pvNkE2cXIyVEx2UUdPVTA3ZzRlZlNZcGROQS1UOUFIZjlOYTliZUI0MVhkMHpXYV9PVEhWcS1hU2tGZElScV85QUxfRTNJYUtvYVFBRFo3cmgwU2I5bXY5?oc=5",
+   "source_name": "財経新聞",
+   "source_url": "https://www.zaikei.co.jp",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学兵器"
+   ],
+   "published_utc": "2026-12-22T20:47:27Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "3f49a17a4a124896",
+   "title": "化学兵器禁止機関、トランプ政権の分担金未納で財政危機に直面(ロイター)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbktlTVFDN0lneE9vM3dNbXoxYkNXNVZERDgyUllILVY0UWc4YkY0bml1NDRlbF9ZYkduc2ZRUU1mSEJJUl81T0hCMDhJY0FKMjVOQXZLWTFsQ3hQRUhOTE5yV2VrN2RMbmhUM1c3ckZ1emNYUFFZN05kMDVWS25peVJETDQyM3c?oc=5",
+   "source_name": "Yahoo!ファイナンス",
+   "source_url": "https://finance.yahoo.co.jp",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学兵器",
+    "化学兵器禁止機関"
+   ],
+   "published_utc": "2026-11-25T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "a5ec2ddf468e7dd0",
+   "title": "イラン化学兵器検討と伝達 米にイスラエル、懐疑論も（共同通信）",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83dGEtMXdZMkF2MXdDdkZqZ0VOdmVacEw4MkxxVjFhSGEwR0tFX0lLaE51bm9DRVdLRnBvUnBGRHAtS1dMYmI5OTZwd0U4ZTg?oc=5",
+   "source_name": "熊本日日新聞社",
+   "source_url": "https://kumanichi.com",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学兵器"
+   ],
+   "published_utc": "2026-11-05T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "3f5d0bd04b6cc3c6",
+   "title": "政府 化学兵器テロ備え行動計画 専門家会議創設など盛り込む",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fNlk2ekdxRi12dTFTTHM3UWlNbWJ5YmZ6WWVoeVhFQkxHVUFUTl90VU9fTE93MGZHZ3JVLVZ4UGRQTGQySENHQkZYanBqc1R1MDNnUUs2VXYwTXZBYW9z?oc=5",
+   "source_name": "NHKニュース",
+   "source_url": "https://news.web.nhk",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "化学兵器"
+   ],
+   "published_utc": "2026-08-24T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "b5066cec5e3112a3",
+   "title": "氷が解けるにつれて放出される致死性の病原体",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFNvaFlxbnJ1U3J0VVFIVVJuVHZtcDQwVW9MTHZVbVVRc05lVFc0REx6Y2tfX0Q5UjhadmM2YUJLMFI2N1RnX2RwcjJraThwWFF4RmpqQzMwQUF2eTRIa3haWTVzS095dm9DVmlDVjI2R0dxRFlyMTZ3dEQycHZuUmxxbnlmNVZ5NWU1Zy1JaUl5MWFrRzRlYXBPR1BBMURrb3FMOU83b2U0bngtQ0gxWEVjRQ?oc=5",
+   "source_name": "World Economic Forum",
+   "source_url": "https://jp.weforum.org",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-10-19T18:04:33Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "758eabb766aa7dba",
+   "title": "野口英世の功績を冷静に振り返る！梅毒スピロヘータの発見との違いと研究の意義",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NYWFhZjRKazZWaWhNOUJWSllaOFhJblp1NE45eEotLUJiUmxTSEhuT0c4V1pFOGlaWDBPNldDakhGWVRfRHJwVlZIcEc2YzZGS25KdzVPTzdudGdqOGNzb3cxczFCXzFHZXVR?oc=5",
+   "source_name": "abvmucet25.co.in",
+   "source_url": "https://abvmucet25.co.in",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-19T10:18:13Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "c7cc5af531385157",
+   "title": "［スキャナー］長崎大で危険病原体研究へ、ＢＳＬ４施設に指定…薬開発など海外頼みから脱却図る",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zdHlkdVM3eE80d3RRSllIeVQwaEpwLXdfQmdzTXV0Z2hOVmFWQU5mVE5NZW9FM3RXeVVQNDV3RlRvZGRrYUs1Ny1hcmllbGY2QkVJRDhINlk0UlJubmFPRWxlMHAxZw?oc=5",
+   "source_name": "読売新聞",
+   "source_url": "https://www.yomiuri.co.jp",
+   "lang": "ja",
+   "lang_name": "Japanese",
+   "lang_native": "日本語",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "病原体"
+   ],
+   "published_utc": "2026-12-16T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "b9c938e521325e71",
+   "title": "앤트로픽, 오푸스 5.6 화학·생물무기 기준 도달 판단",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQXgzUVRJM20tMUhZNHpzSlFjNVdFajlhUUZxejZhSHYxWjFlVDZNMllwaXdOMzRSNWhNU2JrVWhVQ1FrMGxqaENaZDZPYTcw0gFWQVVfeXFMTWRBbjlGeHRiQ2RudmJLSDd4cnU5b25POXJENHhSN1FXLXNGZ29EOU1XWVN4UUVtVmVsNXVsamFHcWRTX0VVUFk4RlREU0FxTGpjems5WkE?oc=5",
+   "source_name": "토큰포스트",
+   "source_url": "https://www.tokenpost.kr",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "생물무기"
+   ],
+   "published_utc": "2026-12-22T20:28:12Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
+  {
+   "id": "09f5333b2a1d405d",
+   "title": "병원체에 감염된 세포도 반격한다…새 면역 경로 발견",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ic1A3TzAwRWtnOGkzY04tekkwSXNJdl81V255X3hnU0pOUGJ4djFZWklYSG9BN0g1YWFfdFpQcXhKSFV3ZFAtNFNPRkZ1YnI2Tnc0OA?oc=5",
+   "source_name": "DongA Science",
+   "source_url": "https://www.dongascience.com",
+   "lang": "ko",
+   "lang_name": "Korean",
+   "lang_native": "한국어",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "병원체"
+   ],
+   "published_utc": "2026-06-05T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-22T23:18:12Z"
+  },
   {
    "id": "c37dfb598b8aeb49",
    "title": "Nihal Sarin knocks out Hikaru Nakamura, Magnus Carlsen next in London!",
@@ -12219,154 +13641,6 @@
    "first_seen_utc": "2026-12-17T22:15:15Z"
   },
   {
-   "id": "13658665d7cd1c71",
-   "title": "Poland joins OPCW Executive Council",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzbkZ4Q0tpdmtCcVE2aW9iYkZXdjU1SXI3aXd3eEhzM2lBQWsteko3bHJUX19USWkzNGpfWUl1RmpzVzE4aVlOSTRVbXlpUElvYVZZSlBzRXdaRXJQd0dEbW10SlJsNFdHQjk3UGR2RDlucWdZ?oc=5",
-   "source_name": "Gov.pl",
-   "source_url": "https://www.gov.pl",
-   "lang": "en",
-   "lang_name": "English",
-   "lang_native": "English",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "OPCW"
-   ],
-   "published_utc": "2026-11-24T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "3053cf1f3d2fc4fa",
-   "title": "About the Epidemic Intelligence Service",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YSVFJeW9hREh5TUxxYl9XRjVYTnVjRHB4YW9IeFdwbXVJRmlJNU1sTVFQRVFLc0pMQTU2MmE2Rmd6Ty00SHNhbjVHLXRrbUJqeWRoVEZwOA?oc=5",
-   "source_name": "Centers for Disease Control and Prevention | CDC (.gov)",
-   "source_url": "https://www.cdc.gov",
-   "lang": "en",
-   "lang_name": "English",
-   "lang_native": "English",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "epidemic"
-   ],
-   "published_utc": "2026-12-14T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "b5b4eb779751a602",
-   "title": "Five die in Kenya after eating anthrax-infected hippo meat",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNTRBT1Nqa0c1SDUydG9zS0NpbjEwOUUwTjlOVVUwYk5YYnlhVGZDd0luX3diX3V2LVNFSC03STlNcGUwaEZ1bW1OV3Jsa0hKZGRNNDVwcHBIX2hXUlo4TVlYQmxKNXFRelZodEhadzV6TU51YmJmSEtTbFZ2UFdPUDZ1c3A?oc=5",
-   "source_name": "AFP.com",
-   "source_url": "https://www.afp.com",
-   "lang": "en",
-   "lang_name": "English",
-   "lang_native": "English",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "anthrax"
-   ],
-   "published_utc": "2026-12-16T17:22:06Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "ded28ad24e6cc241",
-   "title": "The Middle East’s hidden cancer epidemic is a gendered crisis",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORF82a3p5T3pnRzYzVkR0SVpDWTRVTjJjdC02OW5RQU9QUmZWTW9LZkllUGp6YWRUZnRSWDVkZW52dG1xSi1MeG8yMkUtcFh2MWdPcEp0YkFGNmlNSlJ5eGRvNkFKd1d1cUxlTkFBN2V6VnNuR0hwZVFmX3pNZ1VQN2s0T3BrbkJHd0txMDVVZllQU0QyQlpBeElZbVhfbG1NNHMzcFpXUE9CZm9HeWow?oc=5",
-   "source_name": "Atlantic Council",
-   "source_url": "https://www.atlanticcouncil.org",
-   "lang": "en",
-   "lang_name": "English",
-   "lang_native": "English",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "epidemic"
-   ],
-   "published_utc": "2026-12-17T19:05:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "b53bf7a1a16c6643",
-   "title": "5 dead after eating meat from anthrax-infected hippo in Kenya",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbWlKWDkyenlYaXRGYWRMU0U3VTNPTWgtdkprcjRiMFVPVGNyLXFRTnE2WTlhRUtmUWV2US1RUDlaNHJfdWU0S2xIeXljRlQ0aEpsYkwwMmFTeWdhbjZNYlVUdzJlWUxBaGtXcUZhOTk3TmFtLXFvWTVvQUFVLUVHdGZrR2oxVlg2Ync5RXM5bUk1UFlZNnJaUVd1aWVmSTgtSmRmWkhDR3Y2YXgzckJ5bU5iSGZLQdIBvgFBVV95cUxQZFBuNG5zTDJGRDFJYml3M09mb0tkWUZ2RGZEM3VGQUFadjkzMTBNbkc0NWcyTjVmWWppT0drazlzeTVVUjhNbkg3OTVLZWl0OEVuQjI5UXFJWF9xaVZXOTNLcUhDWi15WE1ka2V2TURYVXVHYVBTZWRkZVlhS1lYeFQ4OWtxX0pWWnZ2SUswalNNaVNYWHA2V1Z0WURzeVp6RVAwNGVJWUp1SXBhSlkwbHpiMDdWT0VybU5BZjlB?oc=5",
-   "source_name": "NBC 5 Chicago",
-   "source_url": "https://www.nbcchicago.com",
-   "lang": "en",
-   "lang_name": "English",
-   "lang_native": "English",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "anthrax"
-   ],
-   "published_utc": "2026-12-17T15:15:42Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "4a84d63daa22948b",
-   "title": "Five die in Kenya after eating anthrax-contaminated hippo meat",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMnRtVkpUcExYZ2VFdnpsVXAwMnY2TjV0b0NPbERJR1JiMWFVcWU1RHBJWE5kQ043TWdGSUJONGtBS0MtM3BpWHJtM3kyUFprdUNTeG93R3JsTnZoaHQ1MkpQRHY2YUNDM3hhVWdrMVg1VHNzZGxWR09KZm0wbkhBREhnam90bk1wdTl2cUlDdE0xOFhPRW03UmpDcmhfLVZjeFNnMTh0WXBUakJSLTZqRHNRY1R2RU5X?oc=5",
-   "source_name": "AccuWeather",
-   "source_url": "https://www.accuweather.com",
-   "lang": "en",
-   "lang_name": "English",
-   "lang_native": "English",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "anthrax"
-   ],
-   "published_utc": "2026-12-17T17:28:54Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "b0fd3c3ab3def0e0",
-   "title": "Fatal anthrax outbreak in Kenya linked to contaminated hippo meat",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamthWjNNTjctMW4yQzBUOUZaRHJKSUxPN1ZBY0lNWm9uODZWcWtsS1BqUG1TQ1pJM0NMR2paa3JGMUJTU3REQmtaaEVUQUMzU1FIYmJFTHpXNl9hMjA4RkRVRzNqZ2lOT1d6ejZ0MGxRNTdBNmpVU3h3WEpWWW5hNzRjVFVzdmZvN2lTSzNXUXRvWUxuWWxIRFRYMGpFZjJwZ2d3TFZfMlFobk9PTEt4MDdfUG52NjRLOUdJ?oc=5",
-   "source_name": "The Telegraph",
-   "source_url": "https://www.telegraph.co.uk",
-   "lang": "en",
-   "lang_name": "English",
-   "lang_native": "English",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "anthrax",
-    "outbreak"
-   ],
-   "published_utc": "2026-12-17T16:09:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
    "id": "da49064571da5bbb",
    "title": "Nuage noir, leurre et poison : l'incroyable arme chimique cachée dans l'encre du poulpe",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmg2d3Fkbm5BeWNFbWFEcndqaWFIeTN5dDVNWGV3enE4SHQwXzM0MzBFNXQtUjZrQkJBa2tSdWtqXzN4ZTFKU1F0a2ZneVM3bE1qczREVlk0UXl2Z1lBX2l6bUJPeGZxSmhFS2NRdmVuY0ZiYjhFZ2lRdlJ0SndBZzQxZVM2N04wVzZNRkNiRVcxclJ3OVB1WDc2OTlKUWNRZEhVUXRoZWZQckhyb1dyc3E5aGdXeXVKNmJkVVNKaVBxQUdmZ0hLVHFn?oc=5",
@@ -12424,212 +13698,6 @@
    "label_confirmed": false,
    "matched": [],
    "published_utc": "2026-06-27T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "8e0be57c142b5684",
-   "title": "Grippe : le pic de l’épidémie attendu pour Noël",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV0owb0dzLTkxUzJhbG9Ka2ZPNHZHblpTR193TEFnVVJSLWYtOWN6OXFFVGZfbEpFQndtdHRsZW5oVlh3X3J1cEVySko3ZkpmWVNrNzExRkV4azJiTEJpM2dzUHpZb1RCWVZhSmJ3cDg3emZmV2JzSFZGZ0ZhOXZyYkJxbV9mQnZaRXZLTjJSNWRoU2ZpSjNF?oc=5",
-   "source_name": "JIM.fr",
-   "source_url": "https://www.jim.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-17T16:05:22Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "d9f7d83d6e15ec31",
-   "title": "Avec les épidémies de grippe, de Covid-19 ou de bronchiolite durant les fêtes, l’hôpital se prépare à tous les scénarios",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWlBxUEFiai1EakY1M1EwX0YwOUhYRFhCMzZHMXRZQlhzaWR5RVU0cG1PX3ZYRWhPdGZzMjRUVThZVW53a3A0NF9rYzNSMFpkWWc0cXZ6cGx2VURuZllseERNcmRSbkZES1B6VE5jdE1sYlJjeGNyXzBFeXJvZnExUnpxVkljUEN1NTJDZDBKbVVVLUFsczZyNldXZEtsMVFpeXAyS0tsMHdxMU9lSGU3OG9jaFF6QmtLRVhXMGxuOHRaa3FuYl9nRS1oZmpvQXNyNm0tbUp6ellIOUFKaVpoQktkakpVTmxvb2o2eVBiMGlQUnhCcnlrVmtSbk44M3oxZnExWTZabGJFcU9H?oc=5",
-   "source_name": "Le Monde.fr",
-   "source_url": "https://www.lemonde.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-16T18:30:02Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "62ce21449d0e7859",
-   "title": "La peste noire, l’une des pandémies les plus meurtrières de l’Histoire",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbEJ2bjNfLUZXM1d4YXdfbUNjTW16a1dUUl9GZTN2d056Nm1XekF0bGhPblk0R2tITlhEYWJhLVQxNC1OQlpVZDhmaHl3cXNrcU9ORzFBcXZtV180UFVtT0wwakxHbTRrVXRZaG1mMzRjc0JVYWh4X3JJU3BFcFpWVHdiNEtJUWJieXJHeHdNVjBNMDd3OVZPbFJJbE03cTBuenB4WExScUlmNXlkdlB0eXdFbGY3T0tNV0drbG5vejJUSWJkaXp1dm55NzRrZFA5ZWg0dk84TGd6UQ?oc=5",
-   "source_name": "National Geographic",
-   "source_url": "https://www.nationalgeographic.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "pandémie"
-   ],
-   "published_utc": "2026-12-17T15:09:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "d12591c8da7b0a7a",
-   "title": "Grippe : l’épidémie s’étend à tout l’Hexagone",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFlfUDJSdEV0STZQeGZwSlllM2VYS21BZEc3bHl5TlRoV29TQzBRYlB4di04c2o1MGk1SDBIRnJxelJZUTFWYng5Q19TYURfT0RsanIxX0p2TzY0UWdjMkltUWFiOWF6SllMZEFoNnlRenNWWi01bUliR2pjNk1HYlNaeURlbU10c3N2S0hCZmZNcVBMaXdaVUVLTy1TRE0?oc=5",
-   "source_name": "Pourquoi Docteur",
-   "source_url": "https://www.pourquoidocteur.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-17T13:25:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "90b73f12929f6555",
-   "title": "Grippe : ces gestes à adopter pour limiter les risques de contamination pendant les repas de Noël",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSmRFYVhiOERCSFh6T25odVc3VmY5N1ZrU0ZJTkNvUXk2RmVmdV9ZWXNKcGtKQjI5Q3htRFNKdWdCTVp6WTFVYzBaSEJubGprc01rb3lUSFBlaHZIY2tCMUxicHZQZ1pjZTNtcGVhd0Nzb0k0eWpQRVpaeF9ESUdhM2xBWXNwdms3bk5xUmp6MkxUeFRNU3YzeFNidjFOQU9Wb1lUV29FSktLT1VpV0o0UkVKS0dIVm95?oc=5",
-   "source_name": "CNews",
-   "source_url": "https://www.cnews.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-17T17:46:23Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "a9dcb138967448e1",
-   "title": "INFOGRAPHIES. Grippe, bronchiolite, Covid-19… À quelques jours de Noël, les virus hivernaux menacent-ils les fêtes ?",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS1hqRThxdVA3bEtRNDVFODFRN3ZXcWNvNjZfM0NuWmlaRjlSekhaa2lKOERJSktkUUhReUtvd1dFTDVvXzBnc3hrZjRVLUZxWWxDeU5OM3gzem4wMGZJRF9IcTVOZ3R3V1VZUzBJck5SLU5VemRNM1owc2FhZVN3ZTVmejFrR1luUkV4RHhzZ3otZmx1TzIwY3ZwbXRCTWpnLU16azNUWkx5akNCaDN2blNYcmtYWWJMS191VWp4WHJ2eHhFVlRvalJpaUVQSlJpYjBHZ0VRMzdYc2MxR21WQWtRY1Y3MDItdTV4bEdLUWFUaXFNeHg3bGpiZEZCYTlPUDVKeXdXUDhUT24x?oc=5",
-   "source_name": "Ouest-France",
-   "source_url": "https://www.ouest-france.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "virus"
-   ],
-   "published_utc": "2026-12-17T15:17:19Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "f9e69056c0ebdf5e",
-   "title": "Grippe, Covid et bronchiolite: la crainte d'une triple épidémie dans les hôpitaux pendant les fêtes",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZkRBbTJtSFFJcHJYcmdkWDN3RzE0NXZKWExncGdPU2dGdWJJUWNLcnVwV0IwZ2s3MndVTWtPT000UFdtQkhKTUpRYkxoN2pLMHBBeTFGNEJnSDlqdnJNeVhuT2tMMlIwazlDVldsYmVjTHJHOU1Oa2o2dTR2YzVhWDgyeXU5VTFTYVdUX2pUNHNIZVVfNDhFMlRTS3Y0ZFh0UkVrSkV2aXI5bDRmTkJkN2s3OGhUYVctMzRsYzJvT2x2eThhU19kOVF5akpNVXpuOTJ0MlZoSU5MbnZJQ0dz?oc=5",
-   "source_name": "BFM",
-   "source_url": "https://www.bfmtv.com",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-15T06:52:49Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "1ee272eba1ebc58a",
-   "title": "Épidémies en Nouvelle-Aquitaine : grippe et Covid, les cadeaux de fin d’année",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc0ZMMVp5RHNaZW42MlBfMkFHU1AxMkN5SmNMNXlrV0l5bzNYSm1QUkJyNXhQZ3h3WjlSdUtjckRtNXE3WlVPUXpGeDZZUEVVdVh3SlVYZWJvSURXU043M093TlB2YW05Wmt4M3E4NURzYnpWSExualo0bFlSRENRaUloeThuNG14RktWc0x1YlFmZDFOand4d3N4SFZDTUVOdFNVVVUxX2V3M2c1M3psYkdhZFJxcjJEMXBXTngwcGI2aGl0eTUzMFFCWDU5T0lGclFYcGE4ZUlDNUJubWc?oc=5",
-   "source_name": "La République des Pyrénées",
-   "source_url": "https://www.larepubliquedespyrenees.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-17T16:13:51Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "0c6b543317928e7f",
-   "title": "En Normandie, le pic de l’épidémie de grippe attendu entre Noël et la nouvelle année",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUUJDMUt0QjF4ZjEzUlQ5WGpBR0VCZFdST3dna25JSF9fV1JEb1Q4NGNWS191REV5UXpXTnIxTF9VS2xJNnlITXlwUTBCb29uV2FmN0F0OXFZZElla0w4bmF0YlZ0UGVMUC1JUHUybFJnbHhudEdYMHNzNjV4M0d3ZURjWktiQXFJTzBTczNRY3VlbTA2OWFJcFFOWVdHVm9RZ1k5UEVtQlFxTHItX2VRa2RhV3U4RTBHeHJURTFxNzNRMEJ0ZVhjdExSRFM4cUhW?oc=5",
-   "source_name": "Paris Normandie",
-   "source_url": "https://www.paris-normandie.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "épidémie"
-   ],
-   "published_utc": "2026-12-17T14:15:39Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-17T22:15:15Z"
-  },
-  {
-   "id": "fb84978ec80d0886",
-   "title": "La grippe s'installe en France avant Noël : les spécialistes appellent à la vaccination",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0k0cXU1am5ObjZsSXIxS3NuSENPWWg0eGdQT1BIekJ3NThueUQ4TFJScThiazRRLWtReW9STVlwRE5hSlFPODJBekg5V3NaaS1lNDVWSC1LS0hmX29yNkF0OGhtOE53WlZCQzBRYS1RVTJiSi16QlN1b05QLV95dEhWSHdzdVlwSng5bHhDVy1fSW8yUnJYVWxORFM5eVpHVHJHZGtCck1LUS1qQ1hOQktzMFJBcThnc3c?oc=5",
-   "source_name": "Sud Radio",
-   "source_url": "https://www.sudradio.fr",
-   "lang": "fr",
-   "lang_name": "French",
-   "lang_native": "Français",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-17T11:06:48Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-17T22:15:15Z"
   },
@@ -13394,6 +14462,154 @@
    "first_seen_utc": "2026-12-17T22:15:15Z"
   },
   {
+   "id": "13658665d7cd1c71",
+   "title": "Poland joins OPCW Executive Council",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzbkZ4Q0tpdmtCcVE2aW9iYkZXdjU1SXI3aXd3eEhzM2lBQWsteko3bHJUX19USWkzNGpfWUl1RmpzVzE4aVlOSTRVbXlpUElvYVZZSlBzRXdaRXJQd0dEbW10SlJsNFdHQjk3UGR2RDlucWdZ?oc=5",
+   "source_name": "Gov.pl",
+   "source_url": "https://www.gov.pl",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "OPCW"
+   ],
+   "published_utc": "2026-11-24T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "3053cf1f3d2fc4fa",
+   "title": "About the Epidemic Intelligence Service",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YSVFJeW9hREh5TUxxYl9XRjVYTnVjRHB4YW9IeFdwbXVJRmlJNU1sTVFQRVFLc0pMQTU2MmE2Rmd6Ty00SHNhbjVHLXRrbUJqeWRoVEZwOA?oc=5",
+   "source_name": "Centers for Disease Control and Prevention | CDC (.gov)",
+   "source_url": "https://www.cdc.gov",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-12-14T08:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "b5b4eb779751a602",
+   "title": "Five die in Kenya after eating anthrax-infected hippo meat",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNTRBT1Nqa0c1SDUydG9zS0NpbjEwOUUwTjlOVVUwYk5YYnlhVGZDd0luX3diX3V2LVNFSC03STlNcGUwaEZ1bW1OV3Jsa0hKZGRNNDVwcHBIX2hXUlo4TVlYQmxKNXFRelZodEhadzV6TU51YmJmSEtTbFZ2UFdPUDZ1c3A?oc=5",
+   "source_name": "AFP.com",
+   "source_url": "https://www.afp.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "anthrax"
+   ],
+   "published_utc": "2026-12-16T17:22:06Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "ded28ad24e6cc241",
+   "title": "The Middle East’s hidden cancer epidemic is a gendered crisis",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORF82a3p5T3pnRzYzVkR0SVpDWTRVTjJjdC02OW5RQU9QUmZWTW9LZkllUGp6YWRUZnRSWDVkZW52dG1xSi1MeG8yMkUtcFh2MWdPcEp0YkFGNmlNSlJ5eGRvNkFKd1d1cUxlTkFBN2V6VnNuR0hwZVFmX3pNZ1VQN2s0T3BrbkJHd0txMDVVZllQU0QyQlpBeElZbVhfbG1NNHMzcFpXUE9CZm9HeWow?oc=5",
+   "source_name": "Atlantic Council",
+   "source_url": "https://www.atlanticcouncil.org",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "epidemic"
+   ],
+   "published_utc": "2026-12-17T19:05:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "b53bf7a1a16c6643",
+   "title": "5 dead after eating meat from anthrax-infected hippo in Kenya",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbWlKWDkyenlYaXRGYWRMU0U3VTNPTWgtdkprcjRiMFVPVGNyLXFRTnE2WTlhRUtmUWV2US1RUDlaNHJfdWU0S2xIeXljRlQ0aEpsYkwwMmFTeWdhbjZNYlVUdzJlWUxBaGtXcUZhOTk3TmFtLXFvWTVvQUFVLUVHdGZrR2oxVlg2Ync5RXM5bUk1UFlZNnJaUVd1aWVmSTgtSmRmWkhDR3Y2YXgzckJ5bU5iSGZLQdIBvgFBVV95cUxQZFBuNG5zTDJGRDFJYml3M09mb0tkWUZ2RGZEM3VGQUFadjkzMTBNbkc0NWcyTjVmWWppT0drazlzeTVVUjhNbkg3OTVLZWl0OEVuQjI5UXFJWF9xaVZXOTNLcUhDWi15WE1ka2V2TURYVXVHYVBTZWRkZVlhS1lYeFQ4OWtxX0pWWnZ2SUswalNNaVNYWHA2V1Z0WURzeVp6RVAwNGVJWUp1SXBhSlkwbHpiMDdWT0VybU5BZjlB?oc=5",
+   "source_name": "NBC 5 Chicago",
+   "source_url": "https://www.nbcchicago.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "anthrax"
+   ],
+   "published_utc": "2026-12-17T15:15:42Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "4a84d63daa22948b",
+   "title": "Five die in Kenya after eating anthrax-contaminated hippo meat",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMnRtVkpUcExYZ2VFdnpsVXAwMnY2TjV0b0NPbERJR1JiMWFVcWU1RHBJWE5kQ043TWdGSUJONGtBS0MtM3BpWHJtM3kyUFprdUNTeG93R3JsTnZoaHQ1MkpQRHY2YUNDM3hhVWdrMVg1VHNzZGxWR09KZm0wbkhBREhnam90bk1wdTl2cUlDdE0xOFhPRW03UmpDcmhfLVZjeFNnMTh0WXBUakJSLTZqRHNRY1R2RU5X?oc=5",
+   "source_name": "AccuWeather",
+   "source_url": "https://www.accuweather.com",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "anthrax"
+   ],
+   "published_utc": "2026-12-17T17:28:54Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "b0fd3c3ab3def0e0",
+   "title": "Fatal anthrax outbreak in Kenya linked to contaminated hippo meat",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamthWjNNTjctMW4yQzBUOUZaRHJKSUxPN1ZBY0lNWm9uODZWcWtsS1BqUG1TQ1pJM0NMR2paa3JGMUJTU3REQmtaaEVUQUMzU1FIYmJFTHpXNl9hMjA4RkRVRzNqZ2lOT1d6ejZ0MGxRNTdBNmpVU3h3WEpWWW5hNzRjVFVzdmZvN2lTSzNXUXRvWUxuWWxIRFRYMGpFZjJwZ2d3TFZfMlFobk9PTEt4MDdfUG52NjRLOUdJ?oc=5",
+   "source_name": "The Telegraph",
+   "source_url": "https://www.telegraph.co.uk",
+   "lang": "en",
+   "lang_name": "English",
+   "lang_native": "English",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "anthrax",
+    "outbreak"
+   ],
+   "published_utc": "2026-12-17T16:09:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
    "id": "ec6f5f2733aea7ac",
    "title": "Anthrax: Inside the 10-Year Road to ‘Cursum Perficio’",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vSTNjRE52NlFoVFNGT1Nia2hZMFVkVXg5NXg0STlDX0xJYUFOczVUZmhDd1ZUZFdZSEt6TXB4eWVCOWxhSllfRWV6X2NkRmZacURJd2QxdnJRN2Q5S3dleEQ3Y3lEa0dJQzlmUUxlYUd0YTd3aFRPWVRWVGc?oc=5",
@@ -13475,6 +14691,212 @@
     "outbreak"
    ],
    "published_utc": "2026-12-17T13:19:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "8e0be57c142b5684",
+   "title": "Grippe : le pic de l’épidémie attendu pour Noël",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV0owb0dzLTkxUzJhbG9Ka2ZPNHZHblpTR193TEFnVVJSLWYtOWN6OXFFVGZfbEpFQndtdHRsZW5oVlh3X3J1cEVySko3ZkpmWVNrNzExRkV4azJiTEJpM2dzUHpZb1RCWVZhSmJ3cDg3emZmV2JzSFZGZ0ZhOXZyYkJxbV9mQnZaRXZLTjJSNWRoU2ZpSjNF?oc=5",
+   "source_name": "JIM.fr",
+   "source_url": "https://www.jim.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-17T16:05:22Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "d9f7d83d6e15ec31",
+   "title": "Avec les épidémies de grippe, de Covid-19 ou de bronchiolite durant les fêtes, l’hôpital se prépare à tous les scénarios",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWlBxUEFiai1EakY1M1EwX0YwOUhYRFhCMzZHMXRZQlhzaWR5RVU0cG1PX3ZYRWhPdGZzMjRUVThZVW53a3A0NF9rYzNSMFpkWWc0cXZ6cGx2VURuZllseERNcmRSbkZES1B6VE5jdE1sYlJjeGNyXzBFeXJvZnExUnpxVkljUEN1NTJDZDBKbVVVLUFsczZyNldXZEtsMVFpeXAyS0tsMHdxMU9lSGU3OG9jaFF6QmtLRVhXMGxuOHRaa3FuYl9nRS1oZmpvQXNyNm0tbUp6ellIOUFKaVpoQktkakpVTmxvb2o2eVBiMGlQUnhCcnlrVmtSbk44M3oxZnExWTZabGJFcU9H?oc=5",
+   "source_name": "Le Monde.fr",
+   "source_url": "https://www.lemonde.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-16T18:30:02Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "62ce21449d0e7859",
+   "title": "La peste noire, l’une des pandémies les plus meurtrières de l’Histoire",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbEJ2bjNfLUZXM1d4YXdfbUNjTW16a1dUUl9GZTN2d056Nm1XekF0bGhPblk0R2tITlhEYWJhLVQxNC1OQlpVZDhmaHl3cXNrcU9ORzFBcXZtV180UFVtT0wwakxHbTRrVXRZaG1mMzRjc0JVYWh4X3JJU3BFcFpWVHdiNEtJUWJieXJHeHdNVjBNMDd3OVZPbFJJbE03cTBuenB4WExScUlmNXlkdlB0eXdFbGY3T0tNV0drbG5vejJUSWJkaXp1dm55NzRrZFA5ZWg0dk84TGd6UQ?oc=5",
+   "source_name": "National Geographic",
+   "source_url": "https://www.nationalgeographic.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "pandémie"
+   ],
+   "published_utc": "2026-12-17T15:09:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "d12591c8da7b0a7a",
+   "title": "Grippe : l’épidémie s’étend à tout l’Hexagone",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFlfUDJSdEV0STZQeGZwSlllM2VYS21BZEc3bHl5TlRoV29TQzBRYlB4di04c2o1MGk1SDBIRnJxelJZUTFWYng5Q19TYURfT0RsanIxX0p2TzY0UWdjMkltUWFiOWF6SllMZEFoNnlRenNWWi01bUliR2pjNk1HYlNaeURlbU10c3N2S0hCZmZNcVBMaXdaVUVLTy1TRE0?oc=5",
+   "source_name": "Pourquoi Docteur",
+   "source_url": "https://www.pourquoidocteur.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-17T13:25:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "90b73f12929f6555",
+   "title": "Grippe : ces gestes à adopter pour limiter les risques de contamination pendant les repas de Noël",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSmRFYVhiOERCSFh6T25odVc3VmY5N1ZrU0ZJTkNvUXk2RmVmdV9ZWXNKcGtKQjI5Q3htRFNKdWdCTVp6WTFVYzBaSEJubGprc01rb3lUSFBlaHZIY2tCMUxicHZQZ1pjZTNtcGVhd0Nzb0k0eWpQRVpaeF9ESUdhM2xBWXNwdms3bk5xUmp6MkxUeFRNU3YzeFNidjFOQU9Wb1lUV29FSktLT1VpV0o0UkVKS0dIVm95?oc=5",
+   "source_name": "CNews",
+   "source_url": "https://www.cnews.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-17T17:46:23Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "a9dcb138967448e1",
+   "title": "INFOGRAPHIES. Grippe, bronchiolite, Covid-19… À quelques jours de Noël, les virus hivernaux menacent-ils les fêtes ?",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS1hqRThxdVA3bEtRNDVFODFRN3ZXcWNvNjZfM0NuWmlaRjlSekhaa2lKOERJSktkUUhReUtvd1dFTDVvXzBnc3hrZjRVLUZxWWxDeU5OM3gzem4wMGZJRF9IcTVOZ3R3V1VZUzBJck5SLU5VemRNM1owc2FhZVN3ZTVmejFrR1luUkV4RHhzZ3otZmx1TzIwY3ZwbXRCTWpnLU16azNUWkx5akNCaDN2blNYcmtYWWJMS191VWp4WHJ2eHhFVlRvalJpaUVQSlJpYjBHZ0VRMzdYc2MxR21WQWtRY1Y3MDItdTV4bEdLUWFUaXFNeHg3bGpiZEZCYTlPUDVKeXdXUDhUT24x?oc=5",
+   "source_name": "Ouest-France",
+   "source_url": "https://www.ouest-france.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "virus"
+   ],
+   "published_utc": "2026-12-17T15:17:19Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "f9e69056c0ebdf5e",
+   "title": "Grippe, Covid et bronchiolite: la crainte d'une triple épidémie dans les hôpitaux pendant les fêtes",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZkRBbTJtSFFJcHJYcmdkWDN3RzE0NXZKWExncGdPU2dGdWJJUWNLcnVwV0IwZ2s3MndVTWtPT000UFdtQkhKTUpRYkxoN2pLMHBBeTFGNEJnSDlqdnJNeVhuT2tMMlIwazlDVldsYmVjTHJHOU1Oa2o2dTR2YzVhWDgyeXU5VTFTYVdUX2pUNHNIZVVfNDhFMlRTS3Y0ZFh0UkVrSkV2aXI5bDRmTkJkN2s3OGhUYVctMzRsYzJvT2x2eThhU19kOVF5akpNVXpuOTJ0MlZoSU5MbnZJQ0dz?oc=5",
+   "source_name": "BFM",
+   "source_url": "https://www.bfmtv.com",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-15T06:52:49Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "1ee272eba1ebc58a",
+   "title": "Épidémies en Nouvelle-Aquitaine : grippe et Covid, les cadeaux de fin d’année",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc0ZMMVp5RHNaZW42MlBfMkFHU1AxMkN5SmNMNXlrV0l5bzNYSm1QUkJyNXhQZ3h3WjlSdUtjckRtNXE3WlVPUXpGeDZZUEVVdVh3SlVYZWJvSURXU043M093TlB2YW05Wmt4M3E4NURzYnpWSExualo0bFlSRENRaUloeThuNG14RktWc0x1YlFmZDFOand4d3N4SFZDTUVOdFNVVVUxX2V3M2c1M3psYkdhZFJxcjJEMXBXTngwcGI2aGl0eTUzMFFCWDU5T0lGclFYcGE4ZUlDNUJubWc?oc=5",
+   "source_name": "La République des Pyrénées",
+   "source_url": "https://www.larepubliquedespyrenees.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-17T16:13:51Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "0c6b543317928e7f",
+   "title": "En Normandie, le pic de l’épidémie de grippe attendu entre Noël et la nouvelle année",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUUJDMUt0QjF4ZjEzUlQ5WGpBR0VCZFdST3dna25JSF9fV1JEb1Q4NGNWS191REV5UXpXTnIxTF9VS2xJNnlITXlwUTBCb29uV2FmN0F0OXFZZElla0w4bmF0YlZ0UGVMUC1JUHUybFJnbHhudEdYMHNzNjV4M0d3ZURjWktiQXFJTzBTczNRY3VlbTA2OWFJcFFOWVdHVm9RZ1k5UEVtQlFxTHItX2VRa2RhV3U4RTBHeHJURTFxNzNRMEJ0ZVhjdExSRFM4cUhW?oc=5",
+   "source_name": "Paris Normandie",
+   "source_url": "https://www.paris-normandie.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "épidémie"
+   ],
+   "published_utc": "2026-12-17T14:15:39Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-17T22:15:15Z"
+  },
+  {
+   "id": "fb84978ec80d0886",
+   "title": "La grippe s'installe en France avant Noël : les spécialistes appellent à la vaccination",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0k0cXU1am5ObjZsSXIxS3NuSENPWWg0eGdQT1BIekJ3NThueUQ4TFJScThiazRRLWtReW9STVlwRE5hSlFPODJBekg5V3NaaS1lNDVWSC1LS0hmX29yNkF0OGhtOE53WlZCQzBRYS1RVTJiSi16QlN1b05QLV95dEhWSHdzdVlwSng5bHhDVy1fSW8yUnJYVWxORFM5eVpHVHJHZGtCck1LUS1qQ1hOQktzMFJBcThnc3c?oc=5",
+   "source_name": "Sud Radio",
+   "source_url": "https://www.sudradio.fr",
+   "lang": "fr",
+   "lang_name": "French",
+   "lang_native": "Français",
+   "dir": "ltr",
+   "domains": [
+    "biological"
+   ],
+   "label_confirmed": false,
+   "matched": [],
+   "published_utc": "2026-12-17T11:06:48Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-17T22:15:15Z"
   },
@@ -16445,193 +17867,6 @@
    "first_seen_utc": "2026-12-16T21:13:47Z"
   },
   {
-   "id": "defe8022207aa2a1",
-   "title": "RD fortalece liderazgo regional con ejercicio Chemex Grulac 2026 junto a la OPAQ",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1FzNHFEekI4cG52SVVqejlaX2k3MGJwZzY5VDdPdGJUSjRzcWFwc3NTS2FRRFF4MFlUalE2aFlrZzBPVEphT09oS04yajdaSEdCb1FWRWFwWjdVSWhmZjJTLXRmQWw2UU1FY25lUzlwakNwc3QxcUhlT0xTd3ZDLXZxNVJYT3h6YS1WX3cxYlNkd2FIRjVwTzdOTV8xdENBc0pDRG5OQWZnOWY3TDFVS1N1SHA?oc=5",
-   "source_name": "Presidencia de la República Dominicana",
-   "source_url": "https://presidencia.gob.do",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "OPAQ"
-   ],
-   "published_utc": "2026-05-07T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "88acc1e73f577de2",
-   "title": "Cinco muertos después de comer carne de hipopótamo contaminada con ántrax en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNU13aUxmbnBwSTB1blIwaS1kQTZabU5sb29WWkxqaGotRXYtZlNpQ1FLNERRLTRWU0dsd2drdmNtVkxScWhiR1F3Z2dHR2syUDNZNUFqS3ZwSURRanZlSDhkUkt4b09XcWYxZHo0NVJiR29MdnZVSzItWHdxSzdNaDBtZm9TSENSWVhvYUkyeVdQZnpZa0IxazhYeDVYd1g3RWg3aWJRZ0VqdzljUjF0Uy1R0gG3AUFVX3lxTE1FeE1PSnJvQkRUaTlXaHhHeEZSYjNmaUJGWkV4TXJwRXVSNFFFakVzcHBJWVpFWDg0Q1RvQlpMTkdJeGtfbzFycXlocXdvbV8xaTdQYXBCWEZtUTdLU3VyVTBXMFBidk15SVlTdTFGcGV0Y01hLU9XVDU5YkVmd2xxYnJVdE5HVFFqYWEzVm1KcDFfN1ZzbG85QjVHb003RFFueUR4R3lPXzhydlUtSjM4eWxsbVkxOA?oc=5",
-   "source_name": "ABC",
-   "source_url": "https://www.abc.es",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T17:33:28Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "32abfab62cd95376",
-   "title": "La Fundación Arena combate la «epidemia silenciosa» de la soledad no deseada en Andalucía",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1p4a25Lc25pVmRXRmxVX2xqLXlta0pYWVBaYXFtUjRXQktvSWRPQUZuQ0IxcHBrNnVnalh0aTRqMWYwc09YaDYtUjVpZGpnbWplXzMtSWcwQ2VJWVgxWWhud0t4dG1BS25fSmdqcVdBaUxORTkxNVByT3I2c1NWTFpHeWZSdnNzQndDU0V2UVBTTlVRa0NMZElhdWp2X2R0Z2g1aERzcVBOOUpZ?oc=5",
-   "source_name": "Canal Sur",
-   "source_url": "https://www.canalsur.es",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "epidemia"
-   ],
-   "published_utc": "2026-12-16T09:36:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "cd72fcb7ec4867b9",
-   "title": "Cinco muertos en Kenia por comer hipopótamo contaminado con ántrax: hay más de mil personas en riesgo",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmFwMDE3WDBLT3JZbUZwTFZyWElQS1VJQVZEaXFXVDY5VTdhQTRRdFF3NEFUekUtV2xZdTJ3SFBzVmtPYnk4Vm1VLUhXa3F4S3NIUzR1cjVwN3p6bHpCV0xJcGVJRTJHYW5uMHFvYmEzT2ltbDVaWEpydnpkZ0tuV1JZSzJJXzItLTdrMUJvR2FFZzRuVTA4?oc=5",
-   "source_name": "El Confidencial",
-   "source_url": "https://www.elconfidencial.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T12:46:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "e86098aeb903098c",
-   "title": "5 muertos en Kenia por comer carne de hipopótamo con ántrax",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXRhSmNGTWtyY3ljeHFqSktvVmdiaGR3N1dpZWVSYnJQOW0tZ2pOUGV4a0tBNUhxRFZlWVp0bjFfOXdZc1JXcUVOeHA5TkNRdzdqdU5RZ1hIZDhld1YybnRvRGNXM09NN2swQ1VOM3loaUlXNVVIV3ZnS3NWdXZVS3BxVmVVQQ?oc=5",
-   "source_name": "Euronews",
-   "source_url": "https://es.euronews.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T09:37:28Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "c7011f106520314e",
-   "title": "La gripe ya es epidemia en Burgos e irá a peor",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjJpU2lGc0Zpd1RZaHdhYThTN0VydnZKc21CS09QNUotZmE5aDdhR0hpUTh1S0FFbUhReDNHSzNPZmpmdTNaamt4Q1A5T0NsSXczUFduU0dmSHRObUpJTi1IN1JRUDJ0UFhCWkRRRHU4SlAwb2h4Xzd2a1pjbzBLVTJEYnJUNEtid1lrYXVTdEk4SGpUN0licGg5SzgxRFpzTUR1NkpHR0dxMjg3dXZ5VENrX0o4Z1VYVjVBMTVlbktHS2ZneTc0?oc=5",
-   "source_name": "Diario de Burgos",
-   "source_url": "https://www.diariodeburgos.es",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "epidemia"
-   ],
-   "published_utc": "2026-12-16T04:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "22897d5cd27559dd",
-   "title": "La gripe supera el umbral epidémico en la Comunidad de Madrid: «Todavía estamos a tiempo de vacunarnos",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM0lqYjByUDR4amdWdHlDOUZzYk9HSjdwUFd4OGptRk8xZkY3UW02WDJGaWM4akUwZ2tCUWNheTZLUEhhM3d3RHYxZWJ6dVVXSHk0T2xUY2dfMW5sTEFOQURwQzJfMmM0S195a0k1UkZPX1k0S2FfNGZyVldCbjlBbnhjTjdibm5ZbGtYUjFLcGlPRE1aa1h5NXpTajhFVVViTWRDUV9QcEZKZ082Vkx0QzBOSG1QQkk?oc=5",
-   "source_name": "Gaceta Médica",
-   "source_url": "https://gacetamedica.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-16T09:38:23Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "3bc9c8b82753d595",
-   "title": "Un patógeno periodontal favorece las metástasis en cáncer de cabeza y cuello",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFtU3piUjRmX19wOElTZHNyT2dwanQxMnp2Y00zcVFad1ZtSEU5RmN1YnN6S0EwZkF1bWtnaG5idEk1SHRnVnRONDBVbkdjM2RCYkxUYzZxajJYV3ZWS2l3Ym4wajdqUENuLWtaV0t3RVdCQUJpZzQ0Y3hOSXBZTkZWVzY2cENxczd0NUZZMEtzMjY3bVJOZW9aM0RRVDkwX3ktdUNIT3Q2aFI1UHhFdlhoc0tlb2xLNkhYMk9HWdIBugFBVV95cUxPV203U3ZzMEktU3NXeURCV0VQbHVjdEVpZ282cldONDdsMzZ1UlBUbEt2Z3hONWJkZDZhczc3MkVza1ZTc2EzUVZ4OGQ3UEN4MjZkUGJaWFMzSWpDeGQzUkNJWU13bFJGNFBGakNBWjhKODFlU0dMelJ4V1RRY21ySkxGX1FlenpmbEQ3Qnh5QWQ4ZnlQY09KLVNySVUzREdQWDNtekhXdjIwUFpEYVJxa1VqQ0pQNnloU2c?oc=5",
-   "source_name": "IM Médico",
-   "source_url": "https://www.immedicohospitalario.es",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "patógeno"
-   ],
-   "published_utc": "2026-12-16T11:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "395bfe15a5435d14",
-   "title": "Carne de hipopótamo infectada con ántrax mató a cinco personas y envió a 23 al hospital en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZHhZN01XbVFQR2tneXUwYzNQeDZ4NlVGcU9DSF9aRHZzYzBTMGpOZ053V2FuQkNGYldLQl9oSndyVU5Ba3RGMmVZRnBBNndnZzhQdzJOTTREU1BkUEo2My1wVjQzZXBsYkNoNUlkVUtQMDlMRllVRk9yNU1FLUFNVXYwem9JaW1DMHBmZHNEeDV3cHd4WFhVbEQ0Y0JLTElzMV85enNFcVFUNEd2RXBOaWRMQ1pVYmtNR01qeXpHX091OWtIZUdocnJfMFhlQUVhbEZ2ZXd4N1U4ai1PLXhF0gH6AUFVX3lxTE5HOEdLdktXOHFYLVBGMURIZkhrZU80VTJSUVdIY3ZQT2x6ZnhyTWJfUnFqQjYzNmJlUEE2VmMtd1o0dExnTURqZlhDZTdsN2w1OXBJZ040YkFmbDl4V2hqYkpablJDSjd3c0Z3UFdFM3k4dlZ6VWRhU0RxRDNfckZrOGZWVXM3aEpFel9NaFdZamRacVJtSFNVTmhpVFhvdmIydWlSM3ZqRExodjFXbzVhc2FyVzg2UHRPeDVpZ2JFdVpnazlnUmN3UXB2RC1tNkF6TGVfdVNBRTJndTlJX1lCcFpVZ2JiNE4zSGNMUk5zeFozc2t3SmI1Nnc?oc=5",
-   "source_name": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T14:23:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
    "id": "08ee6298d6a1ead7",
    "title": "جلسة حوارية في معضمية الشام لمناقشة مطالب ضحايا السلاح الكيميائي #تغطية_ميدانية #شام_إف_إم",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qMkI4MUtSTmhSdXc5TVJNQ0ZyQldpaFVXWFlVVF82MTFoUGlTYUxVWWo2djktU1FqbUt3?oc=5",
@@ -17185,48 +18420,6 @@
     "السلامة البيولوجية"
    ],
    "published_utc": "2026-12-15T21:44:22Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "05660cd7d4e3f008",
-   "title": "يستعرض ين كي نتائج نموذج تربية الدجاج التجاري القائم على معايير السلامة البيولوجية.",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFY5UWp6YldpSXJWb3o1U1BYbmdvamhSRU1aNHhmQS1QbjJCUzM1bE43YTVQODJYbEZfaERVdWxvOW9tcU1xV2hESHF2U0QzUkFscEpNbGVlbnp1Yjh3RnI2cEk1aGZFa3lNQ01JV1JFeHhWczlSSGhKSUpHdk9ZOHQ5M0l3N3JDeTNLelVjaGVjcFpUME8zdm9aV1dBZ284NkE?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "السلامة البيولوجية"
-   ],
-   "published_utc": "2026-12-07T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "3cc6a7fcab24218f",
-   "title": "زيمبابوي.. العثور على 12 حيوانا من أفراس النهر النافقة مع الاشتباه في إصابتها بالجمرة الخبيثة",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56Zko4M0oyaDBSSFlKMVF4MGlZZFpkT0xlZGFvdG15VmhPY0hpTHlNY2QyUlM2dktnUTJ0ckYyRUY1NENPellpV19PajFCRmF3ekZv?oc=5",
-   "source_name": "شبكة تواصل الإخبارية",
-   "source_url": "https://twaslnews1.twaslnews.com",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "الجمرة الخبيثة"
-   ],
-   "published_utc": "2026-12-15T05:59:20Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-16T21:13:47Z"
   },
@@ -20295,11 +21488,32 @@
    "first_seen_utc": "2026-12-16T21:13:47Z"
   },
   {
-   "id": "807d8a4c97f30248",
-   "title": "Mueren cinco personas en Kenia por consumir carne de hipopótamo infectado de ántrax",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHkzOVVENjl6dl9OYzd5R0V4cnhOeHBMd3QyNnkyR2trXzBxTVhLNlNwOTRnTC1SQWIwMjFYNlBhb1NvclNlRENNbm5EVzZVVWRySFc0MEh0bWU5WnhYZ3ZFUXczZ05RZmpPZDg2ZjlabWVMOTlKOVFsTG5XNGRIdHZzeHh0SU0?oc=5",
-   "source_name": "EFE - Agencia de noticias",
-   "source_url": "https://efe.com",
+   "id": "defe8022207aa2a1",
+   "title": "RD fortalece liderazgo regional con ejercicio Chemex Grulac 2026 junto a la OPAQ",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1FzNHFEekI4cG52SVVqejlaX2k3MGJwZzY5VDdPdGJUSjRzcWFwc3NTS2FRRFF4MFlUalE2aFlrZzBPVEphT09oS04yajdaSEdCb1FWRWFwWjdVSWhmZjJTLXRmQWw2UU1FY25lUzlwakNwc3QxcUhlT0xTd3ZDLXZxNVJYT3h6YS1WX3cxYlNkd2FIRjVwTzdOTV8xdENBc0pDRG5OQWZnOWY3TDFVS1N1SHA?oc=5",
+   "source_name": "Presidencia de la República Dominicana",
+   "source_url": "https://presidencia.gob.do",
+   "lang": "es",
+   "lang_name": "Spanish",
+   "lang_native": "Español",
+   "dir": "ltr",
+   "domains": [
+    "chemical"
+   ],
+   "label_confirmed": true,
+   "matched": [
+    "OPAQ"
+   ],
+   "published_utc": "2026-05-07T07:00:00Z",
+   "via": "gnews",
+   "first_seen_utc": "2026-12-16T21:13:47Z"
+  },
+  {
+   "id": "88acc1e73f577de2",
+   "title": "Cinco muertos después de comer carne de hipopótamo contaminada con ántrax en Kenia",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNU13aUxmbnBwSTB1blIwaS1kQTZabU5sb29WWkxqaGotRXYtZlNpQ1FLNERRLTRWU0dsd2drdmNtVkxScWhiR1F3Z2dHR2syUDNZNUFqS3ZwSURRanZlSDhkUkt4b09XcWYxZHo0NVJiR29MdnZVSzItWHdxSzdNaDBtZm9TSENSWVhvYUkyeVdQZnpZa0IxazhYeDVYd1g3RWg3aWJRZ0VqdzljUjF0Uy1R0gG3AUFVX3lxTE1FeE1PSnJvQkRUaTlXaHhHeEZSYjNmaUJGWkV4TXJwRXVSNFFFakVzcHBJWVpFWDg0Q1RvQlpMTkdJeGtfbzFycXlocXdvbV8xaTdQYXBCWEZtUTdLU3VyVTBXMFBidk15SVlTdTFGcGV0Y01hLU9XVDU5YkVmd2xxYnJVdE5HVFFqYWEzVm1KcDFfN1ZzbG85QjVHb003RFFueUR4R3lPXzhydlUtSjM4eWxsbVkxOA?oc=5",
+   "source_name": "ABC",
+   "source_url": "https://www.abc.es",
    "lang": "es",
    "lang_name": "Spanish",
    "lang_native": "Español",
@@ -20311,269 +21525,16 @@
    "matched": [
     "ántrax"
    ],
-   "published_utc": "2026-12-16T09:53:06Z",
+   "published_utc": "2026-12-16T17:33:28Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-16T21:13:47Z"
   },
   {
-   "id": "2a764ddd2fd350b1",
-   "title": "Cinco muertos y 23 hospitalizados tras consumir carne de hipopótamo infectada con ántrax en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaThyWWdYbm5Cc2ktbnpNZTkwSktrdTVqZXJPV1pTaFhWNFE5NGY5d1NzRW1XYnIxMXhxdjQ3M1QzX3FTUmNOQlNNbEh3T1FrMUpWYjVmaVNNLWVtTXF4ZWE2ZjNDZlo3dnZKUzNlQlF4RzUtVlZfTUQ4R1pVdEk1TjBIdjFIWUNBTW9IUk52eVBSa3RQVVJMc3YzR3NZeUdNMUtFXzVLY0N0TG9KbTNDV2gwRHhvTFUyUDBfSlp2U2NHNWZnQ0s0T1JQVHFqczdYOU9LZklHQkNRekXSAeABQVVfeXFMTjNRMEkxeUlXemlXTXZmU29IMEcyeFAxMzNHWDFlaHR0Zm5CSjlDbEdteW03S2Yza2hyX2Jldlo5dHpCc29hUzg4Rzh2NmJDTW00V2hoYXlya0Z0VEtDS2NSaFc4d0NxUjlSaFByTkZKZThkZm9UU0dEUkxKa0x3S1Y5bG02TGVTMU1UY2d0MU9vaVlGbzd2UWhwN1RlY0Q1dVYyMnhuM3gtdnJQejh1NWJPRzBvMnJCSjZtaVNqQUN0eFBhSzl6NElCOUJUS2Z2U2w2a2tWbHNmRmtoNW9oNjE?oc=5",
-   "source_name": "20 Minutos",
-   "source_url": "https://www.20minutos.es",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T16:56:15Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "fc70bc41bed8e158",
-   "title": "Carne de hipopótamo infectada con ántrax mata a 5 personas y envía a 23 al hospital en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUV2RjFpamRoLXZfVE1fMHdDazlEaHhaZjBEQ2s3TF9jZkkwblFGZnl6ZFRVODc1SXhPaDl3dmVwZ2g5R1EyUGgxYXF0MlFzWG9uYTBaLTJSZHBjZXhjSjZzcmNfdllWWFJoZWllb2g1ZHpmWndOVm82OHRaUlhobmRwM2JEOVBDUDZ2Yi00Z2g1bHdwODFjQ3ZEdmY?oc=5",
-   "source_name": "AP News",
-   "source_url": "https://apnews.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T14:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "454f93daf752304f",
-   "title": "Cinco personas mueren en Kenia tras consumir carne de hipopótamo infectada con ántrax",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORUZPUF9xNGk0RHRhLXZKaDh3LXN0b3FEbHRzbjlGS2dyZmQzV2lFMzJJRF9ueU55UGRfLVotTTAwNC11bHRSM2NDazhUM3BHdEJ5U3h3dHcybGhScFVIb00wQzFXaVhvemNjNDV5VTVOTEx2dm1mZUp3ajhoNjE5MzlUbndoUzN0RDNsNGRqVmZWd3JEWmpaZ05UVVE1cF9HTUJjQklBNzVVZTFkMldXZ240SldnYzd3TFlBTjM2ckMwNUFEcFHSAcYBQVVfeXFMT0F2ZEV4dkhzRUV6V2xnQzhsaXlEVk1LMG5TU3dweGhzT2h1TENtZm9sOXVRWHN1ZG9nLTdidE9qbkliLWM5NGg2OVZxdC1IMk9pa3NyS1Y4Y2dfaFNwdFFTSzh5MVNOQVJnaWo4bk52cTNhMVlXR0NPUVR2aFJYeEwwWDg5c3hPaUtjcW9WNURDWHd1dTBzYnpWd2oyTEVndG9EOG1PS1BQUThWXzhmV1ByNkZJTmhIY21QWnNYS1ctdDROVVVB?oc=5",
-   "source_name": "MARCA",
-   "source_url": "https://www.marca.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T20:50:21Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "14cb24e3bb01dd51",
-   "title": "Una niña de 12 años, entre las 5 personas fallecidas tras consumir carne de hipopótamo infectada con ántrax en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGdaSG1xM1RyeEVTUmJ0ZzhHVXlQakNiNXRVXzlrbFFveVhYbzJFVTdhRFY5X0NoRVlfdlhjc081aFhKWjBQN1dzeVBOU3FvQXpuS0VNZDNxczJuRHFseV96ajRrcllPREVsakdQSGs2aU5vQ1pQQlNqYmU4WTZDSUtOLXVmZXRnY01idlhYYnBfTjdLY1lEN3YteE1EMnY4LWdFVVVtbXkzS0F5YTF5emdGSEJ3LVpQWFdhbWVkaWE0UWM?oc=5",
-   "source_name": "Telecinco",
-   "source_url": "https://www.telecinco.es",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T18:40:34Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "0049ddbc5f7c0134",
-   "title": "Cinco personas murieron tras ingerir carne de hipopótamo infectado con ántrax en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZTBmcFBOeTQ5aWhrMTZUbDBkYUo3Tk5MYmg5bEVpWDZFUW0yMU9ycmtKVkJMOUtudzZoMEZFWjZyQlVqNzM5UmltZzBrWWszZ2pIZW9GdnRNSTBwT0V4Mk40N1lEZ0ZDWXNqWGdrblRGWTg2MGN3anM2UWtNOG1iNnV1dmVJWFFIQ1ZScVB2eDRHRW5KeE5MM3BHZ1NVcElBWC1QMmw5bzlJVjNIVkx4X2RnaFExZ2ZlemY4RS05ekxnX3VoUVNaTA?oc=5",
-   "source_name": "Noticias Caracol",
-   "source_url": "https://www.noticiascaracol.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T16:18:15Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "d10cccba64de2106",
-   "title": "Alarma en Kenia por un brote de ántrax que causa al menos cinco muertos por comer carne de hipopótamo infectada",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOazJpZmo2MlBEWjJVV0lpbTJEdUFiUEtsVkZlcDlrUGMtSlRablZ4TWl3bTlQUGE0WEU0Q050dXhJUjNnRnRhZVRmTU1nSTBfNURLM2lSX3VVUkZGYTFaaU5VV19USldLX1FyYWphcmlpZzc3TWxwMGtjQzR4b09LY1VOR3RuTFJzd016VFBKVF9uSkwtTVpTbWhEcXkwZ290aE0wNDZBUWJFWEQ0YUN1YzZtUWVaSmlOMFRmeFpjSU1mcWZHUW9NSDhnQVdjdDlCR3k2UjNnOTBkSnVZTkF0MNIB5gFBVV95cUxNVGcyTl9qMF9mRjBLLXhHM0QxQnhLcHhFOTNqUkc2VkxsZ0ZlNm90ZkMxSEdEWjVxNFkwWThscU01NlRrNVNvdWpzWUpRLVNfSkg0ZEF0cG1IOFFxa05WVXd2YU5uQ1dSWjZ2ZWlVSXJqbHZ5UGtHMnVNWkxtQ3REVENKSXY1R0h6ZjR0NFQtZ0xJLXdnTHZDOGtYQ1ZTZlVLRFNoQ1VrdlVadE1fdTlQVEVoY2xFU1ZOMEtZMUo2Y0E0bzAtLW5rWlY1UWRhMlFBbHZPVi02dlllUXM1ajVOVVBSYW5iUQ?oc=5",
-   "source_name": "El Progreso de Lugo",
-   "source_url": "https://www.elprogreso.es",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax",
-    "brote"
-   ],
-   "published_utc": "2026-12-16T09:44:23Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "ad3636bb1b2233cf",
-   "title": "Una comida terminó en tragedia en Kenia: cinco muertos y 23 hospitalizados tras consumir carne de hipopótamo",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzRsY3p3aTREZEM4VFZXRWNTUDR4SzFwYU1nTk51bUZwOENYbjlXall3a1oyUW8zOEpCY1dBTm5tN3JGcmxPVWFpR3VnZ2VxTmg5bEtqZnotYjc2dkJyM0h6WEZTdGtFT3ZjVVltdHhjMUlCc0oxbzU1VW84SHd5QnZhbVJYWU1FT3lSSGRYTzY4eURzNEZVU0pCdEczNmF6ZHVnN0ZUTTBDTmlIRXZWZUZnRlpTY3VmYTBiU3BKalo5ZzR4MVRIcHBlenhYeGNrMGNfSzRTLUtSZjdaa09tTWVnZmc5UWlZYzg3anRn0gGIAkFVX3lxTFByLUJRN3EtdHFZUUo0cXZzWVpzSnh6RThCclhuQWowd0FLVlJtWkdiLWRSdjZaUGNNQ0MxYUl3TlZfckQ0LXNBTGoyQlFUeGhCTXhYT3duYXE0VDBldjh3c19YTjRCVFVraHNlYnlSanpsMHpXOG42UGNPWDhfakl6QTZGZ2ZSNjJta2xnZHlteW1pcXVfdHVzeFVVUENzYU01MVN4NkRIVF9QT2tfZEI5R1A4U3JLcXl1RFY5MEhyTHFPbUdXVGQ3anAzSG03TGQ0dnhocDFTQXhqTFNwclFLMTRfMVkzanYyckFic25vZXVxN3p1V1A1Wk5WR1oyWkQ3YXRjZmZyQw?oc=5",
-   "source_name": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-16T16:17:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "6348b0f36e098a1c",
-   "title": "Cinco muertos, 23 hospitalizados y más de 1.000 personas bajo vigilancia: cómo se originó el brote de ántrax tras consumir carne de hipopótamo en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMms0XzhoVl8wcHhLVEtCUE1HYnZQc0s2T0JtTGVSRURjeXFsWFRteXQ5SUY2eDhYbV9JbThKU2k4U0lVQ244cm9Sd3dOemlWTEJSNE85UkNrRDY1bDl6Rk04OHd0dW1uQnNVTlJKdkJlcXBaNF92SEZHSHpsX0JhRGpleHdWRHlBRXFkVGRtSllJU3NTUFBpcFpwX2UwZW92YlpvTjcwakFCZ2VleW9wYk43WTVKenBwWmc5TW9OZHIzc2RYNTZ6ekc1WDh2S25zUE5wY0hqaktCX09CVk5EOHNTUldIc2JEYkZ6TEJjVdIB9AFBVV95cUxQbC1oQzREaVBlR0VBQVVpVHp3VlRHQVJuU1d4SHcxM0ppVW03OXQ0bkhVcG1QSjRVRnBrWm9RdFFYcXQ4MVNNZ011dU9pYVI4M3VaX29oQ0Y3c0ZySDN0Q3VSRE40c3JIM25vNW94NHRYdjJ5blhPaGd0MUlUMXNJaTVyVmFGSE0wa0ZHMDEzTzNQaWNpaG1wTEpoTENpYll1MXg5MW9qZGE5SXBPd1p0MzdiaFRVdWwxa0d2ZS1kSDhGbGRlQ2tVVF9jZ0dHTk1DNWNRSWdGTVNvajl5SUdGelJZcV9NeG1Bc0pueGp5Wi1CNkU5?oc=5",
-   "source_name": "Clarin.com",
-   "source_url": "https://www.clarin.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax",
-    "brote"
-   ],
-   "published_utc": "2026-12-16T18:18:21Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "25003ee64b3a9a16",
-   "title": "Una niña de 12 años entre los cinco muertos en Kenia por un brote de ántrax tras comer carne de hipopótamo",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTE4wSTVDTUNCSWU3Q2pxVXAzQU9tLXQ4V0gtSnpJS2NQeWxicUlHRFA0Yy1RdEpQdnkzS0dJUFZtWkNOaC0xRjhZWmVOamotZDNnQWFvWTFJc3dFdFZaZWk3dHN4WWk5eFE2UzhZWDYtQ0ZYcUVaY09qWmZYN1dMZC1LbFB0b2s3MEZVazJDd3dMWDJEMFBjelc3VWc2emlvSkpzLQ?oc=5",
-   "source_name": "EL PAÍS Uruguay",
-   "source_url": "https://www.elpais.com.uy",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax",
-    "brote"
-   ],
-   "published_utc": "2026-12-16T18:05:19Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "41ab7f64687fea85",
-   "title": "Carne de hipopótamo infectada con ántrax mata a cinco personas en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPai1aZDlOV21GQ0pZVFpLMXYzV1VybUhNdkl5cG81bE5xT2p6SldUQjVXVnlPaWJtYTVEQzN1emFGZjg4clEtUll6d2FHRWpNeDRnMmQ2bUgzdUU2blU0VTA4UmtlaFR6Tm80aDl2amV6bFJodFNhQjdYbjJ4RUtMdWZJUE1rR1htcGxLTEtUUUd5SWpDM1NPSlI4cFdGLUpUdW83aUVMVmo1ZzJkajU2LXQtOXRFM1pHLUt6Rg?oc=5",
-   "source_name": "El Nuevo Día",
-   "source_url": "https://www.elnuevodia.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T11:44:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "b566870f5d152c09",
-   "title": "¿Es seguro comer carne de hipopótamo? Los 5 muertos en Kenia por ántrax que generan preguntas por invasión en Colombia | El Colombiano",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRTRqXzhRUEZaajA5bmxuSENJUzdXR1dmWTVLU3RvZHFPVVFra0w4aVJrMlpqZVdvM3lDZnFFX1p5VUMtSTgyMDZCVGZHQ2JtaTZ6MDVzOElkNS1jYTBjM2dnRkFIRFMyNTU0TXIwTDhPOXN2ZGc0NzJVZUFuNFFYQWRYaHlxaFRFTjBVTnhWSUtsbjNtaUVVcGdPSlF6aWxaOFHSAacBQVVfeXFMTVJvcGNXNVNuNE1oVldub3IzeElSMjUtQ0Nybkc5Z1ZJaHJFNWlzMFQzTTdLSEV2aDhsV0dOY2FVTGFBZVdDTHExZUhZWXZvd0JvaFpDMkllXzJuc0JlM25vWGNxRGIySjlxY250N2ZGRUdJOXJ0SFdKZGpRYlQ4eGZKTmU3bER3ck42cm8tNHBmbEJOZTc5U0tlLVpzaE4xWUxRaGFxZXc?oc=5",
-   "source_name": "El Colombiano",
-   "source_url": "https://www.elcolombiano.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T18:09:49Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "9c66e965bde634df",
-   "title": "¿Qué es el ántrax? La enfermedad que dejó cinco muertos tras consumir carne de hipopótamo en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUHZwd0ZLU0lWOFM2cEFVODdZNzJRMzBITFFRSzB0R0N5UnNJajlscTEtb1hRbXZYYlNOYzVwa3JxSGZGdnBmaUpRNUNMSUVfVExUZVlQenpON2ZrT09sOVlWelF2cnFKMXRpcXBGbkVyYnU1am1nMkVzZVYtREMwQ1plbW43UFZ6UlRYTi1GZ2wwQlpIT2RWQWpjbHlfRTA0ZVlmOXlNZmUyTGZfYVJTdkc0eFpEdW4wb0loN0pzN05yVldhX2JSNW1tWmtOcXkwbVFMMDdyWEtEZEHSAeABQVVfeXFMT1pQUkhCeUktSW1lbG5JeHBOdkw5ZzhKLVF4T0JVbFdWRzBwNmQxMDlBUjJiMVRmZlc2TFV6WC1HU2ZqcEc5bWllR0xWeU9ZTVhEUE90cFFmbVBrSlN2TnhiTGttZWRPZE5uY2NnZUY3dlRETXRUZXdkUl9JdFNMUVFfb09wbmVSc2lkOGNvaHVFWXZIN0xpQ2VJTHJSU1RfdkhfV1hDbm5vQVlWLUJwbDBrUkljRS16eEZ2dzg3SFltQ0llS1JEMHdxcVhQc09yQll3UUhpdlhCVVJPT2VIMkw?oc=5",
-   "source_name": "La Estrella de Panamá",
-   "source_url": "https://www.laestrella.com.pa",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T12:05:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "89379e9f62d6a238",
-   "title": "Mallorca, 1820: radiografía de la última gran epidemia de peste de Europa",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVpTcW5xOTB0NEw3UUZfQXZnYi12dTZ2YjRGdmxJbklyVkE0aV83YmhkdFE4NklRYnlrMXJpTXhMWFlYZEZJakxoNlFkRlRiR3RzYVphT3BxYl92LWxPR1hJclZOUXBWa0lpd1c3bWdfd2R4MTlUU18wWkN0UlU3TUJWQUxiS1lHVzB5eXBJaHZFNFpVaVhUSl9COHVvVGIyNE9Mbl9aeEw0cFd5RVkxMUlnOGjSAcgBQVVfeXFMTkIySFFxbkt3WEIwTHhNNmtVUjhxTkhuVUFISS1FUk1FNGhPZFNJSllRWVFnYWp0ZnFRZlNDUnMxbExnd1RhOGlna2FwX2ZrRFhHLWd1REFoLXRJYk5DWGNWSC15bjNQdWxPaUI1SmRpNHFkbmdlREI3YnZ0eUMyZGVWeEpsY25VM0FsQnZXamNpU3hxQ2ItRXlWcU1SNWtEZEJkV3h5SXZOYUJtMHVSM1JXYkotY3Q3R0NGOGlvaHRiMnJJMkpGWEU?oc=5",
-   "source_name": "EL PAÍS",
-   "source_url": "https://elpais.com",
+   "id": "32abfab62cd95376",
+   "title": "La Fundación Arena combate la «epidemia silenciosa» de la soledad no deseada en Andalucía",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1p4a25Lc25pVmRXRmxVX2xqLXlta0pYWVBaYXFtUjRXQktvSWRPQUZuQ0IxcHBrNnVnalh0aTRqMWYwc09YaDYtUjVpZGpnbWplXzMtSWcwQ2VJWVgxWWhud0t4dG1BS25fSmdqcVdBaUxORTkxNVByT3I2c1NWTFpHeWZSdnNzQndDU0V2UVBTTlVRa0NMZElhdWp2X2R0Z2g1aERzcVBOOUpZ?oc=5",
+   "source_name": "Canal Sur",
+   "source_url": "https://www.canalsur.es",
    "lang": "es",
    "lang_name": "Spanish",
    "lang_native": "Español",
@@ -20585,16 +21546,16 @@
    "matched": [
     "epidemia"
    ],
-   "published_utc": "2026-08-17T07:00:00Z",
+   "published_utc": "2026-12-16T09:36:00Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-16T21:13:47Z"
   },
   {
-   "id": "c718b0ac549a8f51",
-   "title": "Carne de hipopótamo con ántrax deja cinco muertos en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQnlfOExPd0dPemdyVnhUdl94djdwbUJaRExzanBpaXFnaGNZMHJUN2FMeEMxZG9uem50YUl0aXFiZzFxQUthLWdQV2cyYzdfZkU0dkZ3S3N4TmpoQXVGZWZrX2lfTjVaYzBzN25Tb2trTUZyLVM2dEg0cXk1dHdfbG9MaEVKZGRMbVpPWnh5Zl95aG9IREtqY0g2dEY3OTIzMktUdjZGempOM09kZ19QMklTQ3JRYmFVRG91U3JWemVoUQ?oc=5",
-   "source_name": "TV Azteca",
-   "source_url": "https://www.tvazteca.com",
+   "id": "cd72fcb7ec4867b9",
+   "title": "Cinco muertos en Kenia por comer hipopótamo contaminado con ántrax: hay más de mil personas en riesgo",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmFwMDE3WDBLT3JZbUZwTFZyWElQS1VJQVZEaXFXVDY5VTdhQTRRdFF3NEFUekUtV2xZdTJ3SFBzVmtPYnk4Vm1VLUhXa3F4S3NIUzR1cjVwN3p6bHpCV0xJcGVJRTJHYW5uMHFvYmEzT2ltbDVaWEpydnpkZ0tuV1JZSzJJXzItLTdrMUJvR2FFZzRuVTA4?oc=5",
+   "source_name": "El Confidencial",
+   "source_url": "https://www.elconfidencial.com",
    "lang": "es",
    "lang_name": "Spanish",
    "lang_native": "Español",
@@ -20606,16 +21567,16 @@
    "matched": [
     "ántrax"
    ],
-   "published_utc": "2026-12-16T15:51:59Z",
+   "published_utc": "2026-12-16T12:46:00Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-16T21:13:47Z"
   },
   {
-   "id": "68d3406954020d62",
-   "title": "Carne de hipopótamo contaminada con ántrax deja cinco muertos y 23 hospitalizados en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWeW4zUmdLQ3E3MnU3NEdBR0JpQVBNeTIybFVGUnBsYlRYQmdwRm1LZmkxanFLVDVQYzh4SS1lUk5wZlJHSGE1NGZfVzNac0ZGd3VBZE5RejhiYnlySmc1aUJxNHZSWkE5VDlXSzI5NmJLcU9ZZ3FxeEdYU3jSAXxBVV95cUxQYkJpLXJnVGJfVnZZZGpPXzBOSUE2WU5EMnU3aHgtU0tHdG1VRFlYSFNOeUs4RWdMdEZYOWtnWGFSclhEOVZHTXE4Y2ZaVkpiR1FiQnlWSGhIVk4zOGcxTWtQTVZkZTItdXQ4ZjFjVnRCYUVmMEJJbXZOWDBD?oc=5",
-   "source_name": "Telediario",
-   "source_url": "https://www.telediario.mx",
+   "id": "e86098aeb903098c",
+   "title": "5 muertos en Kenia por comer carne de hipopótamo con ántrax",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXRhSmNGTWtyY3ljeHFqSktvVmdiaGR3N1dpZWVSYnJQOW0tZ2pOUGV4a0tBNUhxRFZlWVp0bjFfOXdZc1JXcUVOeHA5TkNRdzdqdU5RZ1hIZDhld1YybnRvRGNXM09NN2swQ1VOM3loaUlXNVVIV3ZnS3NWdXZVS3BxVmVVQQ?oc=5",
+   "source_name": "Euronews",
+   "source_url": "https://es.euronews.com",
    "lang": "es",
    "lang_name": "Spanish",
    "lang_native": "Español",
@@ -20627,488 +21588,9 @@
    "matched": [
     "ántrax"
    ],
-   "published_utc": "2026-12-16T18:38:40Z",
+   "published_utc": "2026-12-16T09:37:28Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "bf9fb80860009a39",
-   "title": "Cinco personas murieron de ántrax después de consumir carne de hipopótamo en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDVSSlZQY1NoUWFyWmdtRHp4Wk9ZOF9yaGRLSmtCWHcwRkFoTzBZMndTUG1JQTEtdjVlYzYzVjEzbmRxbW9WWmozaGhKWUZqLVkweUdubzVxRkVXcVByTE1oSV9pNElaWVdJSUJRQWwyYzJkWk96MG9ZeXQzZXBQQzNTS3RaZURiQlpUMzFwVG9vWGd2OW5Kcktfa2ppYzByTUpWWGJFSUw5RGdVdUVZX1JaVDBtVExJcjJucA?oc=5",
-   "source_name": "Informat.ro",
-   "source_url": "https://informat.ro",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T16:21:14Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "97ca4b2bae0efaea",
-   "title": "Brote de ántrax vinculado al consumo de carne de hipopótamo deja cinco muertos y decenas de hospitalizados en Kilifi, Kenia",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZEpuZ1psWGhieERxVXYzMHBsTTllZFJKRlpHNUJobTVPR3dJRG5feHNaMU5rR3d4ajk1MllvRC0tMm4xTU1HdGVfTGtDU21qWDZLOVhBMUZuRVBOXzE4aDhGd28xMnFvUlBBWE9GZG9hZ25WNWdQa2RzdC1zdFdxRUdxYmM2c29Ec1BWellTbnRIM1U0S2xQWk5BWklpUHc3NFJQVHJsZDhyamNPajljZtIBtgFBVV95cUxNMzhtd2RLM0dkUjJPNkZ3X3F5MkdSeGZBQnotTTRGX2otUUpFSzFxaXNzbGoyaldUMVAzdUYtX08tbWQ4Rk9HVndKVEZwZmxfQ0ZORk0tZENHYkNnTVdYOGFLbmNzOEItdVNJeXdSMW9lQk5pMTVUTFBkb2JGNl9kd1gyX2J3V0hKWlBYQUpmOEFQaG1SX1k3NlZlSVhhVFJXN1RKa1pYM3VPZkNQYndkYVFtdUlBUQ?oc=5",
-   "source_name": "Pulzo",
-   "source_url": "https://www.pulzo.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax",
-    "brote"
-   ],
-   "published_utc": "2026-12-16T15:16:11Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "8cccdbf988f81af2",
-   "title": "Alerta sanitaria en Kenia: carne de hipopótamo provoca cinco muertes por ántrax",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObTlhTzN4Wk5XLUFUYnFRUW5OMC1KTE1lUlBIcklsX3F5OHdJbkg3d3RQVi1lNnJfT0QtOFB5MUlqQ3FrZXAxVGw0bVRpS25vSUdkdXhFYkgzTEFsZldOXzhwcU9HcEVDX0YyR3ljR0E1QWpfQXBrcTllSThzTUU2MFFYVEtmTVVkYk94N1pHQUhYWEFLTFpKV0dHTU1DcUtaTUJrT05vZ3JFQjRSdnVZR1A0WlJQaGNJVGtQQVNaQQ?oc=5",
-   "source_name": "https://www.elmonitoredomex.com/",
-   "source_url": "https://www.elmonitoredomex.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T15:20:59Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "c34f62a0ca49a36c",
-   "title": "La tarde que, en apenas cinco segundos vertiginosos, una serie infantil causó cientos de episodios simultáneos de epilepsia",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaWFya0VweVNaXzFZbnhxTUhaN0ZCdDQteVBKVXYya0FlTnVEeGRHYmlIblRCYWJHdC1uYnFMYUhSRnZYQU1ZN1hfMUZEYXFUYTN0ZEFZbFk1dHpkUHhNal9aRHFnbnQ1VkhWbGx2eEtLYW5WdFhTR0ZKQjJ2N0VVZGw4aTBuMncxRVVKUDJYenA1MnJwOE9KM1ZQVFpOVFl1dmQ1MEFmNklTUHdhWFNUaWxJOU5kTmo0ZmtpdUFHR1JYaXc5TGJPV1p3bjllekd1TFg0eE1yV0s1Tk1wLW1yR2R0VlFhUGRhTzFPT2JzUV9nV1dGNlpPeDh30gGUAkFVX3lxTE93Qm1GSWhHRVo1M0lUblViTVVJcVZMYXhieFdPeVIxSjBFTURSel92MWVJNGFLT3ZJd0tKYlRLOTQ2QmtSbW9sNHhNa21MOXo0RkJrOU1WbzVjN2hCNXZZNk1TelVOZ2JDdnlmcGxGLUdtNWxoeURvclhlMm05NHRpQjlTZV9sOXJQZ1M4LU81eV9PWnNTWWlfQWdoU2pTZ0pacUVSUmhRMHhxMWtMN3FwZEJGUDBKODBDREFjV3hCYkdoQUVzcEJFSHR4STJrWGVxamlHcF9ybVZleEZoeVBjY21BZUR6QTdQX21EVmtqeUtJOE9lWDJJWUNiOVRocGtXTVlmZmNJVi1RNTFyQ1BtVlIyVA?oc=5",
-   "source_name": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-16T05:45:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "cf5adb3bce4eee05",
-   "title": "Ántrax en carne de hipopótamo provoca cinco muertes en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeF9ZX19NQXBObXJqV1FqYlpCSGZBSDY4OWp5UVpNcl9aU3Q4dTktbTQwZkhERnpRbWYtbEpaQ2JGc3hjYmIxMDRNeTJWa3FuRnZYVncwRXh4ZkxXTFdNczg1WU5wS2tiLU13QUQ2SUtNTmR4eUViRWJYeWJmbzlDOFhEMGh5b0RnT0l0bUFSRUNQZ1FmOGQ0SHBJOFlpRHlybU0zNnAwbDdEeTFiWVVqdUVR?oc=5",
-   "source_name": "El Horizonte",
-   "source_url": "https://www.elhorizonte.mx",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T14:27:43Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "0c67a138bdd7124b",
-   "title": "Dengue en Madre de Dios, ¿por qué los hospitales ya no dan abasto y qué factores agravaron la epidemia?",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbWtVQ2ltMkxNZ2dPSk1CNFJ0T0xoRFYyLTE2eGNqQ3FxbExuN29lT01vVEphcEV4V0p6b1J1YXQxNU44UkY0TVlkZmxLWHJnS1E5UFUzU0xKNk5aY29KeUpMWF9raUdTTWs1TzlvYmQtZENpQkNtLVlIQ3VVMHZQYXRacmxPTkdRUjFXSjVRTW0xUmduTzdWOElzZ3hTWFV6NDRDVXlmM2xVMTA1a2hjSlZjamxNdUNaTXhFS3d5VXhCSE1rX0d5Z1lIUG54YUg3OXRHTW9laXHSAfMBQVVfeXFMT1NwbzkxZkpwWEk2cHhyNmZ1dXVROWFPUE5kQ1lQMjhsQmpycjlQSXlpd2p0SlZVY1IydF9NSEFVTDM5RG5nVDR4c3RVYVliY0d6U2pYRzY2eG9STkowVlphaGpEWnQxaEI1aVZTMktDbFI4LThiby1wQkxhX1dKQkdkQTlFY3UyTU1XcWU2dXV6LXVybG9CV3liMDZwUkJQSHV4aXotT0RSSm1jSm5Hc1JEYzBYUmVyR2dsSm1SeC1vWGRxR1l6UlRlc3pCS3d4SnFuQjRHOFBEckhwaG1GR3hacnlqb1o2SDl0TFNYdmVwRXVF?oc=5",
-   "source_name": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "epidemia"
-   ],
-   "published_utc": "2026-12-16T11:42:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "7758eea0064ba34e",
-   "title": "Ludopatía juvenil: un estudio revela que casi un tercio de los adolescentes ya apostó en línea y advierte por una “epidemia silenciosa”",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWUhjbnFSZHNoNE9aZE1CWXpQa2hFdV9ZNXFYSEl0bU82ZHlxbkNiSUh4bWJPZmY1Y3lXTkYtNFJjRFFWMVpTN0Rma3hsNm9acWNaNWhhVXdjRWt4eXNOb2RUNkJTNTBvRXR2MWp3S1dxaXB4THN5VExVdGpOaF9jZ2NLZ0pvQlZNa2FqWWZCdk1hMnRKN2c1QTVISWswLU9haVZzVkpPT2JkejNLT1hwaHdFZWFnV3BvUm5UMnZIcU15VGwtZlgtc045NEwzS1VwdGxGX1NXRzZiMTI4bW5ZWm9WN3R0NDdBSXk0R2hIRmZPcmFEdW5lUUdpcF9EdGZ5LUE?oc=5",
-   "source_name": "Página|12",
-   "source_url": "https://www.pagina12.com.ar",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "epidemia"
-   ],
-   "published_utc": "2026-12-16T17:14:19Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "918e17651224eb6a",
-   "title": "🔴🔵 #ExitosaPerú 🇵🇪🇵🇪 | La Libertad fue declarada en emergencia sanitaria por el dengue y el riesgo de una epidemia ante la llegada del fenómeno El Niño. La región registra más de 31 mil casos y 38 fallecidos a causa de esta enfermedad. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐http://exitosanoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMWxVT093TFhFZ056SUNBbHF1UjlYR2Vsb1U3SzN3Z3p2OXJYdldRYjJpNnQ2Z0hyblM2OGFseS04LXJ0SUp2ZElvbWZwSnRySm9JbDk4blNhclJTOFNvWFI3cm9TeDBsMmctSXNMMjRsNEUxdHNQOHZiMEhWRjZVS3lYVzdWX2xIRFpuTU1haHV2QXNhOGdzU0NXblcxdzhvYk1PTF9iS0RBQlJoLXlTUGp1OGFHSktBTXFxa2p6a0JzdUcwOHdOT2VNQlA5cXlSaTJqN0Mxb1lYMS1feHhFdDhNc1NoQQ?oc=5",
-   "source_name": "Facebook",
-   "source_url": "https://www.facebook.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "epidemia"
-   ],
-   "published_utc": "2026-12-16T13:14:32Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "bb7f0ccfa0609cd0",
-   "title": "Brote de ántrax deja cinco fallecidos tras ingesta de hipopótamo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRThIZThkOGZYVU16Q3NqOExzbm9xXzlyMk1POE0xcEZKVS1lRGpvdTF4ZmQ3RmJiSGpaR3J5YWQ3MHFwT19seFBVdUxRTjdwVWl1Rjd4WXUyY2pKWjVGZmxCQVZlaHhGYVp6U0lEWGs5NUJfNWJ4TnlaNUFSaHdBdFdxQ29lUXVlc1EydWpJbU5OR2h0b0RTME5WTUU?oc=5",
-   "source_name": "Radio Miraflores",
-   "source_url": "https://radiomiraflores.net.ve",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax",
-    "brote"
-   ],
-   "published_utc": "2026-12-16T15:54:59Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "c5d0a45e0e93dec9",
-   "title": "Carne de hipopótamo contaminada con ántrax deja cinco fallecidos en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGlGYVd5ck9qTjZLb1RfZGdfT2ZkQ3pRU21tUTNNeTdlVGZKejY2YVd5dmtHbDJwMnA4MWVMMW5FLTF5RTZwTk9EVmdqODRRaHI0VFlmSVJ4SGF1S0U5T0Q2Y3FHVXpPVTdUaWNSOUN4NVdZWElzS1N4T0p3ZUFHUExSamtUc0VZYTR2d2x6dUItbXlaRk5FaXZ4VUxLM2dneXVF?oc=5",
-   "source_name": "Tabasco HOY",
-   "source_url": "https://www.tabascohoy.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T19:03:18Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "5a849d28bd23d53f",
-   "title": "Mueren 5 personas tras comer carne de hipopótamo contaminada con ántrax; hay 23 hospitalizados",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWkJCblBKeUxQcnVzcTNJSVc3bzc5akpWd0czOW5NX0o3YjVHNFYwNXFZLWVYLUc1bk5ya0xLVUxEWWJPbjNscUZuSm1zY1ZoVkVBM2c5VnZ6eXpsaGxIQVNBMkd5MHhWX3ZoaUFiZ1lVVEExbDF6MFo1N1dUYW1TMGJsNHN4ZEQyZ2RJQ3FHOGlpWXo1WFQ4d00xV3R1NDhNNnlpbGVXNXNnVy1EVUpTaTFaUUFEV1ZUa2h6ZEFoYVZCd3M2WGI0ckcxR1U1QWRMc20xNmNkQ3N5MlhpMjZObGhlMkk5OS11VGc?oc=5",
-   "source_name": "El Heraldo de México",
-   "source_url": "https://heraldodemexico.com.mx",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T13:14:42Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "5e2fa5f2e1db0a68",
-   "title": "Ántrax en Kenia: carne de hipopótamo deja cinco muertos",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeXp6UFVjbTVrbkpwdFlSbHJJaTBGQ0R0aW5xUnRqQ2lZckRqT3p5REFQUUdzaXBPTEhPWHFJcElpZDFTblF4X3lJRVdUemg3UlVmaU1qZnlmdGY5ZFVOYnNwc2hHRlRuWTJScFdoaXBUanhLMWVNLTRvY3lFMHF3Y1hWNThhc3NvTmpoOUlJZHJUZ3lNUGlmS2hkMjg?oc=5",
-   "source_name": "INFO7",
-   "source_url": "https://info7.mx",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T14:52:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "c915a97672520261",
-   "title": "Mueren 5 personas por consumir carne de hipopótamo con ántrax en Kenia",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDZrMnlNYVhNWllhNER1X3E2Z3ktVXQ5ckJNVUV0SUVodjdPX3FqcHIyQ0h4U3gzZ3JIUldzM2NHdlZqLXNfSVI2RjRHQl9EMXRzSW5lWm5keF9TbTh5VXhWbGJxWHU4Yl9UX19VQXItT0ROYktqRjhkUGpNb0JrOTBoaUJlaldXaFlTanB1VVJZSGRSVGU5WTVXZFdkS3A4Vi1xUzhvMl9WdXpvdzVOdW5ONXlIdHc?oc=5",
-   "source_name": "Quadratín Michoacán",
-   "source_url": "https://www.quadratin.com.mx",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ántrax"
-   ],
-   "published_utc": "2026-12-16T18:47:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "21e9009befbc08eb",
-   "title": "Soledad no deseada: la epidemia silenciosa que ya cuesta miles de millones y abre una economía por construir",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORll5VjZ3QTAzSUk3Q1M1Q2x6YkdmMURXbWZqWUdmWG1FcFBDOFNnRE9iQnN5MzdZRWg1UW5ZQTlXeEI4OEtadFVqRXlsS0VGdnZQLWlvTEVOOENSRW5KajFraFNDZTBsb1hqLVJodjlicV9MTUVVWU9FSlhCM2Q0SUlUSVQ5X1ZpMTlVaTg3SndtcHFwMFpNUFhkOUZrdjM0YlQ5RDRyaklOaWl0TFU5c3d1LU0zSVkwcWprMFFKNlNUWkxJRHpfRXBFMi1GTV9BX2dldGZLNVkxZS1BM1NoZW1FbmwxQ2NWZEFkbkJiXzM5bTYtNHpObmZPaXc?oc=5",
-   "source_name": "Rosario3",
-   "source_url": "https://www.rosario3.com",
-   "lang": "es",
-   "lang_name": "Spanish",
-   "lang_native": "Español",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "epidemia"
-   ],
-   "published_utc": "2026-12-16T10:36:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T21:13:47Z"
-  },
-  {
-   "id": "64785ed630149453",
-   "title": "الأمم المتحدة: تقدم ملموس في تفكيك بقايا برنامج الأسلحة الكيميائية السورية",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pU0hUT04tcjA2dXBHWGdKRGpWRnRsWFp5Nk5TQVJlLUxoenJSa2FmdmZGSWxKVWp6M3R6dkZ3WHF0bFN0WGNNa3kxSzZIQlUt0gFWQVVfeXFMUER6VkdOWFNvbjZ6RnhPQWhJemE0b1NnWUNqSElaNjJNMnpUbzNqWTdpUkJ0bEdONjJsOFFOa0dMR250N05FX1FKSm5IT2tEUndiSGU2bHc?oc=5",
-   "source_name": "جريدة الجريدة الكويتية",
-   "source_url": "https://www.aljarida.com",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "الأسلحة الكيميائية"
-   ],
-   "published_utc": "2026-12-15T03:52:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "92744b6753423b36",
-   "title": "الأمم المتحدة: تقدم ملموس في جهود القضاء على بقايا برنامج الأسلحة الكيميائية بسورية",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jc3FsbHg1S25kYU5yN01PUUIwdXk5YVZjaDRSU1dwYy1BVDNBMVdrU1ZYSmhEQlczNTBndHJsVDl1Zi1Qc0paUA?oc=5",
-   "source_name": "جريدة الأنباء الكويتية",
-   "source_url": "https://www.alanba.com.kw",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "الأسلحة الكيميائية"
-   ],
-   "published_utc": "2026-12-15T20:21:20Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "d6fd9254376178c1",
-   "title": "الكيميائي السوري أمام مجلس الأمن.. اكتشاف قنبلتين وإشادة بتعاون دمشق",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpenpUaG1VR1pqZ09HQ3pSWjd1bUVTWDBLNzE3bUNncmY4RzE2eXhJN20xX0VnRGdNUWI0eGhtX3dvbnRCQUxmeGRB?oc=5",
-   "source_name": "آخر خبر",
-   "source_url": "https://a5r5br.net",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-15T11:20:39Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "c6933db20e9687bd",
-   "title": "هل يكون 2027 عام إغلاق أحد أخطر ملفات نظام الأسد المخلوع؟",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQLXdlSlNaMlZMeWdqZWpqMzRCSkc2UTM3MDBGS3hVZTRoWlZBWkEwR29KVVFkTlA1amNteFpzSEkxckliODlacWY1a001M19NS1ZVbnZIQTZwOGZ6dEFNM09YNG5ra2VSZjZVdFZscGhmcWp2X2gzYTNpTWg1cE9PTXM4cnhpcnE5bzJ3YmJQcUROUlVPVnVqSGJMX0YtV0ViN1RBbWNMV1RIa3N0bDZ1TUhJQjVHclRUSGhndmJXVjRIRVFmRWRpOFI2dko1VFVMbmJFQnZFeDJmTXgycmZSYmJlVUI3VzM5QU5mS1k3dFZJWndRN0JIX1RQQ2hkTnkyZENTQ0V4Vld4UmloQ0xIbXo2MGZnRTl6RFQzY2xYTUtRay1xTFVyaE9MdklFTG9uQjR0MjRuUjZDTWxydW5mVXVTNU5jSnc?oc=5",
-   "source_name": "صحيفة الثورة السورية",
-   "source_url": "https://thawra.sy",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-16T03:29:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "13845396b5719311",
-   "title": "مجلس الأمن الدولي يبحث ملف برنامج الأسلحة الكيميائية السوري",
-   "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxQekl4VThBTzNudHRabFkxeHRaUmpqdUFHeEZEUXJUVHROXzgxU1cwendSc0ZnYllhMXBlTklPQ2luaXJuREh0cXZRMWEwMFdLbmowZTNjaWt2dlp1LXdybmZCMldRWFpTTnZpa3BXYllEMlRweUh5a04yNFFzVFJodW9LN3BqUDFQM19xcDNPazN0bzJLLVcydGZlUm8zSjdOTERpQmlSNXF2VXMtZXduX1pvV2JGQUFiZDRGaXlfVlNGNTZ5YXVaSFE0S2xWVlYyR2x4Z3JJbllWdHdVMVRIaHhCaGt5bGxENE11b1RocDVxQ3hDeF8xWF9pM2phQjNvRjFJYmhZLS03eXVnVGpXWTVEdnNfQkxOeTA3dzdjZ3p0MFAtY2x5Nl8xbnR5NkgyWUhBam9XTkFwMXd0WmdTTGplckNNUWJld2lUVV9qci1NQXBrOWZfRENkZFdGM1NyNktOa28talR5b1hoaXVpMXhVbXdhWlNfOW90eXdlRFBmMXhqYVBoTF9ZdXhGMEdUTWs5clpBVUJIOTJsbmI5UE5lTFZVbWxFYmtoVmMtajl6bE1tQ0hKQXZqQ0FLSlJBN2JoSnAtZ2F0dVpia1VjTGV5RkduRkdJSTVsQlFqZXFxSTUzbGhaTlFSTzF6LVdEOUl4UGc4TW40STRaTTBMblBlZmtmVlIyYnlTZEtXNDdPU3F1NXd2MHQxTXU5b1dhNFdVZUN5WVNCM29nc2NWcnhBVF91cmJTX0pRb21SZXpoVjYtR240cNIBzgRBVV95cUxQWGN2LVJyQXZQU0VFZ3F0RkdCcndIb1ZDYUV0R2xqM1RlaHo1RHAzSHhaZHY0RHFYTUlHVGh0dDZXMFlienRqMU5NeDJSazlRR3BTM3pFb3FFa0Y3OE12cHdkRFVVYUsySjdiSGIxbEd0eHBqR2pOUUpsTDdleE0zWml5SGJiM2doYkRPUzAxTzBuU0V4bjI1QUlLTlUxN00wMFBvcURGNGZGeXh4cVllaEdvdUJpYTNmYnFaTXJOXzVVYW5lcUVuQ2cyWl8xRG5Gc2tYRFpoZnlrSGFUV3piQUhGeVZEUHJxX0U0UW9aZ3FLdXc1bENmRS05dktvODJ6Y1k1VnJiNnZvQmJRVFVvVDE2cEViaEpONUdhbjAyQUNZMjE3WURfcmRQM09qTEw5SWQ2VjV2M0JGVmxwWHVzcXNuUkd2V2w4cV9GQ1NXNC1PRnd4a1B1eUx4VVRNcWNBTXJUVUtlM3F5VmpkaktRZW1RdDVxaE14cndzblk0TEd1ZnprcU0yNUktUnl1d1BSa1NkTjVSWlRPeG9qWmhSQWVyVE5BZi15MkZHcXZVa1R2dTNSOGlrdmRKeHE2VDlSMEYwRElUclYzUDRuVG4wVjFFWkY5WjZ3ZjdlZ0JIMzZNSEI3RTZQQks1a1paZGpLMFBRb3pyNVJzYlA1ZHJmdTQ4Y0tqQnZna21TdVBnR0JBUUdKa29yZkVDV1hZS2V2QnI4cDJDbTZwU1JsR1Z6QVhPQUc4TXU1aFZ0bXB6d1hMSEMxOWlvTUoxSEp4UQ?oc=5",
-   "source_name": "الوكيل الإخباري",
-   "source_url": "https://www.alwakeelnews.com",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "الأسلحة الكيميائية"
-   ],
-   "published_utc": "2026-12-15T07:04:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "61f633916a8c1cf5",
-   "title": "زيمبابوي: العثور على 12 فرس نهر نافقة وسط اشتباه بإصابتها بالجمرة الخبيثة",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0Q0N6cHBfX1YxTVR5Xy1CSktYZ01VeGdVT0Y3WXoxbFhzSDh5eHV6VENQT1hIT3d5RzV1YzVNQThtYkxUX1FBS01EZFZOejB2?oc=5",
-   "source_name": "شبكة يافا الإخبارية",
-   "source_url": "https://yaffaps.com",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "الجمرة الخبيثة"
-   ],
-   "published_utc": "2026-12-15T16:24:05Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "22ad72726e3dda65",
-   "title": "تقوم شركة ترا أون بتطبيق نموذج لتربية دجاج التسمين باستخدام ممارسات السلامة البيولوجية المرتبطة بالاستهلاك.",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEF4S21DeU1nM082MXA5OFk3ZkgxUUVObnhKR2plSG5aLVJ0VWlBRnE2dUV2eUIya1oxX0xYaWhMa2gtZGV6RTZZaEpXR1drZ2tlZGhETjA3N0x0OTNNUHZTUEJjLVlsdGFBYkU0dS1BVEtTbHc2TExPME0zek1IdnJfaC1OdnNFSExmZVhTWXVibnBPdWRQYXpQS1BnY012d2JIZHVZei1TbWV0cWc?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "السلامة البيولوجية"
-   ],
-   "published_utc": "2026-12-04T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "2aa127288c135a1a",
-   "title": "سلاح بيولوجي لمواجهة حمى الضنك.. بعوض «وولباكيا» يخفض الإصابات بنحو 69%",
-   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOOEpqWnJneDdqNlk1N0xTU1dJMUdkS3d4aHlNX0tIQ25aRG1xSkYtZVpvVmZrcDc0am9KRVY5clVEUEJRVG9QWDlIU0xNTXk5bjgxR0JjMlEtUzUteDZqS0VXUURwOXF0WTYyYVVDeGhiZkl5NmZhM3BlNUx5WkJVMHBXYzdZMkwzRjZQTnZqWVNZWEVjVy1Qc0ZoRWxYdHV2eHU0eE1XVHJZMHlBeUlDdjJxdUJLR2sxQlg0YkVweWZERnZPYlFxQ1VENlhQNXNfaERkRUdJYktiX2lpMXNRZFhOemNZWTJ4NGd0TWZPZW8xaU9VNTMtekFtN3lMRTE2VF9JY2REYWVNUXVRNHM1V1FGM2VPUFhKbmdHRTJnZlY1U2plbGkzY2IzZnhSclVXelhPTkZydTI3Z2IyYXBfbXRXVWdBNEkxMXJ6c3h6aWZNRXVXRWtqQ2tLc0cxeVdwbG13cTRiUkpmWjJ2U0VJSnVESXNtWkxmOWZwYlZiYmxRdTJKZTlkSjlaRUpRMy1Sc19mSU1pY3NCNmgwZGlUczlWbmNTSHhCZkxGOXh4OFNVVlhKd043RnRXZEdfaFdaVjllaXlMeE1GRFNRaEY5TEJnOE5TZWdCeEhURjVRd1k1U2lHOVJHOXFxTXBWWTB6bjdrVkgxM084d2hpQUcwcEhOY1ZKcE0?oc=5",
-   "source_name": "Al Wahda News",
-   "source_url": "https://alwahdanews.ae",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "سلاح بيولوجي"
-   ],
-   "published_utc": "2026-11-22T20:07:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "39ecb4839a3f1a3a",
-   "title": "الصين تدعم تكوين العاملين في مختبرات الصحة العمومية على الأمن والسلامة البيولوجية",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jMmRwUHZDU25oM0xhTWo2ckhjUGNiV0ZGdURUYXBNRHpBcC1yd2JfN095OE1kWkNYTndpQ012Z0lNNGs3WU94NFNNUGNjZw?oc=5",
-   "source_name": "elmouritany.info",
-   "source_url": "https://elmouritany.info",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "السلامة البيولوجية"
-   ],
-   "published_utc": "2026-11-08T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
   },
   {
    "id": "d1d8f132793e3a23",
@@ -21206,297 +21688,6 @@
     "禁化武组织"
    ],
    "published_utc": "2026-12-14T14:55:49Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "4390b35ead2b0e18",
-   "title": "还我净土——中国处理日本遗弃化学武器纪实",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KTGIyQXBDazFFRVhxc1A1c004S1RhdG5TZ3kyemFsZTE0UkE4UXFrRzhIalk1dGFwMGlUbFhDdzd1alRpRkNLX05Nd2h6OWZSU3NlVy1GSjJwNGI2S3BB?oc=5",
-   "source_name": "光明网",
-   "source_url": "https://mil.gmw.cn",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "化学武器"
-   ],
-   "published_utc": "2026-11-24T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "43768008c56925e5",
-   "title": "2026年9月7日外交部发言人毛宁主持例行记者会",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56SzQ3T3dVRE5lY3hYem5UVXVtTTFGOUVIS2R5SDdPeVJ6eGZLS1BwYkl2SzdlNzVoS25BckY5WU9zaFdYWU9MUUFidmI0emlhYjV6SXhpU1hPYWpEZWkzbW9GMjFzcjExNnVkdU9WMy1KNWRKV2s1OFl3?oc=5",
-   "source_name": "驻巴哈马大使馆",
-   "source_url": "https://bs.china-embassy.gov.cn",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-09-07T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "da75799cabf440b5",
-   "title": "外交部：敦促日方履约尽责，彻底销毁遗弃在中国的化学武器",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKSm16RFRCZU51MW5tWHI2ZDQ3ZzRaR1lySTRPeTJDZHNLR1VXWTQ4TEJqRzZyVFZmRmNTNGxRcUhrT25mSURBclRzVjVyOFhiTTVDSGF2ZlJ6bDA?oc=5",
-   "source_name": "上观",
-   "source_url": "https://www.jfdaily.com",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "化学武器"
-   ],
-   "published_utc": "2026-09-07T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "cc32a2d10e165d1e",
-   "title": "俄州有毒化學品洩漏 居民撤離 交通停擺",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3TFFOcTlMMkwwMTN4QUZLMnZrNjMtcmV6TldIazlzZzd0TmIyVU1Nc1VMaEZ3LTA4RkhsUGxtWWtmbUlGLUpzV3hQQ2lxWEdIZTU1eWJEY3JGdnFPd255ZTRB0gFnQVVfeXFMUFZhTkNkN1YtMHhtOUNNZkw5X3VCZHg1NVZNSWJFODlDUnkwWTZVWk1rWlNQc3Z5SnhlUGdjeWtQTkh4ckthUTZrWng1a1lYTm5oSXlHNVc3ODdBTHliRnNWWjhSRmtwQQ?oc=5",
-   "source_name": "大紀元新聞網",
-   "source_url": "https://www.epochtimes.com",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-10-20T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "9d445940c60034f0",
-   "title": "【俄常驻禁化武组织代表：#在华发现的日遗化武埋藏点距俄边境仅20公里#】正在中国访问的俄罗斯常驻禁止化学武器组织（禁化武组织）代表弗拉基米尔·塔拉布林在接受本社记者采访时表示，侵华日军二战时期遗留在华的部分化学武器埋藏点距俄罗斯边境仅20公里，考",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RMFBJdVp0UVExVWlBUlBjNVFDNkw1QXNoa3JJYUtyQmxJbHZZVWJWSjBFaWRkRWJ6TmV6bHlQTWpTWGd5STRFU2FuUzhQX1dmcVl0aDJBU2x3ZFRHVy1CU0xFOA?oc=5",
-   "source_name": "手机新浪网",
-   "source_url": "https://www.sina.cn",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "化学武器",
-    "禁化武组织"
-   ],
-   "published_utc": "2026-09-05T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "12078c7e212431eb",
-   "title": "新型微流控平台床旁检测医院获得性感染病原体及耐药基因的性能评价",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xOUVwaWVJS1JTeVFDMjFhOHRHbW5HTDFXeTducWlVWG51Rks1dEJXeXV0UzJkcnFwMnRRRFp6QlIyVlp1cXAtNVl5dllSUVhOUU5xbnNfN1ZjZTJHdlJhTTJubFFVbWxzYWRxUzR3?oc=5",
-   "source_name": "生物通",
-   "source_url": "https://www.ebiotrade.com",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "病原体"
-   ],
-   "published_utc": "2026-12-15T23:57:26Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "691e8665fdd2fac4",
-   "title": "仅次于流感阳性率排第二，人偏肺病毒来势汹汹",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xT3U0T1ZFM185TldMVW1zZDN6MFFYQzBiRkVlU05iSTlBa3ltUFV3VWY2elQtMGpJbGp6YXRKNjhUUzNkYnZ0SmRjSG1zYUVuY01MNWk1US1IaDI5RC12WkJESE5FMWExUlVwaWZ4YTNtMDg?oc=5",
-   "source_name": "文学城",
-   "source_url": "https://www.wenxuecity.com",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "病毒"
-   ],
-   "published_utc": "2026-12-15T17:37:07Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "24c570289633a737",
-   "title": "各国与企业携手加强全球病原体监测 | World Economic Forum",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYXZwTWM3NzdxeVdhVktGZTJhbXpnUWNxeHp2M2ZWeTRjNEZoZWR2YkNHOFZoaTMtNThMUzJVQjU4Zl9pX3Y0WklpQUxpcU5vV3dRVnV2UnJadFEtaFNwZXpqV1p4dDZMbkJfYXNYcUJDWUpjZXRRaFgxUjNZQTRfTlFrRmkwRFdwNUlxak4xbW5lZTdGV0VfRDZSbDZ6d01iTWR2ekNtQkRkaVh5N2JTblF3UUZ3S2x4VmNhYTRkeUhDUU56UWJxVHppaG8zQW1CZ3Vj?oc=5",
-   "source_name": "World Economic Forum",
-   "source_url": "https://cn.weforum.org",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "病原体"
-   ],
-   "published_utc": "2026-10-29T10:56:20Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "b69138b5437e0e88",
-   "title": "网络生物安全威胁防范与脆弱国家保护 | World Economic Forum",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR250SUVWdURDRnRRaGJZbXY5dzdzTXBZLXFsZVhKNllKZG1VUzkyYmJVMmt2Y3FUcFNEZS1aUG90ZEZEakgxYldlYUFzRkxHcDNrVVlsR18tNE1LMnAzUUlSNkppVkZkVUtMWW02QzVQNlFtS3MxUl9vQWRrUVBNN3ZxT1VzVVZMUlk1Tk9rdWY5TWxKQVl2YXhpVGdkcXdDdGctWTNOdDJVNVJUZGlTVHkwVmw?oc=5",
-   "source_name": "World Economic Forum",
-   "source_url": "https://cn.weforum.org",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "生物安全"
-   ],
-   "published_utc": "2026-10-30T03:55:36Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "559b5f9acda0bfe3",
-   "title": "为什么我们需要对抗另一种真菌超级病原体 | World Economic Forum",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWgxeDFkRHlGdEs1OTU2b2tRb1ZNeThOZ09BeEdTZTloLVZiTUdqZEVWNFd4VE0wNVBKNjVmR20yTklXeUY4d3Z2OW1yTDUyVElzcUZQZnlyemM0c2xBU3ZxZVpRNmd2UTlabnhnbHNfb0JMcTI1QUpwSDM5N29kZG40U1lNa1NKTWxUX2VSbmN4Y3dSMjBRRUFLYTg0S2M?oc=5",
-   "source_name": "World Economic Forum",
-   "source_url": "https://cn.weforum.org",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "病原体"
-   ],
-   "published_utc": "2026-10-29T13:07:50Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "37dad841f9df9e4f",
-   "title": "北极融冰释放古老病原体，对世界意味着什么？ | World Economic Forum",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU19tNmJCVzA4dGVGcHVNUk95MlkyTFM5MnVObjBEQWo0Zmx3QTZ5cHRBTEYzdVBBS21OWDFkTVVsZ3owelBkaHVvLWJ1QWtqQ3lSWmhoS3QwS19VaDNYX2hrX295RDRVU2txWDkyUnQwa2hvUUhvOC1USmRSeUNrYWVZY2pvbHo1VjJORXJLUTRIVEx6S3pEaW9OVnY4alhRUTV2Z2QwX0RocnR6dE5vSEtR?oc=5",
-   "source_name": "World Economic Forum",
-   "source_url": "https://cn.weforum.org",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "病原体"
-   ],
-   "published_utc": "2026-10-29T07:11:21Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "57d3dd8c1caea001",
-   "title": "这些“噬菌体”为对抗食源性病原体提供了新方法 | World Economic Forum",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0FBazlQYklLRnF5S0QzaEUwY3hmUE9TTEZ6NFNheFRuWVkyZG1sSUlBb1ppNUlkSmFYcmp1TERnVE1UNXdENmM5ZkpQUTl4Vkp1dGlYaVVsWHQ2dDl6TDdGeTA3bXE3UTNfZWh5eVJXUEhreXNESTlZSnlhWlpLZ21Zd2Y?oc=5",
-   "source_name": "World Economic Forum",
-   "source_url": "https://cn.weforum.org",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "病原体"
-   ],
-   "published_utc": "2026-08-08T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "1e5b8c29a2ac638d",
-   "title": "万山公社鼓励当地居民发展符合生物安全规定的畜牧业。",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU43R3BhNTBKbU1saUh0WU13UFc4Wjh3THZjcXdjcG4ySjkzMC1qUFhNLVpXMkNVNG83ZlVBY0xteGdUOUxqX09FUDhvZW5yb2FxaTNmTXNmTUlCMzhxUnVMT3hDTFI0Umx3Z1prS3JOZjlZODFQWjFBdi16am5kWUJ2Q2hHU2NzSnVMemVoblJiNnNEcFgyVUpEVQ?oc=5",
-   "source_name": "Vietnam.vn",
-   "source_url": "https://www.vietnam.vn",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "生物安全"
-   ],
-   "published_utc": "2026-12-15T17:26:13Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-16T08:42:31Z"
-  },
-  {
-   "id": "2cd50f0ae0b01eb6",
-   "title": "新冠肺炎疫情造成经济衰退： 通过中国经济展望未来",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPanZfRC1uZWxveWlIUURVeHA5RXBXOEVPRG4zOVpkTmVTMnpIVlU0V0VlSzdibWp0a3ZUMExZNHBYLU5DQkVTc1RoZzh0b3FFdklXRDV2UFNUUWxxLWRPd2JFMnJpUVZWYVNlSktXQVBXZFI1TDR1NHNjVXdtaXBJcHdjZldac2hSOC15aFNyWHBMSFhSQnJaMFBsa2FKMXFaOUg0b0FyWC1lVERiOUZSU0tJaDVfWlh3cmJnVHhNVHJNaGdleWZiLUhPeFRHQ1VMRk5VOWtOTTJvU2RieVBKVGc1QjA5Z3Fpd3JTQVVqQQ?oc=5",
-   "source_name": "World Economic Forum",
-   "source_url": "https://jp.weforum.org",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "疫情"
-   ],
-   "published_utc": "2026-04-16T07:00:00Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-16T08:42:31Z"
   },
@@ -22295,27 +22486,6 @@
    "first_seen_utc": "2026-12-16T08:42:31Z"
   },
   {
-   "id": "9dc03a255a594aab",
-   "title": "سوريا - نتائج ملموسة في تحديد بقايا برنامج الأسلحة الكيميائية والقضاء عليها، وتجديد الدعوة للمحاسبة | أخبار الأمم المتحدة",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2b3pvdnZVR0tFNEtFakNnZTh1bmJDRlNHakx4UFc1MTFHVW9IcVBtTENBQ2ZjbWFpNVRqdDhQYzludmVOY0hha051LTNqUHNBejFTNEdzQQ?oc=5",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org",
-   "lang": "ar",
-   "lang_name": "Arabic",
-   "lang_native": "العربية",
-   "dir": "rtl",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "الأسلحة الكيميائية"
-   ],
-   "published_utc": "2026-12-14T22:29:30Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-15T14:09:02Z"
-  },
-  {
    "id": "aa24419d0e8ef4e9",
    "title": "Британия обеспокоена сообщениями о химическом оружии Ирана",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTklpdU91d3RhQ3ZvUUhDX240cWFuZkdoVVBNMkNkQnM4ZEJ5WjVSdnA5TDhHbGRadl9ZVkEwLUZkLUVQelFfMlQ5N2VCX2Vvc1lfUWpDU2tNeTZ4T25QM3laMWVzMjJ2amx5akM2X3dsVEJZeVNGdzVwa1ZGZXNxa21wOUFqNGI5RGxlRHhZclZVbUdLWHRPSElpaWswZi1GeWs2LUpBSW00TDQ2TU9rR1VVOA?oc=5",
@@ -22451,27 +22621,6 @@
    "label_confirmed": false,
    "matched": [],
    "published_utc": "2026-08-15T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-15T14:09:02Z"
-  },
-  {
-   "id": "6f5a475ead16f8e7",
-   "title": "禁化武组织向安理会通报：叙利亚又发现两枚疑似化学炸弹",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RYklBdllTQVE1akNFQ3lOdEhzRXB3cFZSUHJiTkFXZHZwcWdZckYyUHpSVmlYalAzaXVkcUhkVUlZVi1qNjVzSEU2aEw4U2ZmQXFCUUpCcw?oc=5",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org",
-   "lang": "zh",
-   "lang_name": "Chinese",
-   "lang_native": "中文",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "禁化武组织"
-   ],
-   "published_utc": "2026-12-14T22:55:49Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-15T14:09:02Z"
   },
@@ -23717,46 +23866,6 @@
    "first_seen_utc": "2026-12-14T14:29:00Z"
   },
   {
-   "id": "442f04a6dfe2463b",
-   "title": "세니젠, 군 급식용 식중독 병원체 신속진단 기술 공개",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZFg0ZUlRdTVZOHZNZDZIN284NXAxNDRFODl0S3lncUZkZ2pDRXdmclp0UDdYaVRLMVUwQXJfSjJDX0pIUmdFdTZGclp3MlE4ckZNUmVXZDExZ1EtTm5LMGFhRk9VSEgwNUVrbg?oc=5",
-   "source_name": "메디컬투데이",
-   "source_url": "https://www.mdtoday.co.kr",
-   "lang": "ko",
-   "lang_name": "Korean",
-   "lang_native": "한국어",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "병원체"
-   ],
-   "published_utc": "2026-12-14T05:54:58Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-14T14:29:00Z"
-  },
-  {
-   "id": "b8d84868a44fe144",
-   "title": "병원 감염 위험 미리 읽는다…청주대 ‘지능형 탐지기술’ 공개",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xa3R5c2txS2lnQ19DbzNoYThWOVBiQk9XTU1DbUFCLVhuWGU0NDdYeTZsNHlCdC1BVFpJWVM1aHRhbUlvOTJ3ZjlhNzFCZmlpb3pTai1tMmxERjljS3Nra2RWWDhMOWljMDZpZw?oc=5",
-   "source_name": "공뉴스",
-   "source_url": "https://www.bzeronews.com",
-   "lang": "ko",
-   "lang_name": "Korean",
-   "lang_native": "한국어",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-14T06:23:33Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-14T14:29:00Z"
-  },
-  {
    "id": "2f1248fe1faebf0b",
    "title": "Совбез ООН: в Сирии обнаружено незадекларированное химическое оружие",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VYmgxbVZMRk5LUVNtY2dkYXhhZW1EU1NjNTdSM1FONENMWjJMUndrUFFDcGZ1M0JOMVBYN1p1bHlSeDU3bUg5UGp3cHJxZHdoeHVJYThtRQ?oc=5",
@@ -24289,25 +24398,6 @@
    "first_seen_utc": "2026-12-13T04:39:37Z"
   },
   {
-   "id": "b8531d86ae77c83d",
-   "title": "Вакцины от сибирской язвы и бешенства: что производят для животноводов в Казахстане",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVVpVa3VsbDljRHlaODdVaUhBUjYxSzA4ZkUyaW04bzlIYnF6UXNISkUzN0VuVG1TMGplbWsyTmYzTEY1M0E3V3AzZXdocWhKODBJc1ozV214YzE5bkQtTGZNRWxYTEkzem8yeVJUSkNYa0JJVWNGTlg1eGh6Tkl4NmhSbllUbk05eFJ5ZHJhLXp3NkJvNjVBVE1BS19SMUg3SWpuYmx1aVRmVXJhWDRJRUctRFlfd3p2SDJv0gHHAUFVX3lxTE1jb1FXZWpQVmhxSGhIYVNTVkhVN3NLTDlXRWxTaExjRmNYUlZWRWxVQjdUQ0xwNFViQzZIVEJ3NENXdDhhYVVnVk5xVFZmYTlfZHgxUGhWRkhjOTJhOXc0Z2RBcnRqUDZ3bGxHMFRESHYwdjNPVDNxSDhRNG5HM29WTnlsWHdpcnJ3Q21qMGY0MGFCaGJPTXFCZ3YyMUxXN1pFbE9KRUNPSVF2Qkg2ODNETHZ3alNaLVpZem9HUG56VFdKYS1XRVE?oc=5",
-   "source_name": "BAQ.KZ",
-   "source_url": "https://rus.baq.kz",
-   "lang": "ru",
-   "lang_name": "Russian",
-   "lang_native": "Русский",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-08T10:32:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-13T04:39:37Z"
-  },
-  {
    "id": "6b85a76285f0ef03",
    "title": "Kurzzeitiger Chlorgasaustritt im Waldschwimmbad Schriesheim",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONVlQMHFuVlBPS0UxVlBlVVdoS0t5aUExOUJyWGZMU2oyQlZYNVlrbGJIT0l5Z3FkclZDc0tUbnNjM1J3WTB0cHZZZHRJRW1UZkcyRzFFdS1YRVhYd3NSN0VvclFQaUJWcnR3Qk12UnowbTFMeWh6NkpnVndTYWZHVkVXS0Y3ZERiSEpya29JVWhka0xJVFRPV0VQNnViUlpfS2xoRGtYZW5pbC0xRHlySk8zVDJoVmxqSDBCakUyVEJCbmdFaFFGLV9kMHY3OFhnWUJQTHNGNFpvRDlMTkluSGRtcTNQMTA?oc=5",
@@ -24536,69 +24626,6 @@
    "first_seen_utc": "2026-12-13T04:39:37Z"
   },
   {
-   "id": "2909863b74bb3dc2",
-   "title": "Великобритания обратилась в ОЗХО, обвинив Россию в отравлении Навального токсином эпибатидином",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9zXzVjRGVGeS1FdFc0eXFMZ01Selo1cGE0YVJzM0g5b1o0Vmw2LWhTYlpFQWIyQVY3My1QY1FMR0syVXc?oc=5",
-   "source_name": "The Insider",
-   "source_url": "https://theins.ru",
-   "lang": "ru",
-   "lang_name": "Russian",
-   "lang_native": "Русский",
-   "dir": "ltr",
-   "domains": [
-    "chemical",
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "ОЗХО",
-    "токсин"
-   ],
-   "published_utc": "2026-02-14T08:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-12T09:45:27Z"
-  },
-  {
-   "id": "8eb467c6c957b961",
-   "title": "Великобритания ввела санкции против россиян, разрабатывавших химическое оружие, которое было использовано при убийстве Алексея Навального и Дон Стерджесс",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb2ZnMVpsVVRYZkpEa0ZCTkZFMWtHT2dOSkJiVTZmWDR3UWtrTm92djJ5Ti1kaVZReEk3YUZVU3YxVXZzM2s2cWpKTkR3eWNrZEFnTW8yRXRIaF9teEtMNER0eC1kZ3hFcl92YVVsd3pkeVJ6dkJadG9iTUl2cy1TM0lWSG4yQnJmcjZ5Vjk4Nk1GekluUjVfdXFFWk5fcDRJeWFVNGpxX1JaNzFmR1pyTllqd2p0MnRmdGRpR0tIUzJoeU0yQWcxZVltR2xRQQ?oc=5",
-   "source_name": "GOV.UK",
-   "source_url": "https://www.gov.uk",
-   "lang": "ru",
-   "lang_name": "Russian",
-   "lang_native": "Русский",
-   "dir": "ltr",
-   "domains": [
-    "chemical"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "химическое оружие"
-   ],
-   "published_utc": "2026-07-06T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-12T09:45:27Z"
-  },
-  {
-   "id": "a70554f381983975",
-   "title": "Мировой рынок пастеризованных кормов: объём, тенденции и прогноз до 2035 года",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVWtpcFZveS0yc2UteWd0d0dTZEo3SUFjNUN1ZGU0em9HMXNubjFJZmNMeUphc0dkZ2U1Ni1QM0NUbWFXNXBzaVI4aUM1eVpEYlE1SWx6OU00TFhQV01oZHR5X3QwNHZGMTFuajVrTHQ2MFhyY0JPTzltZGdLS28yTUdqb0h0LV9SM3dTNWpWV09SLVZGaWlPTEpCRVlscHRwSExhdlZncjdNTWhWX194Y05wdUdLYWF1NF81NXczdFlLRXhLWmc?oc=5",
-   "source_name": "IndexBox",
-   "source_url": "https://www.indexbox.io",
-   "lang": "ru",
-   "lang_name": "Russian",
-   "lang_native": "Русский",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": false,
-   "matched": [],
-   "published_utc": "2026-12-12T00:21:11Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-12T09:45:27Z"
-  },
-  {
    "id": "c2a9a99a96643090",
    "title": "Chemieunfall in Kaarst: Schwimmbad gesperrt",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnd2Q1otWE1nT3BfMWJSazFvTXJxMXFPOU40Qk5pTUNxNzFoQ1VVcmw5UW41OHRZaVlWRWE3UlBVS1hkTTFEakJpRkNIeHBsWF83MHlFYjczMnBTZEJBdFNfNHlpZ0wxbDJob2g4N0hmcUx4MHJlU3pBaEpueDJjN042WUJRMXRL?oc=5",
@@ -24658,48 +24685,6 @@
     "Virus"
    ],
    "published_utc": "2026-12-11T14:52:41Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-12T09:45:27Z"
-  },
-  {
-   "id": "425bfce98687b138",
-   "title": "Erreger im Salat? Warum ein Parasit die USA beschäftigt",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbjhLNWRwSlVuU3Z5dnc1dDBYVXNZYUhVUXY3T2VpMGgtWWJIY2VLTENkdDJ1eUFLeFJCUmo3bndNVENLanRMYU83OVg0NFczdk12V2dLUGt4U2NRQnhBbFJob0Z2b1NZMUkzY0R3?oc=5",
-   "source_name": "tagesschau.de",
-   "source_url": "https://www.tagesschau.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "Erreger"
-   ],
-   "published_utc": "2026-08-13T07:00:00Z",
-   "via": "gnews",
-   "first_seen_utc": "2026-12-12T09:45:27Z"
-  },
-  {
-   "id": "9d703d95a035b467",
-   "title": "Biowaffe zur Schließung des Görlitzer Parks Jetzt erledigt der Eichenprozessionsspinner die Drecksarbeit für Kai Wegner",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPMlhhOWMweXJoWmZnSmpFMS1lcElRVld6VGVyb1h6LVVfcktnbjQ0TWtiMzhlWXhaUnFYYV9ocDExMDhtU2h1OThsTjBSWEFwcmw4bzU1ekRScm1zN1dWT3N4NjRsYVBDSU5jQ3A4MTJiaklTVTNJb0JhMFhPWTh6VXVKbzdqVEhHcDN1VnRPN3RfWjB0YzMyLXBQZmVVblk1ODM2bjJxYjhOOWpOLTNwWEZxMGtXRlMxWGRYcloyLXlPMmc1UkJaOFpCLTVUVGRWeHdiYmpsTE5vUk82cnVHNlRDWG9xeDNVSEYtZEVkOXF6RE02YzJ0ekNLQmFLTmJBV3hXdGo3UVpoS21ackd5NldfT3UtQTBMMXRZNHBsaXRob09YaGE3YWlR?oc=5",
-   "source_name": "Tagesspiegel",
-   "source_url": "https://www.tagesspiegel.de",
-   "lang": "de",
-   "lang_name": "German",
-   "lang_native": "Deutsch",
-   "dir": "ltr",
-   "domains": [
-    "biological"
-   ],
-   "label_confirmed": true,
-   "matched": [
-    "Biowaffe"
-   ],
-   "published_utc": "2026-06-05T07:00:00Z",
    "via": "gnews",
    "first_seen_utc": "2026-12-12T09:45:27Z"
   },
